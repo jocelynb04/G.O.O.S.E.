@@ -20,7 +20,7 @@
   "geometry": {
     "AR": 9.722844359816808,
     "taper_ratio": 0.728,
-    "sweep_quarter_chord_deg": -0,9275055638375519,
+    "sweep_quarter_chord_deg": -0.9275055638375519,
     "thickness_ratio_root": 0.17,
     "thickness_ratio_tip": 0.12,
     "twist_deg": -3.22,
@@ -72,11 +72,11 @@
     "floats": {
       "count": 2,
       "length_ft": 31.75,
-      "beam_ft": 3.5    
-      "height_ft": 3.25
+      "beam_ft": 3.5,    
+      "height_ft": 3.25,
       
-      "centerline_spacing_ft": 10.67,
-      "_source": "Illustrative twin-float initial geometry, not a verified comparator design."
+      "centerline_spacing_ft": 7.2,
+      "_source": "Cessna 208B comparator geometry "
     },
     "float_struts": {
       "count": 4,
@@ -92,10 +92,10 @@
       "_source": "Six representative wing-mounted motor pods, one per propulsor; count must match propulsion.n_motors."
     },
     "cruciform_tail": {
-      "height_fraction_of_fin": 0.55,
-      "_source": "0.5 comes the DHC -3 Twin Otter which is a seaplane that features a cruciform tail with a similar number of passengers"
+      "height_fraction_of_fin": 0.50,
+      "_source": "0.5 comes the DHC -3 Otter which is a seaplane that features a cruciform tail with a similar number of passengers"
     },
-    "openvsp_air_wetted_area_ft2": 2159.22,
+    "openvsp_air_wetted_area_ft2":{},
     "interference_factors": {
       "wing": 1.0,
       "horizontal_tail": 1.0,
@@ -623,7 +623,7 @@
     }
   },
   "initial_example_only": {
-    "wing_area_ft2": 350.0,
+    "wing_area_ft2": 279,
     "takeoff_weight_lb": 12500.0,
     "water_run_wing_CL": 0.6,
     "water_run_speed_kt": [
