@@ -16,11 +16,22 @@ disp(r.capability)
 disp(r.verification.checks)
 ```
 
-The study uses **0.45 lb/(shp hr)** as the primary CODR engineering assumption. The 0.40, 0.55 and 0.65 runs are sensitivities under `bsfc_040`, `bsfc_055` and `bsfc_065`. The primary directory includes sizing, power and requirement tables, the 180-KTAS mission, model-limited cruise and range calculations, and the external fuselage section integration. See [final CODR values](CONCEPT4_FINAL_VALUES.md) and [slide CSV](results/reference_208b/slide_values.csv).
+The primary CODR case uses **0.45 lb/(shp hr)**. The 0.40, 0.55 and 0.65 sensitivities are reported together in [fuel_sensitivity.csv](results/reference_208b/fuel_sensitivity.csv) and its companion plot. See [final CODR values](CONCEPT4_FINAL_VALUES.md) and the [slide CSV](results/reference_208b/slide_values.csv).
 
-The runner uses `Concept4_reference_aircraft.json` and `Concept4_integration_assumptions.json`. Sizing and plotting write to `results/reference_208b` by default. Sizing exports the summary, iteration history, capability points, and mission segments. The diagram exports the fixed-wing weight sweep and PNG/FIG. `run_concept4_constraints_12500(r)` returns the sweep and a 12,500-lb team-weight slice without making figures. A custom directory can be passed as the second argument, and an empty second argument suppresses writes. A numeric first argument to the sizing runner must equal 279.0 ft².
+The project uses `Concept4_reference_aircraft.json` and `Concept4_integration_assumptions.json`. Outputs go to `results/reference_208b` by default. The full study writes sizing, capability, mission, range, sensitivity, and matching-diagram outputs. Pass a directory to `run_concept4_reference_study(output_dir)` to generate a separate set.
 
 The standard route is water-to-water. Ground operations, takeoff, balked landing, and landing are electric. The mission cruises at 130 KTAS, and the separate capability check uses 180 KTAS. To model other routes, use `Concept4Mission.plan` and `Concept4Mission.run` with `departure_surface`, `arrival_surface`, and the applicable `surface_inputs` entries `land_taxi`, `runway_takeoff`, and `runway_landing`. Each entry needs `shaft_hp` and `duration_min`.
+
+## Matching diagram
+
+Run the corrected matching diagram on its own with:
+
+```matlab
+diagram = run_concept4_matching_diagram_208b();
+diagram.figure.Visible = 'on';
+```
+
+The [matching diagram](results/reference_208b/concept4_matching_208b.png) and its editable FIG use the fixed-wing sweep in [constraint_weight_sweep.csv](results/reference_208b/constraint_weight_sweep.csv). The plotted curves and screen flags are saved in [concept4_matching_208b.csv](results/reference_208b/concept4_matching_208b.csv). The shaded region is a preliminary power-only screen. Stall and buoyancy are separate checks.
 
 ## Interpret the screens
 
@@ -29,7 +40,7 @@ The standard route is water-to-water. Ground operations, takeoff, balked landing
 - Exact reference floats provide 16,480 lb of published full freshwater displacement. The requirement at the 12,500-lb team target is 22,500 lb, leaving a 6,020-lb shortfall before the below-cabin-floor restriction. The result also reports the shortfall at the computed weight.
 - The water takeoff allowance remains 900 shaft hp for two minutes. Water distance and obstacle clearance, below-floor and flooded compartment eligibility, heel, yaw and endurance after failure, thermal limits, and recharge for repeated legs remain unverified. The stall boundary assumes 75 KIAS, standard sea-level density, the configured landing CLmax, and a landing-to-takeoff weight ratio of 1.0. See [assumptions and sources](THW5_ASSUMPTIONS.md).
 
-## Test and reproduce the historical cases
+## Tests
 
 ```matlab
 t = runtests({'Concept4MissionRouteTest.m','SeaplanePropBatteryTest.m','Concept4ReferenceTest.m'});
@@ -37,4 +48,4 @@ assert(all([t.Passed]))
 test_concept4_integration
 ```
 
-The original inputs are captured in `regression_fixtures/historical_requirements.json` and `historical_integration_assumptions.json`. The historical unit and integration tests use these snapshots. Historical 300/325/350-ft² summaries, histories, and figures remain in their original locations. The old variable-area solver is available for historical reproduction through `run_concept4_sizing()`. It writes to `results/legacy_reproduction`. Pass that directory to `plot_concept4_results` for legacy plots. The legacy requirements JSON is included for historical context. For the historical fixed-area trade, call `run_concept4_historical_fixedwing(300)`, `run_concept4_historical_fixedwing(325)`, and `run_concept4_historical_fixedwing(350)`. See [historical figure provenance](results/thw5_final/FIGURE_PROVENANCE.md).
+Route and battery tests load the current reference configuration and the published primary sizing summary. The integration test exercises the current fixed-wing models directly. For a quick check without writing results, run `run_concept4_smoke()`.

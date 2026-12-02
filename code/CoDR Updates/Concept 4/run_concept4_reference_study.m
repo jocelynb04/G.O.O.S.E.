@@ -5,16 +5,13 @@ J = jsondecode(fileread(fullfile(root,'Concept4_reference_aircraft.json')));
 A = jsondecode(fileread(fullfile(root,'Concept4_integration_assumptions.json')));
 bsfc = [0.40;0.55;0.65];
 labels = ["historical_assumption";"preliminary_sensitivity";"conservative_sensitivity"];
-folders = ["bsfc_040","bsfc_055","bsfc_065"];
 primary = run_concept4_lightweight_fixedwing([],output_dir);
 write_case_tables(primary,output_dir,J,A);
 cases = cell(3,1);
 rows = cell(3,1);
 for k = 1:3
-    folder = fullfile(output_dir,folders(k));
-    r = run_concept4_lightweight_fixedwing([],folder,bsfc(k));
+    r = run_concept4_lightweight_fixedwing([],[],bsfc(k));
     cases{k} = r;
-    write_case_tables(r,folder,J,A);
     values = nan(1,10);
     if ~isempty(r.mission)
         m = r.mission.segments;
@@ -35,7 +32,7 @@ comparison = cell2table(vertcat(rows{:}),'VariableNames', ...
     'peak_motor_shaft_kw','status','failure_reason'});
 writetable(comparison,fullfile(output_dir,'fuel_sensitivity.csv'));
 plot_sensitivity(comparison,output_dir);
-diagram = run_concept4_constraint_diagram_style(primary,output_dir);
+diagram = run_concept4_matching_diagram_208b(primary,output_dir);
 codr = c4_codr_performance(J,A,primary,output_dir);
 study = struct('primary',primary,'cases',{cases},'sensitivity',comparison,'diagram',diagram,'codr',codr);
 end
@@ -155,5 +152,4 @@ xlabel(ax,'Assumed BSFC (lb/(shp h))');
 grid(ax,'on');
 title(layout,'Constant BSFC sensitivity, 8750 reference float installation');
 exportgraphics(fig,fullfile(folder,'fuel_sensitivity.png'),'Resolution',200);
-savefig(fig,fullfile(folder,'fuel_sensitivity.fig'));
 end

@@ -36,7 +36,11 @@ A = jsondecode(fileread(fullfile(root, 'Concept4_integration_assumptions.json'))
 % Reuse the same fixed-geometry capability and generator-power equations
 % as the active Concept 4 constraint analysis. No coefficients are copied
 % from the Concept 3 screenshot.
+<<<<<<< HEAD
 base = run_concept4_constraints_12500(reference, []);
+=======
+base = run_concept4_constraints_12500(reference, output_dir);
+>>>>>>> c2e2a1328335318faa331e21eb078452d5d4e123
 T = base.data;
 
 % Each row of the existing sweep represents a different gross weight at
@@ -120,7 +124,11 @@ interval_ok = isfinite(mid_y) & mid_y > 0 & ...
     isfinite(mid_margin) & mid_margin >= -1e-7;
 
 fig = figure('Name', 'Concept 4 Seaplane Matching Diagram', ...
+<<<<<<< HEAD
     'Color', 'w', 'Position', [80 80 1170 700]);
+=======
+    'Visible', 'off', 'Color', 'w', 'Position', [80 80 1170 700]);
+>>>>>>> c2e2a1328335318faa331e21eb078452d5d4e123
 ax = axes(fig);
 hold(ax, 'on');
 set(ax, 'FontName', 'Arial', 'FontSize', 12, 'LineWidth', 1, ...
@@ -226,7 +234,11 @@ out.power_only_region_exists_on_sweep = any(interval_ok);
 out.team_target_wing_loading_psf = team_ws;
 out.note = ['Fixed-area gross-weight sweep; preliminary power-only region ' ...
     'extends up to the team target where generator-limited cruise passes. ' ...
+<<<<<<< HEAD
     'Stall screening is separate; water takeoff and float buoyancy remain open.'];
+=======
+    'Stall screening is separate; water takeoff is unverified and the active floats fail the buoyancy screen.'];
+>>>>>>> c2e2a1328335318faa331e21eb078452d5d4e123
 out.data = table(x, W, y_sl, y_10k, y_balked, y_cruise, ...
     cruise_generator_ok, combined_screen_ok, shade_ok, ...
     'VariableNames', {'wing_loading_psf','weight_lb', ...
