@@ -1,0 +1,682 @@
+{
+  "_project": "Tidal Flight 2026 — Concept 4: amphibious twin-pontoon, cruciform-tail, distributed-propulsion series-hybrid seaplane",
+  "_purpose": "Single editable input dictionary for preliminary geometry, aerodynamic drag, hydrodynamic screens, series-hybrid propulsion, component weights, requirements and mission planning.",
+  "_design_status": "Tidal Flight requirements are retained. Published reference hardware data are distinguished from installed Concept 4 assumptions in THW5_ASSUMPTIONS.md.",
+  "_module_map": {
+    "geometry": "SeaplaneGeom (wing, horizontal/vertical tail, nine-passenger fuselage)",
+    "concept4_geometry": "SeaplaneGeom (two floats, float struts, distributed motor nacelles, cruciform mount)",
+    "aerodynamics": "SeaplaneAero (lift limits, high-lift configurations, preliminary polar parameters)",
+    "concept4_aerodynamics": "SeaplaneAero (optional calibrated drag / stopped prop drag)",
+    "aero_reference_condition": "SeaplaneAero (default atmosphere and airspeed for CD0)",
+    "hydrodynamics": "SeaplaneHydro (buoyancy, simplified hydrostatics, planing-only resistance)",
+    "propulsion": "SeaplaneProp (electric bus, generator, motor, battery and fuel)",
+    "payload": "SeaplaneWeights (fixed passenger/pilot/baggage load)",
+    "weights": "SeaplaneWeights (illustrative component mass buildup)",
+    "sizing": "run_concept4_lightweight_fixedwing, fixed reference geometry and generating hardware",
+    "constraints": "Fixed-geometry weight and capability screens",
+    "missions": "Concept4Mission and c4_mission_route",
+    "initial_example_only": "Historical demonstration inputs"
+  },
+  "geometry": {
+    "wing_area_ft2": 279.0,
+    "wing_span_ft": 52.083333,
+    "wing_root_le_station_ft": 10.8,
+    "_wing_source": "Team 208B OpenVSP model. Published POH area is 279.4 ft2.",
+    "taper_ratio": 0.728,
+    "sweep_quarter_chord_deg": -0.9273,
+    "thickness_ratio_root": 0.17,
+    "thickness_ratio_tip": 0.12,
+    "twist_deg": -3.22,
+    "incidence_deg": 2.62,
+    "dihedral_deg": 3,
+    "horizontal_tail": {
+      "area_ft2": 84.0,
+      "span_ft": 21.1666666667,
+      "root_le_station_ft": 35.0,
+      "sweep_le_deg": 10.0,
+      "taper_ratio": 0.5981087470,
+      "thickness_ratio": 0.12,
+      "_note": "21 ft 2 in Otter span from NTSB three-view. Area is the project design target. Station, sweep and taper follow Concept04 CAD."
+    },
+    "vertical_tail": {
+      "area_ft2": 60.2,
+      "span_ft": 8.94,
+      "root_le_station_ft": 32.0,
+      "sweep_le_deg": 20.0,
+      "taper_ratio": 0.5005464481,
+      "thickness_ratio": 0.12,
+      "_note": "Area is the project design target. Height, station, sweep and taper follow Concept04 CAD."
+    },
+    "fuselage": {
+      "width_ft": 5.7,
+      "height_ft": 6.0,
+      "nose_length_ft": 11.205,
+      "constant_length_ft": 11.62,
+      "tailcone_length_ft": 18.675,
+      "tailcone_end_width_ft": 0.0,
+      "tailcone_end_height_ft": 0.0,
+      "station_x_fraction": [0, 0.08, 0.18, 0.27, 0.55, 0.70, 0.87, 1.0],
+      "station_width_ft": [0, 3.3, 3.8, 5.7, 5.7, 5.1, 2.2, 0],
+      "station_height_ft": [0, 2.7, 3.8, 6.0, 5.9, 5.4, 2.4, 0],
+      "station_section_exponent": [2, 2.6, 2.8, 3, 3, 2.8, 2, 2],
+      "_note": "Exterior dimensions and stations are from the team 208B OpenVSP fuselage. RFP cabin fit and egress remain unverified."
+    },
+    "_note": "Raymer/IHW3 planform methods; shape parameters provisional.",
+    "_comment": "Fixed 208B-derived wing and team OpenVSP fuselage exterior stations.",
+    "_source": "Geometric identities and first-order tail-volume methods: Raymer, Aircraft Design: A Conceptual Approach; as coded in supplied SeaplaneGeom.py.",
+    "_input_status": "Wing geometry is based on the team OpenVSP reference. Installation effects remain provisional.",
+    "landing_gear": {
+      "variant": "amphibious_retractable_in_floats",
+      "water_operation_wheels_retracted": true,
+      "land_operation_wheels_extended": true,
+      "_note": "Wheels are integrated with the pontoons. Water takeoff/landing configurations MUST be gear_up. Gear fractions in weights are a separate preliminary assumption; no wheelbase loads are yet calculated."
+    }
+  },
+  "concept4_geometry": {
+    "_status": "208B-derived geometry, 8750 amphibious reference floats and provisional six-motor/tail installation",
+    "floats": {
+      "count": 2,
+      "length_ft": 31.75,
+      "beam_ft": 3.5,
+      "height_ft": 3.25,
+      "centerline_spacing_ft": 7.2,
+      "reference_full_displacement_lb_each": 8240,
+      "_source": "Wipaire 8750 amphibious dimensions and displacement. Spacing from team OpenVSP installation."
+    },
+    "float_comparator": {
+      "model": "Wipline 13000 amphibian on DHC-6",
+      "length_ft": 32.4166666667,
+      "beam_ft": 4.25,
+      "height_ft": 3.75,
+      "full_displacement_lb_each": 12442,
+      "system_weight_lb": 2163,
+      "source": "https://www.wipaire.com/wipline-floats/wipline-13000-floats/",
+      "installation_status": "Comparative data only. Concept 4 mounts, station, waterplane and compartment eligibility are unverified."
+    },
+    "float_struts": {
+      "count": 4,
+      "length_ft": 6.0,
+      "chord_ft": 1.2,
+      "thickness_ratio": 0.12,
+      "_source": "Illustrative four float support struts; strut count/geometry must follow structural layout."
+    },
+    "motor_nacelles": {
+      "count": 6,
+      "diameter_ft": 1.0,
+      "length_ft": 5.0,
+      "_source": "Six representative wing-mounted motor pods, one per propulsor; count must match propulsion.n_motors."
+    },
+    "cruciform_tail": {
+      "height_fraction_of_fin": 0.5,
+      "_source": "The 0.50 mount fraction is a project design target."
+    },
+    "openvsp_air_wetted_area_ft2": {},
+    "interference_factors": {
+      "wing": 1.0,
+      "horizontal_tail": 1.0,
+      "vertical_tail": 1.0,
+      "fuselage": 1.0,
+      "pontoons": 1.0,
+      "float_struts": 1.0,
+      "motor_nacelles": 1.0
+    },
+    "_comment": "Float envelope dimensions are from Wipaire. Float supports, motor nacelles, interference factors and cruciform mount remain provisional.",
+    "_openvsp_note": "Populate named component areas after OpenVSP CompGeom validation; do not insert arbitrary areas simply to match a target CD0. Names: wing, horizontal_tail, vertical_tail, fuselage, pontoons, float_struts, motor_nacelles."
+  },
+  "aerodynamics": {
+    "CD0_clean": 0.028,
+    "Cfe": 0.0045,
+    "CLmax_clean": 1.5,
+    "CLmax_takeoff": 1.8,
+    "CLmax_landing": 2.2,
+    "CL_stall_margin": 0.2,
+    "delta_CD0_flaps_takeoff": 0.015,
+    "delta_CD0_flaps_landing": 0.065,
+    "delta_CD0_gear_down": 0.02,
+    "delta_e_flaps_takeoff": -0.05,
+    "delta_e_flaps_landing": -0.1,
+    "delta_CD0_propeller_stopped": 0.005,
+    "_comment": "Component parasite drag is computed dynamically using Reynolds-dependent skin friction, component form factors, interference factors, and wetted area. CD0_clean and Cfe are comparison/reference values, not replacements for the buildup.",
+    "_source": "NASA OpenVSP Parasite Drag Tool and Raymer for conceptual CD0 buildup; legacy high-lift and flap increments are unverified and must be replaced with selected wing/flap data.",
+    "_CLmax_note": "1.5, 1.8, and 2.2 are starting inputs for clean, takeoff, and landing; NO extra blown-wing CLmax credit has been given to distributed propulsion.",
+    "_gear_note": "The flap+gear increments are applied only for configurations whose name ends with gear_down. Water operations must use gear_up.",
+    "_stopped_prop_note": "The legacy fixed delta_CD0_propeller_stopped is retained only for reference; the active distributed-propulsion code will refuse to apply stopped-prop drag without a value under concept4_aerodynamics."
+  },
+  "concept4_aerodynamics": {
+    "additional_calibrated_cd0": 0.0,
+    "stopped_propeller_cd0_increment": null,
+    "_note": "Unmeasured excrescence and failed-motor drag are NOT assumed zero by validation; additional_calibrated_cd0=0 is the initial model omission. stopped_propeller_cd0_increment=null deliberately prevents a false OEI drag claim."
+  },
+  "aero_reference_condition": {
+    "altitude_ft": 10000.0,
+    "speed_ktas": 180.0,
+    "_note": "RFP 180-KTAS cruise capability at 10,000-ft density altitude. The ISA code approximates density altitude with ISA altitude."
+  },
+  "hydrodynamics": {
+    "_status": "First-order hydrostatics and published Savitsky planing-screening ONLY",
+    "fresh_water_specific_weight_lb_ft3": 62.4,
+    "fresh_water_density_kg_m3": 998.2,
+    "water_kinematic_viscosity_m2_s": 1.004e-06,
+    "float_block_coefficient": 0.72,
+    "float_waterplane_coefficient": 0.85,
+    "deadrise_deg": 12.0,
+    "trim_angle_deg": 4.0,
+    "cg_height_above_float_keel_ft": 7.0,
+    "verified_below_cabin_floor_volume_fraction": null,
+    "verified_other_below_cabin_floor_volume_ft3": 0.0,
+    "_sources": {
+      "savitsky": "Savitsky (1964), Hydrodynamic Design of Planing Hulls, doi:10.5957/mt1.1964.1.4.71",
+      "planing_ittc": "ITTC-1957 friction correlation, see Savitsky literature",
+      "buoyancy": "14 CFR 23.2310 and the team RFP 80% excess buoyancy, below-cabin-floor restriction"
+    },
+    "_comment": "Hydrostatics use a constant waterplane approximation and available displacement volume. Water-running resistance uses a prismatic-planing Savitsky-type screen ONLY in its supported regime. Hump drag, step hydrodynamics, porpoising, 20-deg heel, flooding and 2000-ft water takeoff are NOT evaluated.",
+    "_assumption_status": "Block coefficient, waterplane coefficient, KG, trim, deadrise, and float outer dimensions are illustrative and must be replaced with float geometry/cg; DO NOT equate small-angle GM with RFP stability compliance.",
+    "_buoyancy_note": "The RFP and 14 CFR 23.2310 require buoyancy equivalent to 1.8*MTOW in fresh water. The RFP counts only volume below the cabin floor. null eligible-volume fraction deliberately means no compliance determination until watertight compartment volumes are established."
+  },
+  "propulsion": {
+    "architecture": "series_hybrid",
+    "P_SL_hp": 1350.0,
+    "n_motors": 6,
+    "n_engines": 1,
+    "n_generators": 2,
+    "engine_max_continuous_shaft_kw": 906,
+    "engine_takeoff_shaft_kw": 954,
+    "engine_takeoff_duration_min": 5,
+    "generator_electrical_kw_each": 300,
+    "generator_electrical_limit_kw": 600,
+    "_electrical_interface": "Generator terminals upstream of rectification. Concept 4 interface assumption.",
+    "generator_continuous_fraction": 1.0,
+    "motor_continuous_fraction": 0.85,
+    "BSFC_lb_per_hp_hr": 0.45,
+    "generator_lapse_exponent": 0.8,
+    "generator_efficiency": 0.93,
+    "rectifier_efficiency": 0.98,
+    "inverter_efficiency": 0.97,
+    "motor_efficiency": 0.94,
+    "battery_discharge_efficiency": 0.95,
+    "battery_charge_efficiency": 0.92,
+    "battery_capacity_kwh": 300.0,
+    "battery_initial_soc": 0.9,
+    "battery_min_soc": 0.15,
+    "battery_max_soc": 0.95,
+    "battery_charge_power_limit_kw": 200.0,
+    "battery_discharge_power_limit_kw": 1200.0,
+    "battery_specific_energy_kwh_per_kg": 0.3,
+    "battery_specific_power_kw_per_kg": 2.0,
+    "motor_specific_power_kw_per_kg": 5.0,
+    "inverter_specific_power_kw_per_kg": 10.6,
+    "generator_specific_power_kw_per_kg": 5.0,
+    "turboshaft_specific_power_kw_per_kg": 4.0,
+    "propeller_mass_kg_each": 15.0,
+    "eta_p_cruise": 0.82,
+    "eta_p_climb": 0.8,
+    "eta_p_loiter": 0.72,
+    "electric_only_phases": [
+      "taxi",
+      "takeoff",
+      "landing",
+      "water_maneuver",
+      "balked_landing"
+    ],
+    "phi": {
+      "taxi": 1.0,
+      "takeoff": 1.0,
+      "climb": 0.4,
+      "cruise": -0.08,
+      "descent": 0.0,
+      "loiter": 0.0,
+      "landing": 1.0,
+      "balked_landing": 1.0,
+      "water_maneuver": 1.0
+    },
+    "_sources": {
+      "architecture": "NASA Electrified Aircraft Propulsion, Aircraft Configurations (series hybrid).",
+      "P_SL_hp": "Inherited preliminary team total electric motor shaft rating; not optimized.",
+      "n_motors": "Six-motor scenario; must match the number of motor nacelles.",
+      "n_generators": "Two conceptual generator machines share one PT6A-67D turbine.",
+      "generator_engine_shaft_power_sl_hp_each": "PT6A-67D shaft ratings from EASA IM.E.008.",
+      "BSFC_lb_per_hp_hr": "Primary 0.45 CODR engineering assumption. 0.40, 0.55 and 0.65 are sensitivity cases.",
+      "generator_lapse_exponent": "Preliminary sigma^0.8 power lapse, not a calibrated engine deck.",
+      "efficiencies": "All conversion efficiencies are preliminary, require selected component performance maps.",
+      "battery_specific_energy_kwh_per_kg": "300 Wh/kg preliminary installed-system assumption, not verified at pack level.",
+      "battery_specific_power_kw_per_kg": "2 kW/kg preliminary; thermal and duty ratings unresolved.",
+      "motor_specific_power_kw_per_kg": "5 kW/kg preliminary power-density assumption.",
+      "inverter_specific_power_kw_per_kg": "10.6 kW/kg research converter reference; not a qualified production rating.",
+      "generator_specific_power_kw_per_kg": "Illustrative only; generator power rating basis = electrical output.",
+      "turboshaft_specific_power_kw_per_kg": "Illustrative only; require vendor engine mass/performance.",
+      "propeller_mass_kg_each": "Illustrative only; size by thrust/RPM/diameter and vendor data.",
+      "eta_p_cruise_climb_loiter": "0.82/0.80/0.72 preliminary; actual propeller map required."
+    },
+    "_comment": "Series-hybrid: turboshaft drives generator, rectifier supplies DC bus, inverter/motors turn six distributed propellers; battery supplies the bus during zero-tailpipe-emission phases and can supplement or recharge in flight.",
+    "_input_status": "One reference PT6A-67D drives two conceptual 300-kW generator machines for six motors. Installed electrical, fuel, thermal and mass performance remain provisional.",
+    "_bsfc_warning": "Primary CODR engineering assumption of 0.45 lb/(shp hr). No validated PT6A-67D fuel-flow map is available.",
+    "_energy_note": "No external charging is allowed as a mission prerequisite. A dispatch/turnaround study must confirm battery state at the start of each leg; available generator recharge alone has not been proven.",
+    "_rating_note": "P_SL_hp is TOTAL electric motor shaft peak rating (not generator output or turboshaft output). Motor continuous rating and generator output are limited separately."
+  },
+  "payload": {
+    "n_passengers": 9,
+    "n_pilots": 2,
+    "W_passenger_lbf": 180.0,
+    "W_pilot_lbf": 180.0,
+    "W_baggage_per_passenger_lbf": 50.0,
+    "baggage_includes_pilots": false,
+    "W_expendable_lbf": 0.0,
+    "W_payload_fixed_lbf": 2430.0,
+    "_calculation": "9*(180+50) + 2*180 = 2430 lbf, including two pilots; no extra pilot baggage unless separately specified.",
+    "_source": "Tidal Flight Seaplane RFP 2026, aircraft requirements."
+  },
+  "weights": {
+    "_comment": "Component-level initial OEW model. Wing, horizontal tail and vertical tail use planform area; fuselage uses wetted area. The complete reference amphibious float system is one row. Cabin systems and installed propulsion are separate rows. The battery is counted in OEW and FUEL is not.",
+    "_model_status": "Values are conceptual starting assumptions and may overpredict or underpredict weight. The 12,500-lbf gross weight is only a design target, NOT an RFP or FAA maximum.",
+    "unit_weight_wing_psf": 2.5,
+    "unit_weight_horizontal_tail_psf": 2.0,
+    "unit_weight_vertical_tail_psf": 2.0,
+    "unit_weight_fuselage_psf": 1.4,
+    "_source_unit_weights": "Raymer, Aircraft Design: A Conceptual Approach, GA component-area statistical method; not validated for DEP + seaplane structure.",
+    "wing_motor_reinforcement_factor": 1.1,
+    "cruciform_fin_factor": 1.08,
+    "hull_factor": 1.0,
+    "_factor_note": "1.10 wing reinforcement and 1.08 fin factors are illustrative penalties; hull_factor=1 because Concept 4 is a floatplane rather than a flying-boat hull. Actual pontoon attachment loads and tail loads must be designed.",
+    "float_weight_model": "installed_amphibious_system",
+    "float_system_installed_weight_lb": 1678,
+    "landing_gear_variant": "amphibious",
+    "_float_gear_note": "Wipaire 1678-lb amphibious system total includes reference floats, gear and installation items. Concept 4 structural changes remain unverified.",
+    "propulsion_integration": {
+      "wiring_fraction_of_prop_mass": 0.04,
+      "heat_sink_thermal_fraction_of_prop_mass": 0.1,
+      "cowl_nacelle_fraction_of_prop_mass": 0.05,
+      "struts_mounting_fraction_of_prop_mass": 0.04,
+      "spinner_fraction_of_prop_mass": 0.01,
+      "_note": "All installation fractions are unverified; replace with wire-length, thermal, nacelle and mounting hardware estimates."
+    },
+    "control_systems": {
+      "avionics_instruments_fraction": 0.015,
+      "fuel_oil_system_fraction": 0.008,
+      "hydraulic_pneumatic_fraction": 0.01,
+      "electrical_system_fraction": 0.02,
+      "furnishings_seats_fraction": 0.04,
+      "ice_protection_fraction": 0.007,
+      "_note": "First-order budget fractions; cabin features, redundant controls, FIKI equipment, and hybrid-electric distribution require a component-level system buildup. Avoid double-counting propulsion electrical wiring."
+    },
+    "fuel_density_lb_per_ft3": 50.0,
+    "_fuel_note": "Approximate Jet-A-class fuel volume check only. Final fuel and tank sizing require selected fuel and usable-tank geometry.",
+    "_code_note": "SeaplaneWeights.OEW(W_TO) recalculates based on the PASSED candidate W_TO and current injected geom/prop; it does not solve the mission itself."
+  },
+  "rfp_performance_requirements": {
+    "_source": "Tidal Flight — Seaplane RFP 2026 (uploaded by team); requirements are binding unless labeled desirable.",
+    "amphibious_water_and_land": true,
+    "no_shore_charging_required": true,
+    "n_passengers_min": 9,
+    "n_pilots": 2,
+    "W_passenger_lbf": 180.0,
+    "W_pilot_lbf": 180.0,
+    "W_baggage_per_passenger_lbf": 50.0,
+    "required_range_statute_mi": 1000.0,
+    "required_range_nmi": 868.976,
+    "ifr_reserve_time_min": 45.0,
+    "balked_landing_at_start_of_reserve": true,
+    "max_water_takeoff_over_50ft_ft": 2000.0,
+    "max_water_landing_over_50ft_ft": 2000.0,
+    "water_obstacle_height_ft": 50.0,
+    "water_field_density_altitude_ft": 0.0,
+    "water_field_MTOW_required": true,
+    "zero_tailpipe_emissions_during_takeoff_landing_water": true,
+    "maximum_wingspan_ft_strictly_below": 65.0,
+    "required_cruise_capability_ktas": 180.0,
+    "cruise_capability_density_altitude_ft": 10000.0,
+    "cruise_capability_at_MTOW": true,
+    "required_roc_10000ft_fpm": 500.0,
+    "required_roc_sea_level_fpm": 2000.0,
+    "required_oei_roc_sea_level_fpm_if_multiengine": 450.0,
+    "required_climb_roc_at_MTOW": true,
+    "land_crosswind_at_OEW_ktas": 20.0,
+    "water_crosswind_at_OEW_ktas": 20.0,
+    "freshwater_excess_buoyancy_fraction": 0.8,
+    "buoyancy_eligible_volume_only_below_cabin_floor": true,
+    "flood_two_adjacent_compartments": true,
+    "stable_up_to_heel_deg": 20.0,
+    "hydrostatic_crosswind_gust_ktas": 40.0,
+    "minimum_wing_or_propulsor_height_above_dock_ft": 6.0,
+    "dock_height_above_water_ft": 1.0,
+    "max_turnaround_time_min": 30.0,
+    "ifr_and_fiki_capable": true,
+    "sea_state_design": 3,
+    "minimum_sea_state_3_dispatch_reliability_fraction_strictly_above": 0.98,
+    "minimum_seat_pitch_in": 35.0,
+    "minimum_seat_width_in": 17.5,
+    "minimum_armrest_width_in": 2.0,
+    "minimum_aisle_width_below_armrest_in": 20.0,
+    "desired_noise_at_300ft_db": 80.0,
+    "_noise_note": "80 dB is a desirable attribute in the RFP, not a shall-level hard constraint.",
+    "_engine_out_note": "Assess one electric motor/propulsor out AND common-source generator failure separately; do not assume they are equivalent."
+  },
+  "design_range_nmi": 868.976,
+  "_src_design_range_nmi": "Required 1000 statute miles divided by 1.150779448 statute miles/nmi. For the conservative baseline, all 868.976 nmi are assigned to cruise, without credit for climb distance.",
+  "sizing": {
+    "_comment": "Fixed geometry and generating hardware. The runner sizes motor rating, gross weight, fuel and battery.",
+    "W_TO_guess_lbf": 12500.0,
+    "tol_rel": 1e-05,
+    "max_iter": 200,
+    "relaxation": 0.45,
+    "optional_team_MTOW_target_lbf": 12500.0,
+    "_target_note": "12,500 lbf is a TEAM sizing objective shown in earlier project materials, NOT a ceiling stated by the RFP or 14 CFR Part 23.",
+    "_convergence_note": "Convergence must not be declared by TOGW alone; verify power/energy feasibility, structural/float volume feasibility, geometry span cap and steady SOC across mission legs. See the fixed-wing reference runner.",
+    "_example_mass_budget_warning": "Reference weight closure uses the provisional fuel and installation models."
+  },
+  "constraints": {
+    "_comment": "Reference capability conditions are screened on a fixed wing. Water obstacle performance and motor-out drag and yaw require additional models.",
+    "wing_loading_range_psf": [
+      10.0,
+      60.0
+    ],
+    "wing_loading_points": 500,
+    "design_point": {
+      "wing_loading_psf": 44.8028674,
+      "power_loading_lb_per_hp": 9.25925926,
+      "_status": "Team-weight scenario with an initial motor sizing seed."
+    },
+    "conditions": [
+      {
+        "name": "RFP water takeoff, 50-ft obstacle",
+        "type": "water_takeoff",
+        "altitude_ft": 0.0,
+        "distance_ft": 2000.0,
+        "obstacle_height_ft": 50.0,
+        "surface": "calm_fresh_water",
+        "config": "takeoff_flaps_gear_up",
+        "beta": 1.0,
+        "electric_only": true,
+        "verification": "NOT_VERIFIED",
+        "_note": "Requires displacement+hump+planing acceleration and airborne climb; no land-TOP surrogate."
+      },
+      {
+        "name": "RFP water landing, 50-ft obstacle",
+        "type": "water_landing",
+        "altitude_ft": 0.0,
+        "distance_ft": 2000.0,
+        "obstacle_height_ft": 50.0,
+        "surface": "calm_fresh_water",
+        "config": "landing_flaps_gear_up",
+        "beta": 1.0,
+        "electric_only": true,
+        "verification": "NOT_VERIFIED"
+      },
+      {
+        "name": "RFP best ROC at MSL ISA",
+        "type": "climb_rate",
+        "altitude_ft": 0.0,
+        "roc_fpm": 2000.0,
+        "config": "clean",
+        "beta": 1.0,
+        "oei": false,
+        "_note": "Use actual speed sweep and available generator+battery power; do not assume 100-KTAS best ROC."
+      },
+      {
+        "name": "RFP best ROC at 10000-ft density altitude",
+        "type": "climb_rate",
+        "altitude_ft": 10000.0,
+        "roc_fpm": 500.0,
+        "config": "clean",
+        "beta": 1.0,
+        "oei": false,
+        "_note": "Use air-density and power curves, best ROC found by speed sweep."
+      },
+      {
+        "name": "RFP OEI at MSL ISA: one motor inoperative",
+        "type": "climb_rate",
+        "altitude_ft": 0.0,
+        "roc_fpm": 450.0,
+        "config": "clean",
+        "beta": 1.0,
+        "oei": true,
+        "failed_motors": 1,
+        "failed_generators": 0,
+        "stopped_propeller_cd0_increment": null,
+        "_note": "If multiengine rule applies, verify motor failure and drag/yaw; no fixed piston twin split."
+      },
+      {
+        "name": "Generator-out contingency",
+        "type": "failure_energy_screen",
+        "altitude_ft": 0.0,
+        "failed_generators": 1,
+        "failed_motors": 0,
+        "verification": "NOT_VERIFIED",
+        "_note": "One generator machine failure leaves one machine available. Common turbine failure removes all generated power. Both require contingency energy checks."
+      },
+      {
+        "name": "Balked landing at start of IFR reserve",
+        "type": "balked_landing",
+        "altitude_ft": 0.0,
+        "config": "landing_flaps_gear_up",
+        "beta": 1.0,
+        "electric_only": true,
+        "verification": "NOT_VERIFIED",
+        "_note": "The RFP requires the maneuver but does not specify a numerical 3% gradient."
+      },
+      {
+        "name": "RFP cruise capability at MTOW",
+        "type": "cruise_speed",
+        "altitude_ft": 10000.0,
+        "ktas": 180.0,
+        "config": "clean",
+        "beta": 1.0,
+        "method": "drag_based",
+        "power_setting": "continuous",
+        "_note": "MTOW cruise speed requirement, not a 180-KTAS maximum allowed operating speed."
+      },
+      {
+        "name": "RFP strict wingspan limitation",
+        "type": "geometry_cap",
+        "maximum_span_ft_exclusive": 65.0,
+        "verification": "NOT_VERIFIED"
+      },
+      {
+        "name": "RFP minimum reserve buoyancy",
+        "type": "float_buoyancy",
+        "excess_buoyancy_fraction": 0.8,
+        "eligible_volume_below_cabin_floor": true,
+        "verification": "NOT_VERIFIED"
+      }
+    ]
+  },
+  "missions": {
+    "_comment": "Concept4Mission runs these profiles through segment-by-segment battery SOC and estimated fuel accounting.",
+    "std_mission": {
+      "_description": "Conservative 1000-statute-mile full-payload mission and explicit balked landing plus 45-min reserve.",
+      "method": "series_hybrid_segment_integration",
+      "reserve_fuel_fraction": 0.0,
+      "_reserve_note": "The IFR 45-minute reserve is modeled explicitly; no legacy automatic reserve-fuel multiplier is applied.",
+      "cruise_segments": 12,
+      "climb_segments": 8,
+      "credit_climb_distance": false,
+      "no_external_charging_required": true,
+      "segments": [
+        {
+          "type": "taxi",
+          "name": "Electric taxi and water maneuver",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null,
+          "_note": "Taxi duration must come from operations model; engine off on water."
+        },
+        {
+          "type": "takeoff",
+          "name": "Electric-only water takeoff",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null,
+          "_note": "Time/power must come from coupled hydro-aero water-takeoff acceleration."
+        },
+        {
+          "type": "climb",
+          "name": "Climb to 10000-ft density altitude",
+          "alt_ft": 10000.0,
+          "_note": "Segment energy use must be integrated with climb performance and SOC."
+        },
+        {
+          "type": "cruise",
+          "name": "Cruise at team preliminary speed",
+          "alt_ft": 10000.0,
+          "ktas": 130.0,
+          "distance_nm": 868.976,
+          "_note": "The cruise distance is conservative RFP full-distance allocation; 180-KTAS RFP capability is a separate constraint."
+        },
+        {
+          "type": "descent",
+          "name": "Descent and approach",
+          "alt_ft": 0.0,
+          "phi": 0.0
+        },
+        {
+          "type": "balked_landing",
+          "name": "Balked landing at start of reserve",
+          "alt_ft": 4000.0,
+          "phi": 1.0,
+          "electric_only": true,
+          "_note": "Mandatory RFP reserve-entry maneuver. Mission solver must explicitly support this phase and its energy demand."
+        },
+        {
+          "type": "loiter",
+          "name": "45-min IFR energy reserve",
+          "alt_ft": 4000.0,
+          "ktas": 120.0,
+          "time_min": 45.0,
+          "phi": 0.0,
+          "_note": "4000 ft / 120 KTAS are preliminary design choices; RFP only specifies 45 minutes of energy."
+        },
+        {
+          "type": "descent",
+          "name": "Reserve descent",
+          "alt_ft": 0.0,
+          "phi": 0.0
+        },
+        {
+          "type": "landing",
+          "name": "Electric-only landing on water",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null
+        }
+      ]
+    },
+    "typical_500nmi_route": {
+      "_description": "Optional operations/economics route; RFP 1000-statute-mile case still governs compliance.",
+      "method": "series_hybrid_segment_integration",
+      "reserve_fuel_fraction": 0.0,
+      "segments": [
+        {
+          "type": "taxi",
+          "name": "Electric taxi and water maneuver",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null,
+          "_note": "Taxi duration must come from operations model; engine off on water."
+        },
+        {
+          "type": "takeoff",
+          "name": "Electric-only water takeoff",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null,
+          "_note": "Time/power must come from coupled hydro-aero water-takeoff acceleration."
+        },
+        {
+          "type": "climb",
+          "name": "Climb to 10000-ft density altitude",
+          "alt_ft": 10000.0,
+          "_note": "Segment energy use must be integrated with climb performance and SOC."
+        },
+        {
+          "type": "cruise",
+          "name": "Cruise at team preliminary speed",
+          "alt_ft": 10000.0,
+          "ktas": 130.0,
+          "distance_nm": 500.0,
+          "_note": "Illustrative 500-nmi trip only; separate from RFP minimum-range mission."
+        },
+        {
+          "type": "descent",
+          "name": "Descent and approach",
+          "alt_ft": 0.0,
+          "phi": 0.0
+        },
+        {
+          "type": "balked_landing",
+          "name": "Balked landing at start of reserve",
+          "alt_ft": 4000.0,
+          "phi": 1.0,
+          "electric_only": true,
+          "_note": "Mandatory RFP reserve-entry maneuver. Mission solver must explicitly support this phase and its energy demand."
+        },
+        {
+          "type": "loiter",
+          "name": "45-min IFR energy reserve",
+          "alt_ft": 4000.0,
+          "ktas": 120.0,
+          "time_min": 45.0,
+          "phi": 0.0,
+          "_note": "4000 ft / 120 KTAS are preliminary design choices; RFP only specifies 45 minutes of energy."
+        },
+        {
+          "type": "descent",
+          "name": "Reserve descent",
+          "alt_ft": 0.0,
+          "phi": 0.0
+        },
+        {
+          "type": "landing",
+          "name": "Electric-only landing on water",
+          "alt_ft": 0.0,
+          "phi": 1.0,
+          "duration_min": null
+        }
+      ]
+    }
+  },
+  "initial_example_only": {
+    "wing_area_ft2": 279.0,
+    "takeoff_weight_lb": 12500.0,
+    "water_run_wing_CL": 0.6,
+    "water_run_speed_kt": [
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ],
+    "_note": "Reference starting inputs for standalone screening."
+  },
+  "verification_status": {
+    "RFP_1000_statute_mile_full_payload_45min_reserve": "NOT_VERIFIED",
+    "balked_landing_before_reserve": "NOT_VERIFIED",
+    "zero_emissions_and_no_shore_charge": "NOT_VERIFIED",
+    "2000_ft_water_takeoff_and_landing_50_ft": "NOT_VERIFIED",
+    "sea_level_2000_fpm_and_high_alt_500_fpm": "NOT_VERIFIED",
+    "180_KTAS_at_MTOW_10000ft": "NOT_VERIFIED",
+    "OEI_450_fpm": "NOT_VERIFIED",
+    "span_less_than_65ft": "GEOMETRY_SCREEN_ONLY",
+    "buoyancy_80pct_and_flood_two_compartments": "NOT_VERIFIED",
+    "20_deg_heel_and_40_KTAS_gust": "NOT_VERIFIED",
+    "dock_clearance_6ft": "NOT_VERIFIED",
+    "FIKI_and_Sea_State_3": "NOT_VERIFIED",
+    "noise_80dB_desirable": "NOT_EVALUATED",
+    "flight_control_and_structural_stability": "NOT_VERIFIED",
+    "initial_12500lb_mass_closure": "SEE_REFERENCE_CASE_RESULTS"
+  },
+  "_references": {
+    "RFP": "Tidal Flight, Seaplane Request for Proposals (2026), user-supplied Tidal Flight - Seaplane RFP 2026 (3).docx.",
+    "geometry_and_initial_weight_methods": "D. P. Raymer, Aircraft Design: A Conceptual Approach; course-based preliminary planform, wet-area and GA weight build-up methods. Statistical factors are NOT verified for this floatplane.",
+    "aero_component_drag": "NASA, OpenVSP Parasite Drag Tool, https://www.nasa.gov/reference/openvsp-parasite-drag-tool/ .",
+    "hybrid_architecture": "NASA, Electrified Aircraft Propulsion — Aircraft Configurations, https://www.nasa.gov/eap-aircraft-concepts/aircraft-configurations/ .",
+    "buoyancy_regulation": "14 CFR 23.2310 — Buoyancy for Seaplanes and Amphibians, https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-23/subpart-D/section-23.2310 .",
+    "hydrodynamic_planing": "D. Savitsky, Hydrodynamic Design of Planing Hulls (1964), https://doi.org/10.5957/mt1.1964.1.4.71 .",
+    "friction_on_water": "ITTC 1957 model-ship correlation line; applied only where the simplified prismatic planing model is valid.",
+    "engine_and_battery_hardware": "EASA IM.E.008 shaft ratings and Safran TG600 electrical architecture. Installed performance is assumed."
+  }
+}
