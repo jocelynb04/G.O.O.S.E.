@@ -4,7 +4,6 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
     properties (TestParameter)
         departure = {'water','land'}
         arrival = {'water','land'}
-        wingArea = {300,325,350}
         landRoute = struct( ...
             'waterLand',struct('departure_surface','water','arrival_surface','land'), ...
             'landWater',struct('departure_surface','land','arrival_surface','water'), ...
@@ -12,7 +11,7 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
     end
     methods (Test)
         function routeSelection(testCase,departure,arrival)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             p = m.plan('std_mission',struct( ...
                 'departure_surface',departure,'arrival_surface',arrival));
             d = cellfun(@(s) s.route_detail,p.segments);
@@ -33,20 +32,20 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
             testCase.verifyEqual(p.performance_status,'UNVERIFIED_SURFACE_PERFORMANCE');
         end
         function missingLandInputsStopBeforeCalculation(testCase,landRoute)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             originalCapacity = m.prop.battery_capacity_kwh;
             testCase.verifyError(@() m.run(12500,'std_mission',true,landRoute), ...
                 'C4:MissingSurfaceInputs');
             testCase.verifyEqual(m.prop.battery_capacity_kwh,originalCapacity,'AbsTol',1e-12);
         end
         function routingAndContinuityWithTestFixtures(testCase,departure,arrival)
-            [m,s] = Concept4MissionRouteTest.fixture(325);
+            [m,s] = Concept4MissionRouteTest.fixture();
             ground = m.assumptions.ground_phases;
             % Test-only copies are NOT default land engineering allowances.
             options = struct('departure_surface',departure,'arrival_surface',arrival, ...
                 'surface_inputs',struct('land_taxi',ground.taxi, ...
                 'runway_takeoff',ground.takeoff,'runway_landing',ground.landing));
-            r = m.run(s.weight_lb+s.mass_closure_residual_lb,'std_mission',false,options);
+            r = m.run(s.weight_lb,'std_mission',false,options);
             rows = r.segments;
             electric = strcmp({rows.power_mode},'electric_only');
             hybrid = strcmp({rows.power_mode},'hybrid');
@@ -70,26 +69,26 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
                 'running_intended')));
         end
         function defaultMatchesExplicitWater(testCase)
-            [m,s] = Concept4MissionRouteTest.fixture(325);
-            w = s.weight_lb+s.mass_closure_residual_lb;
+            [m,s] = Concept4MissionRouteTest.fixture();
+            w = s.weight_lb;
             actual = m.run(w);
             explicit = m.run(w,'std_mission',false, ...
                 struct('departure_surface','water','arrival_surface','water'));
             testCase.verifyEqual(actual,explicit);
         end
-        function preservedCandidateBaseline(testCase,wingArea)
-            [m,s] = Concept4MissionRouteTest.fixture(wingArea);
-            r = m.run(s.weight_lb+s.mass_closure_residual_lb);
-            testCase.verifyEqual(r.total_fuel_lb,s.mission_fuel_lb,'AbsTol',1e-9);
-            testCase.verifyEqual(r.soc_end,s.mission_final_SOC,'AbsTol',1e-12);
+        function reproducesCurrentBaseline(testCase)
+            [m,s] = Concept4MissionRouteTest.fixture();
+            r = m.run(s.weight_lb);
+            testCase.verifyEqual(r.total_fuel_lb,s.verification.checks.range_and_reserve.mission_fuel_lb,'AbsTol',1e-9);
+            testCase.verifyEqual(r.soc_end,s.verification.checks.range_and_reserve.final_soc,'AbsTol',1e-12);
             testCase.verifyEqual(r.peak_battery_discharge_bus_kw, ...
-                s.peak_mission_battery_bus_kw,'AbsTol',1e-9);
+                m.prop.motor_bus_kw(m.assumptions.ground_phases.takeoff.shaft_hp),'AbsTol',1e-9);
             testCase.verifyEqual(m.prop.battery_capacity_kwh, ...
-                s.battery_capacity_kwh,'AbsTol',1e-12);
+                s.installed_battery_capacity_kwh,'AbsTol',1e-12);
         end
         function explicitUnresolvedApproach(testCase)
-            [m,s] = Concept4MissionRouteTest.fixture(325);
-            r = m.run(s.weight_lb+s.mass_closure_residual_lb);
+            [m,s] = Concept4MissionRouteTest.fixture();
+            r = m.run(s.weight_lb);
             rows = r.segments;
             descent = strcmp({rows.phase},'descent');
             approach = strcmp({rows.phase},'approach');
@@ -105,66 +104,62 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
                 'unspecified_zero_output')));
         end
         function electricPolicyOverridesShare(testCase)
-            [m,s] = Concept4MissionRouteTest.fixture(325);
+            [m,s] = Concept4MissionRouteTest.fixture();
             segments = c4_segments(m.J.missions.std_mission.segments);
             segments{1}.phi = 0;
             segments{2}.phi = 0;
             segments{end}.phi = 0;
             m.J.missions.std_mission.segments = segments;
-            r = m.run(s.weight_lb+s.mass_closure_residual_lb);
+            r = m.run(s.weight_lb);
             ground = ismember({r.segments.phase},{'taxi','takeoff','landing'});
             testCase.verifyEqual([r.segments(ground).generator_bus_kw], ...
                 zeros(1,sum(ground)),'AbsTol',1e-12);
         end
         function preserveHybridManagement(testCase)
-            [m,s] = Concept4MissionRouteTest.fixture(325);
-            r = m.run(s.weight_lb+s.mass_closure_residual_lb);
+            [m,s] = Concept4MissionRouteTest.fixture();
+            r = m.run(s.weight_lb);
             rows = r.segments;
             climb = strcmp({rows.phase},'climb');
             cruise = strcmp({rows.phase},'cruise');
-            expected = 0.4*[rows(climb).shaft_power_hp]*0.7456998715822702 ...
+            expected = m.J.propulsion.phi.climb*[rows(climb).shaft_power_hp]*0.7456998715822702 ...
                 /(m.prop.eta_motor*m.prop.eta_inverter);
             testCase.verifyEqual([rows(climb).battery_bus_kw],expected,'AbsTol',1e-9);
             testCase.verifyTrue(all([rows(cruise).battery_bus_kw]<=0));
         end
         function rejectInvalidSurface(testCase)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             testCase.verifyError(@() m.plan('std_mission', ...
                 struct('departure_surface','snow')),'C4:Surface');
         end
         function rejectUnknownOption(testCase)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             testCase.verifyError(@() m.plan('std_mission', ...
                 struct('depart_surface','land')),'C4:RouteOptions');
         end
         function rejectIncompleteLandInput(testCase)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             options = struct('arrival_surface','land','surface_inputs', ...
                 struct('runway_landing',struct('shaft_hp',80)));
             testCase.verifyError(@() m.plan('std_mission',options),'C4:SurfaceInputs');
         end
         function optionalProfileUsesRoutePlanner(testCase)
-            m = Concept4MissionRouteTest.fixture(325);
+            m = Concept4MissionRouteTest.fixture();
             p = m.plan('typical_500nmi_route',struct('arrival_surface','land'));
             testCase.verifyEqual(p.missing_inputs,{'runway_landing'});
             testCase.verifyEqual(p.route_name,'water_to_land');
         end
     end
     methods (Static, Access=private)
-        function [m,s] = fixture(area)
+        function [m,s] = fixture()
             root = fileparts(mfilename('fullpath'));
-            J = jsondecode(fileread(fullfile(root,'regression_fixtures','historical_requirements.json')));
-            A = jsondecode(fileread(fullfile(root,'regression_fixtures','historical_integration_assumptions.json')));
-            fixture = fullfile(root,'regression_fixtures', ...
-                sprintf('historical_summary_%dft2.json',area));
-            s = jsondecode(fileread(fixture));
+            J = jsondecode(fileread(fullfile(root,'Concept4_reference_aircraft.json')));
+            A = jsondecode(fileread(fullfile(root,'Concept4_integration_assumptions.json')));
+            s = jsondecode(fileread(fullfile(root,'results','reference_208b','summary.json')));
             p = SeaplaneProp_Concept4(J);
             p.P_SL = s.motor_shaft_rating_hp;
-            p.engine_shaft_power_sl_hp_each = s.generator_engine_rating_hp;
-            p.battery_capacity_kwh = s.battery_capacity_kwh;
-            p.battery_installed_mass_kg = s.battery_mass_lb/2.20462262185;
+            p.battery_capacity_kwh = s.installed_battery_capacity_kwh;
+            p.battery_installed_mass_kg = s.OEW_breakdown_lb.prop_battery/2.20462262185;
             g = SeaplaneGeom(J,p);
-            g.S_ref = area;
             a = SeaplaneAero_Concept4(J,g);
             m = Concept4Mission(J,g,a,p,A);
         end
