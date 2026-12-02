@@ -1,0 +1,8 @@
+Parameter,ReportedValue,Units,VerificationStatus
+Range,868.976,nmi,Modeled design range; installed usable fuel unverified
+Max TOGW,12101.6706034509,lb,PRELIMINARY estimated TOGW
+Wingspan,52.083333,ft,PRELIMINARY PASS fixed reference geometry
+Wing Area,279,ft²,PRELIMINARY model input
+Max Cruise,198.619039376301,KTAS,Preliminary calculated maximum steady-level cruise
+Fuselage Volume,764.184716727191,ft³,PRELIMINARY external station integration
+Wing Loading,43.3751634532289,psf,PRELIMINARY derived from estimated TOGW

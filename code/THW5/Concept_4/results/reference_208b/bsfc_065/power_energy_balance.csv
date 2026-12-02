@@ -1,0 +1,10 @@
+quantity,energy,unit
+turbine_shaft,2997.33595981842,kWh
+generator_terminals,2787.52244263113,kWh
+generator_DC_bus,2731.77199377851,kWh
+battery_DC_discharge,164.797005010923,kWh
+battery_DC_charge,102.258595972116,kWh
+motor_DC_demand,2794.31040281731,kWh
+motor_shaft,2547.85222528883,kWh
+net_pack_deficit,79.392623296098,kWh
+max_DC_balance_error,0,kW

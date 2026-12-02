@@ -12,6 +12,9 @@ classdef Concept4Sizing < handle
     end
     methods
         function obj = Concept4Sizing(J,assumptions)
+            if isfield(J.geometry,'wing_area_ft2')
+                error('C4:FixedWing','Use run_concept4_lightweight_fixedwing for the fixed reference case.');
+            end
             obj.J = J;
             obj.assumptions = assumptions;
             obj.prop = SeaplaneProp_Concept4(J);

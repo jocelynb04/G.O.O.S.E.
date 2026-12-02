@@ -17,9 +17,18 @@ classdef SeaplaneHydro_Concept4 < handle
             if weight_lb <= 0, error('C4:HydroWeight','Positive weight required.'); end
             f = obj.geom.float_data;
             maxvol = f.count*f.length_ft*f.beam_ft*f.height_ft*obj.H.float_block_coefficient;
-            needed = 1.8*weight_lb/obj.H.fresh_water_specific_weight_lb_ft3;
+            gamma = obj.H.fresh_water_specific_weight_lb_ft3;
+            reserve = obj.J.rfp_performance_requirements.freshwater_excess_buoyancy_fraction;
+            needed = (1+reserve)*weight_lb/gamma;
+            reference = c4_get(f,'reference_full_displacement_lb_each',[]);
+            if ~isempty(reference)
+                maxvol = f.count*reference/gamma;
+            end
             fraction = c4_get(obj.H,'verified_below_cabin_floor_volume_fraction',[]);
-            if isempty(fraction)
+            if ~isempty(reference) && maxvol+obj.H.verified_other_below_cabin_floor_volume_ft3 < needed
+                eligible = [];
+                status = 'FAIL_REFERENCE_FLOAT_DISPLACEMENT';
+            elseif isempty(fraction)
                 eligible = [];
                 status = 'NOT_ASSESSED';
             else
@@ -31,9 +40,16 @@ classdef SeaplaneHydro_Concept4 < handle
                 end
             end
             result = struct('weight_lb',weight_lb,'required_180pct_displacement_ft3',needed, ...
+                'required_displacement_lb',needed*gamma,'full_float_displacement_lb',maxvol*gamma, ...
+                'full_float_only_max_weight_at_reserve_lb',maxvol*gamma/(1+reserve), ...
+                'float_displacement_shortfall_lb',max(0,(needed-maxvol)*gamma), ...
+                'displacement_basis','box_coefficient_estimate', ...
                 'external_float_volume_ft3',maxvol,'external_float_only_screen_pass',maxvol>=needed, ...
                 'verified_eligible_volume_ft3',eligible,'rfp_below_cabin_floor_screen',status, ...
                 'adjacent_compartments_flooding','NOT_ASSESSED','heel_20deg','NOT_ASSESSED');
+            if ~isempty(reference)
+                result.displacement_basis = 'published_8750_amphibious_full_displacement';
+            end
         end
         function result = hydrostatics(obj,weight_lb)
             f = obj.geom.float_data;

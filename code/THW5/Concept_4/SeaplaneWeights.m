@@ -43,17 +43,22 @@ classdef SeaplaneWeights < handle
             bd.horizontal_tail = W.unit_weight_horizontal_tail_psf*g.S_ht;
             bd.vertical_tail = W.unit_weight_vertical_tail_psf*W.cruciform_fin_factor*g.S_vt;
             bd.fuselage_hull = W.unit_weight_fuselage_psf*W.hull_factor*g.S_wet_fuselage;
-            if ~strcmp(W.float_weight_model, 'fraction_of_W_TO')
-                error('C4:FloatWeight', 'Only fraction_of_W_TO float weight model is implemented.');
-            end
-            bd.floats = W.float_weight_fraction*W_TO;
-            bd.float_attachment = W.float_attachment_fraction*W_TO;
-            if strcmp(W.landing_gear_variant, 'amphibious')
-                bd.landing_gear = W.landing_gear_fraction*W_TO;
-            elseif strcmp(W.landing_gear_variant, 'none')
-                bd.landing_gear = 0;
-            else
-                error('C4:Gear', 'Unknown landing gear variant.');
+            switch W.float_weight_model
+                case 'installed_amphibious_system'
+                    bd.float_system = W.float_system_installed_weight_lb;
+                case 'fraction_of_W_TO'
+                    bd.floats = W.float_weight_fraction*W_TO;
+                    bd.float_attachment = W.float_attachment_fraction*W_TO;
+                    switch W.landing_gear_variant
+                        case 'amphibious'
+                            bd.landing_gear = W.landing_gear_fraction*W_TO;
+                        case 'none'
+                            bd.landing_gear = 0;
+                        otherwise
+                            error('C4:Gear', 'Unknown landing gear variant.');
+                    end
+                otherwise
+                    error('C4:FloatWeight', 'Unknown float weight model.');
             end
             masses = obj.prop.installed_mass_breakdown();
             names = fieldnames(masses);

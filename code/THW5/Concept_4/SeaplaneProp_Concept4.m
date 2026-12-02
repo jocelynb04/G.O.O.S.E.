@@ -38,8 +38,12 @@ classdef SeaplaneProp_Concept4 < handle
             obj.P_SL = P.P_SL_hp;
             obj.n_motors = P.n_motors;
             obj.n_generators = P.n_generators;
-            obj.n_engines = obj.n_generators;
-            obj.engine_shaft_power_sl_hp_each = P.generator_engine_shaft_power_sl_hp_each;
+            obj.n_engines = c4_get(P,'n_engines',obj.n_generators);
+            if isfield(P,'engine_max_continuous_shaft_kw')
+                obj.engine_shaft_power_sl_hp_each = P.engine_max_continuous_shaft_kw/0.7456998715822702;
+            else
+                obj.engine_shaft_power_sl_hp_each = P.generator_engine_shaft_power_sl_hp_each;
+            end
             obj.battery_capacity_kwh = P.battery_capacity_kwh;
             obj.battery_initial_soc = P.battery_initial_soc;
             obj.battery_min_soc = P.battery_min_soc;
@@ -78,16 +82,28 @@ classdef SeaplaneProp_Concept4 < handle
             rho = isa_atmosphere_C4(altitude_ft);
             sigma = rho.rho_kg_m3 / 1.225;
         end
-        function kW = generator_available_bus_kw(obj, altitude_ft, failed_generators)
+        function [kW, terminal_kw, shaft_kw] = generator_available_bus_kw(obj, altitude_ft, failed_generators, failed_engines)
             if nargin < 3, failed_generators = 0; end
-            if failed_generators < 0 || failed_generators > obj.n_generators
-                error('C4:GeneratorFailure', 'Invalid failed generator count.');
+            if nargin < 4, failed_engines = 0; end
+            validateattributes(failed_generators,{'numeric'}, ...
+                {'scalar','integer','nonnegative','<=',obj.n_generators});
+            validateattributes(failed_engines,{'numeric'}, ...
+                {'scalar','integer','nonnegative','<=',obj.n_engines});
+            P = obj.J.propulsion;
+            machines = obj.n_generators-failed_generators;
+            if isfield(P,'engine_max_continuous_shaft_kw')
+                lapse = (obj.sigma_isa(altitude_ft)/obj.sigma_isa(0))^obj.generator_lapse_exponent;
+                shaft_kw = (obj.n_engines-failed_engines)*P.engine_max_continuous_shaft_kw*lapse;
+                terminal_kw = min([shaft_kw*obj.eta_generator, ...
+                    machines*P.generator_electrical_kw_each, P.generator_electrical_limit_kw]);
+            else
+                lapse = obj.sigma_isa(altitude_ft)^obj.generator_lapse_exponent;
+                engines = max(0,machines-failed_engines);
+                shaft_kw = engines*obj.engine_shaft_power_sl_hp_each*0.7456998715822702 ...
+                    *obj.generator_continuous_fraction*lapse;
+                terminal_kw = shaft_kw*obj.eta_generator;
             end
-            HP_TO_KW = 0.7456998715822702;
-            n = obj.n_generators - failed_generators;
-            hp = obj.engine_shaft_power_sl_hp_each*obj.generator_continuous_fraction * ...
-                obj.sigma_isa(altitude_ft)^obj.generator_lapse_exponent;
-            kW = n*hp*HP_TO_KW*obj.eta_generator*obj.eta_rectifier;
+            kW = terminal_kw*obj.eta_rectifier;
         end
         function kw = motor_bus_kw(obj, shaft_hp)
             if ~isfinite(shaft_hp) || shaft_hp < 0
@@ -129,12 +145,14 @@ classdef SeaplaneProp_Concept4 < handle
                 phi = c4_get(obj.J.propulsion.phi, phase, 0);
             end
         end
-        function r = power_balance(obj, shaft_hp, duration_hr, alt_ft, phase, soc, battery_target, failed_generators, failed_motors, motor_rating)
+        function r = power_balance(obj, shaft_hp, duration_hr, alt_ft, phase, soc, battery_target, failed_generators, failed_motors, motor_rating, sizing_probe, failed_engines)
             if nargin < 6 || isempty(soc), soc = obj.battery_initial_soc; end
             if nargin < 7 || isempty(battery_target), battery_target = obj.get_phi(phase); end
             if nargin < 8 || isempty(failed_generators), failed_generators = 0; end
             if nargin < 9 || isempty(failed_motors), failed_motors = 0; end
             if nargin < 10 || isempty(motor_rating), motor_rating = 'continuous'; end
+            if nargin < 11, sizing_probe = false; end
+            if nargin < 12, failed_engines = 0; end
             if ~isscalar(duration_hr) || ~isfinite(duration_hr) || duration_hr < 0
                 error('C4:Duration', 'Duration must be finite and nonnegative.');
             end
@@ -163,7 +181,7 @@ classdef SeaplaneProp_Concept4 < handle
             if electric_only
                 available_gen_kw = 0;
             else
-                available_gen_kw = obj.generator_available_bus_kw(alt_ft, failed_generators);
+                available_gen_kw = obj.generator_available_bus_kw(alt_ft, failed_generators, failed_engines);
             end
             target_gen_kw = max(0, motor_kw*(1-battery_target));
             gen_to_motor_kw = min([motor_kw target_gen_kw available_gen_kw]);
@@ -180,7 +198,12 @@ classdef SeaplaneProp_Concept4 < handle
             if bat_to_motor_kw > 1e-9, charge_kw = 0; end
             battery_bus_kw = bat_to_motor_kw-charge_kw;
             generator_bus_kw = gen_to_motor_kw+charge_kw;
-            if battery_bus_kw > obj.battery_discharge_limit_bus_kw()+1e-9
+            if sizing_probe && isempty(obj.battery_installed_mass_kg)
+                discharge_limit = obj.battery_max_discharge_bus_kw;
+            else
+                discharge_limit = obj.battery_discharge_limit_bus_kw();
+            end
+            if battery_bus_kw > discharge_limit+1e-9
                 error('C4:PowerUnavailable', 'Installed battery discharge limit exceeded.');
             end
             if battery_bus_kw >= 0
@@ -195,15 +218,20 @@ classdef SeaplaneProp_Concept4 < handle
             if soc_end > obj.battery_max_soc+1e-9
                 error('C4:PowerUnavailable', 'Charge exceeds maximum battery SOC.');
             end
-            engine_shaft_hp = generator_bus_kw/(obj.eta_generator*obj.eta_rectifier)/0.7456998715822702;
+            generator_terminal_kw = generator_bus_kw/obj.eta_rectifier;
+            engine_shaft_kw = generator_terminal_kw/obj.eta_generator;
+            engine_shaft_hp = engine_shaft_kw/0.7456998715822702;
             fuel_lb = engine_shaft_hp*obj.BSFC*duration_hr;
             r = struct('phase', phase, 'shaft_power_hp', shaft_hp, 'duration_hr', duration_hr, ...
                 'generator_bus_kw', generator_bus_kw, 'generator_available_bus_kw', available_gen_kw, ...
+                'generator_terminal_kw', generator_terminal_kw, 'turbine_shaft_kw', engine_shaft_kw, ...
+                'motor_shaft_kw', shaft_hp*0.7456998715822702, ...
                 'motor_bus_kw', motor_kw, 'battery_bus_kw', battery_bus_kw, ...
                 'pack_energy_change_kwh', delta_energy_kwh, 'fuel_burn_lb', fuel_lb, ...
                 'soc_start', soc, 'soc_end', max(obj.battery_min_soc,min(obj.battery_max_soc,soc_end)), ...
                 'operating_motors', obj.n_motors-failed_motors, ...
                 'operating_generators', obj.n_generators-failed_generators, ...
+                'available_turbines', obj.n_engines-failed_engines, ...
                 'electric_only', electric_only);
         end
         function b = battery_mass_breakdown(obj, min_usable_energy_kwh, peak_battery_bus_kw)
@@ -226,10 +254,19 @@ classdef SeaplaneProp_Concept4 < handle
             kg_lb = 2.20462262185;
             motor_kw = obj.P_SL*hp_kw;
             inv_kw = obj.motor_bus_kw(obj.P_SL);
-            engine_kw = obj.n_generators*obj.engine_shaft_power_sl_hp_each*hp_kw;
-            gen_electric_kw = engine_kw*obj.eta_generator;
+            if isfield(P,'engine_max_continuous_shaft_kw')
+                engine_kw = obj.n_engines*P.engine_max_continuous_shaft_kw;
+                gen_electric_kw = obj.n_generators*P.generator_electrical_kw_each;
+            else
+                engine_kw = obj.n_engines*obj.engine_shaft_power_sl_hp_each*hp_kw;
+                gen_electric_kw = engine_kw*obj.eta_generator;
+            end
             battery = obj.battery_mass_breakdown();
-            b = struct('battery_lb',battery.battery_mass_lb, ...
+            battery_mass_lb = battery.battery_mass_lb;
+            if ~isempty(obj.battery_installed_mass_kg)
+                battery_mass_lb = obj.battery_installed_mass_kg*kg_lb;
+            end
+            b = struct('battery_lb',battery_mass_lb, ...
                 'motors_lb',motor_kw/P.motor_specific_power_kw_per_kg*kg_lb, ...
                 'motor_inverters_lb',inv_kw/P.inverter_specific_power_kw_per_kg*kg_lb, ...
                 'generators_lb',gen_electric_kw/P.generator_specific_power_kw_per_kg*kg_lb, ...

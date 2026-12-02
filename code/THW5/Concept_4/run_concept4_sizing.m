@@ -1,18 +1,18 @@
 function result = run_concept4_sizing(requirements_filename,assumptions_filename,output_dir)
 here = fileparts(mfilename('fullpath'));
 if nargin < 1 || isempty(requirements_filename)
-    requirements_filename = fullfile(here,'concept4_aero_hydro_requirements.json');
+    requirements_filename = fullfile(here,'regression_fixtures','historical_requirements.json');
 end
 if nargin < 2 || isempty(assumptions_filename)
-    assumptions_filename = fullfile(here,'Concept4_integration_assumptions.json');
+    assumptions_filename = fullfile(here,'regression_fixtures','historical_integration_assumptions.json');
 end
 if nargin < 3 || isempty(output_dir)
-    output_dir = fullfile(here,'results');
+    output_dir = fullfile(here,'results','legacy_reproduction');
 end
 J = jsondecode(fileread(requirements_filename));
 assumptions = jsondecode(fileread(assumptions_filename));
 solver = Concept4Sizing(J,assumptions);
-result = sizing_mainloop(solver);
+result = solver.run();
 if ~isfolder(output_dir), mkdir(output_dir); end
 write_json_C4(fullfile(output_dir,'sizing_results.json'),result);
 if ~isempty(result.history)

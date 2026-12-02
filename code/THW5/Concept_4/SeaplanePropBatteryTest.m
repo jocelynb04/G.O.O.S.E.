@@ -79,7 +79,7 @@ classdef SeaplanePropBatteryTest < matlab.unittest.TestCase
     methods (Static, Access=private)
         function [p,s] = fixture(area)
             root = fileparts(mfilename('fullpath'));
-            J = jsondecode(fileread(fullfile(root,'concept4_aero_hydro_requirements.json')));
+            J = jsondecode(fileread(fullfile(root,'regression_fixtures','historical_requirements.json')));
             s = jsondecode(fileread(fullfile(root,'results', ...
                 sprintf('fixedwing_%d',area),'summary.json')));
             p = SeaplaneProp_Concept4(J);

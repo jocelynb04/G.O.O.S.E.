@@ -9,7 +9,7 @@ Initial figures were generated 16 November 2026 in MATLAB 26.2.0.3433840 (R2026b
 - `candidate_comparison.{png,pdf,fig}` reads all three current `../fixedwing_*/summary.json` files. `verified_candidate_comparison.csv` contains every scalar numeric/logical summary field without rounding. Six panels show gross weight, mission fuel, battery capacity, installed shaft ratings, final SOC and team-target margin. Points connect the three evaluated candidates only; they do not establish an interpolated optimum.
 - `sizing_convergence.{png,pdf,fig}` reads the three existing iteration histories and plots absolute CalculatedWeight_lb minus InputWeight_lb. All finite; monotonically decreasing magnitude; zero sign reversals. Final residuals: -0.0499969453, -0.0460976056 and +0.0396273150 lb. These differ from the independent final summary closure check.
 - Actual-candidate/convergence figures were assembled from those saved outputs using inline MATLAB plotting commands during finalization; no new MATLAB source or engineering calculation was introduced. Editable FIGs and full-precision comparison CSV are supplied.
-- The preexisting `concept4_constraint_final_candidates.png/.fig` was not regenerated or changed and must not be used as a final current-candidate figure.
+- The superseded draft candidate figure was removed during the reference-case cleanup. The final archived constraint figure and candidate data are retained.
 - Constraint regeneration emitted no MATLAB warning. Fixed-weight screen shading excludes battery, water performance and real motor-out effects. All plots retain preliminary/pre-downselect interpretation.
 
 Historical candidate summaries/histories, baseline backups, engineering sources and active JSON inputs are outside this figure update.

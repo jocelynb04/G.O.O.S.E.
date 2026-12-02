@@ -1,4 +1,8 @@
 function report = Concept4Verification(J,result,solver)
+if isfield(J.geometry,'wing_area_ft2')
+    report = reference_checks(J,result);
+    return
+end
 state = result.state;
 solver.write_design(state);
 rfp = J.rfp_performance_requirements;
@@ -9,6 +13,7 @@ else
     f = result.final;
     flight = f.mission;
 end
+
 checks = struct();
 payload_target = rfp.n_passengers_min*(rfp.W_passenger_lbf+rfp.W_baggage_per_passenger_lbf) ...
     + rfp.n_pilots*rfp.W_pilot_lbf;
@@ -90,4 +95,35 @@ elseif r.hp <= available
 else
     out = struct('status','PRELIMINARY_POWER_SCREEN_FAIL','required_shaft_hp',r.hp);
 end
+end
+
+function report = reference_checks(J,result)
+R = J.rfp_performance_requirements;
+g = result.geom;
+span_status = 'FAIL';
+if g.b < R.maximum_wingspan_ft_strictly_below
+    span_status = 'PRELIMINARY_GEOMETRY_PASS';
+end
+buoyancy = result.hydro.buoyancy_screen(result.weight_lb);
+target = result.hydro.buoyancy_screen(J.sizing.optional_team_MTOW_target_lbf);
+checks = struct('wingspan',struct('status',span_status,'span_ft',g.b, ...
+    'limit_ft',R.maximum_wingspan_ft_strictly_below), ...
+    'buoyancy',struct('status',buoyancy.rfp_below_cabin_floor_screen, ...
+    'evaluated_weight',buoyancy,'team_target_weight',target), ...
+    'power_capability',table2struct(result.capability), ...
+    'water_takeoff_2000ft','NOT_VERIFIED_HUMP_ACCELERATION_AND_OBSTACLE_CLEARANCE', ...
+    'water_landing_2000ft','NOT_VERIFIED_LANDING_MODEL_MISSING', ...
+    'range_and_reserve',struct('status','NOT_ASSESSED','required_range_nmi',R.required_range_nmi, ...
+    'reserve_min',R.ifr_reserve_time_min,'mission_fuel_lb',[],'initial_soc',[],'final_soc',[]), ...
+    'turbine_out_endurance','NOT_VERIFIED', ...
+    'generator_machine_out_endurance','NOT_VERIFIED', ...
+    'no_shore_charge','NOT_VERIFIED_OPERATIONAL_RECHARGE', ...
+    'flooding_heel_crosswind_dock_seastate_ifr_fiki_cabin_noise','NOT_VERIFIED');
+if ~isempty(result.mission)
+    checks.range_and_reserve.status = 'MISSION_MODELED_UNVERIFIED_ASSUMPTIONS';
+    checks.range_and_reserve.mission_fuel_lb = result.mission.total_fuel_lb;
+    checks.range_and_reserve.initial_soc = result.mission.segments(1).soc_start;
+    checks.range_and_reserve.final_soc = result.mission.soc_end;
+end
+report = struct('summary_status','PRELIMINARY_SCREENS_ONLY','checks',checks);
 end

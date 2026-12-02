@@ -1,138 +1,60 @@
-function out = run_concept4_constraints_12500()
+function out = run_concept4_constraints_12500(reference, output_dir)
 root = fileparts(mfilename('fullpath'));
-J = jsondecode(fileread(fullfile(root,'concept4_aero_hydro_requirements.json')));
+J = jsondecode(fileread(fullfile(root,'Concept4_reference_aircraft.json')));
 A = jsondecode(fileread(fullfile(root,'Concept4_integration_assumptions.json')));
-W = 12500;
-P = SeaplaneProp_Concept4(J);
-G = SeaplaneGeom(J,P);
-D = SeaplaneAero_Concept4(J,G);
-AR = G.AR;
-span_rfp = J.rfp_performance_requirements.maximum_wingspan_ft_strictly_below;
-span_design = span_rfp - A.span_design_margin_ft;
-ws_span_rfp = W*AR/span_rfp^2;
-ws_span_design = W*AR/span_design^2;
-ws_limits = J.constraints.wing_loading_range_psf;
-ws_min = max(ws_limits(1),ws_span_design);
-ws_max = ws_limits(2);
-if ws_min >= ws_max
-    error('C4:Constraints','No wing-loading range satisfies the span design limit.');
+if nargin < 1 || isempty(reference)
+    reference = run_concept4_lightweight_fixedwing([],[]);
 end
-N = max(50,round(J.constraints.wing_loading_points));
-WS = linspace(ws_min,ws_max,N)';
-S = W./WS;
-span = sqrt(AR*S);
-cruise_hp = nan(N,1);
-climb_sl_hp = nan(N,1);
-climb_10k_hp = nan(N,1);
-oei_ideal_hp = nan(N,1);
-motor_cruise_hp = nan(N,1);
-motor_climb_sl_hp = nan(N,1);
-motor_climb_10k_hp = nan(N,1);
-motor_required_hp = nan(N,1);
-generator_required_hp = nan(N,1);
-valid = false(N,1);
-f_cont = P.motor_continuous_fraction;
-eta_gen_chain = P.eta_generator*P.eta_rectifier;
-eta_gen_cont = P.generator_continuous_fraction;
-phi_climb = J.propulsion.phi.climb;
-motor_margin = 1 + A.motor_power_margin_fraction;
-generator_margin = 1 + A.generator_power_margin_fraction;
-kw_per_hp = 0.7456998715822702;
-for k = 1:N
-    G.S_ref = S(k);
-    c = constraint_cruise_speed_C4(W,S(k),10000,180,D,P.eta_p_cruise);
-    c0 = c4_required_climb_hp(W,S(k),0,2000,D,P.eta_p_climb,A.design_constraint_speed_samples);
-    c10 = c4_required_climb_hp(W,S(k),10000,500,D,P.eta_p_climb,A.design_constraint_speed_samples);
-    if isempty(c) || isempty(c0) || isempty(c10)
-        continue
+if nargin < 2
+    output_dir = fullfile(root,'results','reference_208b');
+end
+p = SeaplaneProp_Concept4(J);
+g = SeaplaneGeom(J,p);
+a = SeaplaneAero_Concept4(J,g);
+h = SeaplaneHydro_Concept4(J,g,a);
+if reference.wing_area_ft2 ~= g.S_ref || reference.wing_span_ft ~= g.b
+    error('C4:FixedWing','Constraint reference must match the configured wing.');
+end
+p.P_SL = reference.motor_shaft_rating_hp;
+has_pack = ~isempty(reference.installed_battery_capacity_kwh);
+if has_pack
+    p.battery_capacity_kwh = reference.installed_battery_capacity_kwh;
+    p.battery_installed_mass_kg = reference.OEW_breakdown_lb.prop_battery/2.20462262185;
+end
+Wteam = J.sizing.optional_team_MTOW_target_lbf;
+weights = linspace(J.constraints.wing_loading_range_psf(1)*g.S_ref, ...
+    J.constraints.wing_loading_range_psf(2)*g.S_ref,A.design_constraint_wing_loading_points)';
+weights = unique([weights; Wteam; reference.weight_lb]);
+stall_q = 0.5*isa_atmosphere_C4(0).rho_slug_ft3*(A.landing_stall_screen_kias*1.687809857)^2;
+stall_ws = stall_q*a.CLmax_landing/A.landing_stall_screen_weight_ratio;
+R = J.rfp_performance_requirements;
+blocks = cell(numel(weights),1);
+for k = 1:numel(weights)
+    W = weights(k);
+    T = c4_reference_capability(J,A,g,a,p,W);
+    if ~has_pack
+        T.available_battery_bus_kw(:) = NaN;
+        requires_pack = T.required_battery_bus_kw>0 & ...
+            T.status~="UNVERIFIED_FAILED_PROP_DRAG_AND_YAW";
+        T.status(requires_pack) = "NO_INSTALLED_PACK_CLOSED";
     end
-    cruise_hp(k) = c.hp;
-    climb_sl_hp(k) = c0.hp;
-    climb_10k_hp(k) = c10.hp;
-    motor_cruise_hp(k) = c.hp/f_cont*motor_margin;
-    motor_climb_sl_hp(k) = c0.hp/f_cont*motor_margin;
-    motor_climb_10k_hp(k) = c10.hp/f_cont*motor_margin;
-    motor_required_hp(k) = max([motor_cruise_hp(k),motor_climb_sl_hp(k),motor_climb_10k_hp(k)]);
-    bus_cruise = P.motor_bus_kw(c.hp);
-    bus_climb_sl = P.motor_bus_kw(c0.hp)*(1-phi_climb);
-    bus_climb_10k = P.motor_bus_kw(c10.hp)*(1-phi_climb);
-    gen_cruise = bus_cruise/(eta_gen_chain*eta_gen_cont*kw_per_hp*P.sigma_isa(10000)^P.generator_lapse_exponent*P.n_generators);
-    gen_climb_sl = bus_climb_sl/(eta_gen_chain*eta_gen_cont*kw_per_hp*P.sigma_isa(0)^P.generator_lapse_exponent*P.n_generators);
-    gen_climb_10k = bus_climb_10k/(eta_gen_chain*eta_gen_cont*kw_per_hp*P.sigma_isa(10000)^P.generator_lapse_exponent*P.n_generators);
-    generator_required_hp(k) = max([gen_cruise,gen_climb_sl,gen_climb_10k])*generator_margin;
-    oe = c4_required_climb_hp(W,S(k),0,450,D,P.eta_p_climb,A.design_constraint_speed_samples);
-    if ~isempty(oe)
-        oei_ideal_hp(k) = oe.hp/f_cont*P.n_motors/(P.n_motors-1)*motor_margin;
-    end
-    valid(k) = span(k)<span_rfp;
+    n = height(T);
+    T.weight_lb = repmat(W,n,1);
+    T.wing_area_ft2 = repmat(g.S_ref,n,1);
+    T.wing_span_ft = repmat(g.b,n,1);
+    T.wing_loading_psf = T.weight_lb/g.S_ref;
+    T.span_screen_pass = repmat(g.b<R.maximum_wingspan_ft_strictly_below,n,1);
+    T.provisional_landing_stall_screen_pass = T.wing_loading_psf<=stall_ws;
+    buoyancy = h.buoyancy_screen(W);
+    T.float_displacement_shortfall_lb = repmat(buoyancy.float_displacement_shortfall_lb,n,1);
+    blocks{k} = T;
 end
-T = table(WS,S,span,cruise_hp,climb_sl_hp,climb_10k_hp, ...
-    motor_cruise_hp,motor_climb_sl_hp,motor_climb_10k_hp, ...
-    motor_required_hp,generator_required_hp,oei_ideal_hp,valid, ...
-    'VariableNames',{'WS_psf','S_ft2','span_ft','cruise_shaft_hp', ...
-    'climb_2000_shaft_hp','climb_500_shaft_hp','motor_cruise_rated_hp', ...
-    'motor_climb_2000_rated_hp','motor_climb_500_rated_hp', ...
-    'motor_required_rated_hp','generator_required_engine_hp', ...
-    'oei_idealized_rated_hp','span_screen'});
-valid_idx = find(valid & isfinite(motor_required_hp) & isfinite(generator_required_hp));
-if isempty(valid_idx)
-    error('C4:Constraints','No preliminary cruise/climb point passed the screens.');
+sweep = vertcat(blocks{:});
+out = struct('data',sweep,'team_target_weight_lb',Wteam, ...
+    'reference_weight_lb',reference.weight_lb,'reference_weight_converged',reference.converged, ...
+    'landing_stall_screen_W_by_S_psf',stall_ws,'team_target',sweep(sweep.weight_lb==Wteam,:));
+if ~isempty(output_dir)
+    if ~isfolder(output_dir), mkdir(output_dir); end
+    writetable(sweep,fullfile(output_dir,'constraint_weight_sweep.csv'));
 end
-[~,ii] = min(motor_required_hp(valid_idx));
-selected_idx = valid_idx(ii);
-selected = T(selected_idx,:);
-folder = fullfile(root,'results','constraints_12500');
-if ~isfolder(folder)
-    mkdir(folder)
-end
-writetable(T,fullfile(folder,'constraint_sweep_12500.csv'));
-f1 = figure('Name','Concept 4 matching diagram: electric motor rating');
-plot(WS,motor_cruise_hp,'LineWidth',1.5)
-hold on
-plot(WS,motor_climb_sl_hp,'LineWidth',1.5)
-plot(WS,motor_climb_10k_hp,'LineWidth',1.5)
-plot(WS,motor_required_hp,'k','LineWidth',2.2)
-plot(WS,oei_ideal_hp,'--','LineWidth',1)
-plot(WS(selected_idx),motor_required_hp(selected_idx),'ko','MarkerFaceColor','k','HandleVisibility','off')
-xline(ws_span_design,':','64-ft design span','HandleVisibility','off')
-xlabel('Wing loading W/S (lb/ft^2)')
-ylabel('Required installed electric motor peak rating (hp)')
-title('Concept 4: Preliminary matching constraints at 12,500 lb')
-legend('180 KTAS, 10,000 ft','ROC 2000 fpm, MSL', ...
-    'ROC 500 fpm, 10,000 ft','Governing AEO motor rating', ...
-    'OEI idealized ONLY, excludes failure drag/yaw','Location','best')
-grid on
-saveas(f1,fullfile(folder,'motor_matching_12500.png'));
-f2 = figure('Name','Concept 4 matching diagram: motor power loading');
-plot(WS,W./motor_required_hp,'k','LineWidth',2)
-hold on
-plot(WS(selected_idx),W/motor_required_hp(selected_idx),'ko','MarkerFaceColor','k')
-xline(ws_span_design,':','64-ft design span','HandleVisibility','off')
-xlabel('Wing loading W/S (lb/ft^2)')
-ylabel('Motor power loading W/P (lb/hp)')
-title('Concept 4: Preliminary electric motor W/P at 12,500 lb')
-grid on
-saveas(f2,fullfile(folder,'motor_power_loading_12500.png'));
-f3 = figure('Name','Concept 4: turbogenerator rating');
-plot(WS,generator_required_hp,'LineWidth',1.6)
-hold on
-plot(WS(selected_idx),generator_required_hp(selected_idx),'ko','MarkerFaceColor','k')
-xline(ws_span_design,':','64-ft design span','HandleVisibility','off')
-xlabel('Wing loading W/S (lb/ft^2)')
-ylabel('Required engine shaft rating per generator (hp)')
-title('Concept 4: Preliminary turbogenerator rating at 12,500 lb')
-grid on
-saveas(f3,fullfile(folder,'generator_rating_12500.png'));
-out = struct('weight_lb',W,'status','PRELIMINARY_CRUISE_CLIMB_SPAN_ONLY', ...
-    'selected_minimum_motor_rating',selected,'wing_loading_from_strict_span_psf',ws_span_rfp, ...
-    'wing_loading_from_design_span_psf',ws_span_design,'candidates',T, ...
-    'note','Motor minimum is not a mass-optimal or RFP-feasible final design. Water takeoff/landing, battery, OEI and 12500-lb mass closure remain unverified.');
-fprintf('Fixed comparison weight: %.0f lb\n',W)
-fprintf('Span design bound: W/S >= %.3f lb/ft^2\n',ws_span_design)
-fprintf('Minimum motor-rating point: W/S = %.2f lb/ft^2, S = %.2f ft^2, span = %.2f ft\n', ...
-    selected.WS_psf,selected.S_ft2,selected.span_ft)
-fprintf('Motor nameplate rating: %.1f hp\n',selected.motor_required_rated_hp)
-fprintf('Turbogenerator engine rating: %.1f hp\n',selected.generator_required_engine_hp)
-fprintf('NOT VERIFIED: battery-only water takeoff, water landing, OEI failed-prop yaw/drag, 12500-lb mass closure\n')
-fprintf('Results: %s\n',folder)
 end

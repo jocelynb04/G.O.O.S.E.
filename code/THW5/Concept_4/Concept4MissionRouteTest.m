@@ -153,8 +153,8 @@ classdef Concept4MissionRouteTest < matlab.unittest.TestCase
     methods (Static, Access=private)
         function [m,s] = fixture(area)
             root = fileparts(mfilename('fullpath'));
-            J = jsondecode(fileread(fullfile(root,'concept4_aero_hydro_requirements.json')));
-            A = jsondecode(fileread(fullfile(root,'Concept4_integration_assumptions.json')));
+            J = jsondecode(fileread(fullfile(root,'regression_fixtures','historical_requirements.json')));
+            A = jsondecode(fileread(fullfile(root,'regression_fixtures','historical_integration_assumptions.json')));
             fixture = fullfile(root,'regression_fixtures', ...
                 sprintf('historical_summary_%dft2.json',area));
             s = jsondecode(fileread(fixture));

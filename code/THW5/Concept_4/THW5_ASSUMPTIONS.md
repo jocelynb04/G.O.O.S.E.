@@ -1,4 +1,31 @@
-# THW5 Concept 4 — principal assumptions and evidence
+# Concept 4 reference assumptions and evidence
+
+| Item | Reference case and evidence |
+| --- | --- |
+| Wing | 279.0 ft² and 52.083333 ft from the team model `OpenVSP Models/Cessna208(Orig) - Final(Original).vsp3`. The 208B G1000 POH lists 279.4 ft² and includes strobes in the span. The model follows the team area convention and uses 0.728 taper and 17%/12% root/tip thickness. |
+| Fuselage | 41.5-ft OpenVSP body and eight exterior stations. The model estimates wetted area from integrated widths and heights using the existing empirical factor. Cabin fit and egress remain unverified. |
+| Tail and DEP | 84.0 ft2 horizontal area, 60.2 ft2 vertical area and 50% fin-height mounting are project design targets. The NTSB Otter three-view gives a horizontal span of 21 ft 2 in. The 8.94-ft fin height, leading-edge stations, sweeps and tapers come from Concept04 CAD. Retain six DEP motors and nacelles. |
+| Floats | Wipline 8750 dimensions of 31.75 × 3.5 × 3.25 ft, 8,240 lb full displacement per float, and 1,678 lb for the complete reference amphibious installation. The team OpenVSP model supplies the 7.2-ft spacing. Support geometry, hydrostatic coefficients, KG, trim, and deadrise are provisional. The buoyancy screen uses published displacement. |
+| Propulsion | PT6A-67D 906 kW continuous shaft and 954 kW five-minute takeoff shaft from EASA. Safran’s TG600 uses an Arrano and two GENeUS machines for 600 kW electrical. Concept 4 assumes two 300-kW machines upstream of rectification and a common PT6A-67D. Generation efficiency 0.93, rectification 0.98, density lapse exponent 0.8, component power-density masses, and primary CODR 0.45 lb/(shp hr) BSFC are provisional. Installed power and fuel-flow maps, coupling, and cooling are open. |
+| Battery and dispatch | Keep 0.30 kWh/kg, 2.0 kW/kg, efficiencies, SOC bounds, and charge/discharge ceilings. Size from mission energy, mission peak power, and instantaneous AEO capability demand. The mission’s 0.4 climb share and −0.08 cruise charge request remain subject to available power. Positive final SOC does not establish a self-sustaining turnaround. |
+| Water performance | The 900-shp/two-minute takeoff allowance remains an energy input. Displacement/hump resistance, actual propeller thrust, acceleration, and obstacle clearance remain unverified. |
+
+Sources [208B POH](https://data.tmorris.net/aviation/poh/rsv/doc/cessna-poh/Cessna_208_C208B-G1000_Grandcaravan_POH-PIM_2008.pdf#page=16) · [Wipaire 8750](https://www.wipaire.com/wipline-floats/wipline-8750-floats/) · [Wipaire service manual](https://www.wipaire.com/wp-content/uploads/2016/10/1005723_RevE.pdf#page=21) · [DHC-3 museum reference](https://ingenium.ca/aviation/en/collection-highlight/de-havilland-canada-dhc-3-otter/) · [EASA PT6A type certificate](https://www.easa.europa.eu/es/downloads/7787/en) · [Safran TG600](https://www.safran-group.com/pressroom/electra-and-safran-reach-development-and-production-agreement-tg600-turbogenerator-power-el9-hybrid-2026-07-15)
+
+## Reference integration screens
+
+Tail arms are geometric distances between quarter-MAC stations. The team 208B CAD supplies the wing root leading edge at 10.8 ft from the fuselage origin and the 41.5-ft body. The older Concept04 CAD supplies the horizontal and vertical root leading edges at 35 and 32 ft. The longitudinal envelope check verifies the fin root lies within the body length and the stabilizer root chord lies within the fin chord at the 50% mounting height. The existing Concept04 drawing uses another wing and fuselage. Its stations supply preliminary packaging inputs. Structural attachments, 3D clearance, CG range, tail loads, trim, stability and controllability require analysis. [DHC-3 three-view](https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=CEN19MA141AB+Airworthiness+Appendix+A+-+Figures-Rel.pdf&ID=9063077#page=2)
+
+The Wipline 13000 amphibian comparator publishes 12,442 lb full displacement per side, 2,163 lb system weight including installed amphibious gear on the Twin Otter, and a 32-ft-5-in by 4-ft-3-in by 3-ft-9-in hull envelope. At the 7.2-ft reference spacing, bare hulls have a 2.95-ft inner gap. This checks only hull overlap. The CSV separates the 485-lb published system weight delta and a hull-only parasite drag estimate from unknown Concept 4 attachment mass, landing loads, waterplanes, step/CG alignment, clearance and eligible compartment volume. The 8750 remains the modeled installation. [Wipaire 13000 specifications](https://www.wipaire.com/wipline-floats/wipline-13000-floats/)
+
+The active polar uses 279 ft2, fixed span, component wetted-area estimates, and unchanged assumed CLmax of 1.5/1.8/2.2 clean/takeoff/landing. A verified component-level CompGeom export for the revised configuration was unavailable. The model includes floats, generic float supports and six nacelles. Separate wing braces, detailed float spreader/wire/gear interference and turbine inlet/exhaust/cooling drag remain unquantified. Component drag estimates include both revised tails. No Cessna or DEP performance validation follows from the polar.
+
+The generation contingency table uses maximum available continuous power and the instantaneous electrical shortfall for sea-level climb and 10,000-ft cruise. The takeoff turbine rating is a published datum, while electric takeoff uses the modeled motor peak envelope. No verified peak motor duration or thermal limit is available. The shortfall table does not model failure endurance, transients or isolation hardware.
+
+## Historical variable-wing THW5 trade
+
+The remainder records the earlier 300/325/350-ft² assumptions. Original inputs are preserved as JSON snapshots in `regression_fixtures/`.
+
 
 16 November 2026. File locations below refer to the validation copy. J = `concept4_aero_hydro_requirements.json`; A = `Concept4_integration_assumptions.json`. These are source-input values, not validated aircraft hardware specifications.
 
