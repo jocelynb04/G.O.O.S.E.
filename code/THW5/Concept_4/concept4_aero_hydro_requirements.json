@@ -18,27 +18,27 @@
     "initial_example_only": "run_aero_hydro.py (demonstration input state)"
   },
   "geometry": {
-    "AR": 8.0,
-    "taper_ratio": 0.4,
-    "sweep_quarter_chord_deg": 0,
-    "thickness_ratio_root": 0.18,
-    "thickness_ratio_tip": 0.09,
-    "twist_deg": -3,
-    "incidence_deg": 2,
-    "dihedral_deg": 5,
+    "AR": 9.722844359816808,
+    "taper_ratio": 0.728,
+    "sweep_quarter_chord_deg": -0.9275055638375519,
+    "thickness_ratio_root": 0.17,
+    "thickness_ratio_tip": 0.12,
+    "twist_deg": -3.22,
+    "incidence_deg": 2.62,
+    "dihedral_deg": 3,
     "horizontal_tail": {
-      "volume_coefficient": 0.8,
-      "arm_ft": 21.0,
-      "AR": 5.5,
-      "taper_ratio": 0.75,
+      "volume_coefficient": 1.2683,
+      "arm_ft": 22.75196406878452,
+      "AR": 5.3337,
+      "taper_ratio": 0.60,
       "thickness_ratio": 0.12,
-      "sweep_quarter_chord_deg": 10,
+      "sweep_quarter_chord_deg": 5.0,
       "_configuration": "Cruciform: horizontal stabilizer mounts partway up the vertical fin; mount fraction is under concept4_geometry.",
-      "_note": "Area from V_H*S_ref*MAC/l_H; tail volume coefficient 0.8 and 21-ft arm are unverified preliminary selections."
+      "_note": "Area from V_H*S_ref*MAC/l_H; "
     },
     "vertical_tail": {
-      "volume_coefficient": 0.065,
-      "arm_ft": 22.0,
+      "volume_coefficient": 0.09731,
+      "arm_ft": 23.489215,
       "AR": 1.3,
       "taper_ratio": 0.55,
       "thickness_ratio": 0.12,
@@ -47,13 +47,13 @@
       "_note": "Area from V_V*S_ref*b/l_V; coefficient 0.065 and 22-ft arm provisional. Vertical-tail sizing must eventually consider yaw from distributed-propulsor failures."
     },
     "fuselage": {
-      "width_ft": 7.0,
-      "height_ft": 6.2,
-      "nose_length_ft": 9.0,
-      "constant_length_ft": 18.0,
-      "tailcone_length_ft": 14.0,
-      "tailcone_end_width_ft": 0.6,
-      "tailcone_end_height_ft": 0.6,
+      "width_ft": 5.7,
+      "height_ft": 6.0,
+      "nose_length_ft": 11.205,
+      "constant_length_ft": 11.62,
+      "tailcone_length_ft": 18.675,
+      "tailcone_end_width_ft": 0,
+      "tailcone_end_height_ft": 0,
       "_note": "Illustrative 9-passenger + 2-pilot cabin, NOT the six-seat classroom fuselage. Verify a 35-inch minimum seat pitch, 17.5-inch minimum seat width, 2-inch minimum armrests, 20-inch minimum aisle, egress, volume and cargo layout."
     },
     "_note": "Raymer/IHW3 planform methods; shape parameters provisional.",
@@ -71,11 +71,12 @@
     "_status": "UNVERIFIED geometry — replace with OpenVSP/actual concept dimensions before THW5 interpretation",
     "floats": {
       "count": 2,
-      "length_ft": 27.0,
-      "beam_ft": 4.0,
-      "height_ft": 3.0,
-      "centerline_spacing_ft": 12.0,
-      "_source": "Illustrative twin-float initial geometry, not a verified comparator design."
+      "length_ft": 31.75,
+      "beam_ft": 3.5,    
+      "height_ft": 3.25,
+      
+      "centerline_spacing_ft": 7.2,
+      "_source": "Cessna 208B comparator geometry "
     },
     "float_struts": {
       "count": 4,
@@ -91,10 +92,10 @@
       "_source": "Six representative wing-mounted motor pods, one per propulsor; count must match propulsion.n_motors."
     },
     "cruciform_tail": {
-      "height_fraction_of_fin": 0.55,
-      "_source": "0.55 is an illustrative fraction of vertical-fin height; not an aerodynamic validation."
+      "height_fraction_of_fin": 0.50,
+      "_source": "0.5 comes the DHC -3 Otter which is a seaplane that features a cruciform tail with a similar number of passengers"
     },
-    "openvsp_air_wetted_area_ft2": {},
+    "openvsp_air_wetted_area_ft2":{},
     "interference_factors": {
       "wing": 1.0,
       "horizontal_tail": 1.0,
@@ -108,11 +109,11 @@
     "_openvsp_note": "Populate named component areas after OpenVSP CompGeom validation; do not insert arbitrary areas simply to match a target CD0. Names: wing, horizontal_tail, vertical_tail, fuselage, pontoons, float_struts, motor_nacelles."
   },
   "aerodynamics": {
-    "CD0_clean": 0.028,
-    "Cfe": 0.0045,
-    "CLmax_clean": 1.5,
-    "CLmax_takeoff": 1.8,
-    "CLmax_landing": 2.2,
+    "CD0_clean": 0.038,
+    "Cfe": 0.0055,
+    "CLmax_clean": 1.6,
+    "CLmax_takeoff": 2.0,
+    "CLmax_landing": 2.3,
     "CL_stall_margin": 0.2,
     "delta_CD0_flaps_takeoff": 0.015,
     "delta_CD0_flaps_landing": 0.065,
@@ -162,13 +163,13 @@
     "P_SL_hp": 1350.0,
     "n_motors": 6,
     "n_generators": 1,
-    "generator_engine_shaft_power_sl_hp_each": 1150.0,
+    "generator_engine_shaft_power_sl_hp_each": 1214.966,
     "generator_continuous_fraction": 1.0,
     "motor_continuous_fraction": 0.85,
-    "BSFC_lb_per_hp_hr": 0.4,
+    "BSFC_lb_per_hp_hr": 0.55,
     "generator_lapse_exponent": 0.8,
-    "generator_efficiency": 0.93,
-    "rectifier_efficiency": 0.98,
+    "generator_efficiency": 0.96,
+    "rectifier_efficiency": 1.0,
     "inverter_efficiency": 0.97,
     "motor_efficiency": 0.94,
     "battery_discharge_efficiency": 0.95,
@@ -183,8 +184,8 @@
     "battery_specific_power_kw_per_kg": 2.0,
     "motor_specific_power_kw_per_kg": 5.0,
     "inverter_specific_power_kw_per_kg": 10.6,
-    "generator_specific_power_kw_per_kg": 5.0,
-    "turboshaft_specific_power_kw_per_kg": 4.0,
+    "generator_specific_power_kw_per_kg": 8.0,
+    "turboshaft_specific_power_kw_per_kg": 3.8801,
     "propeller_mass_kg_each": 15.0,
     "eta_p_cruise": 0.82,
     "eta_p_climb": 0.8,
@@ -335,7 +336,7 @@
   "sizing": {
     "_comment": "The following are initial guesses and numerical controls, NOT the verified sized-aircraft answer. Future coupled loop must update gross weight, S_ref, motor shaft power, generator rating, battery capacity, usable SOC and fuel mass together.",
     "W_TO_guess_lbf": 12500.0,
-    "S_ref_guess_ft2": 350.0,
+    "S_ref_guess_ft2": 279.0,
     "P_SL_guess_hp": 1350.0,
     "battery_capacity_guess_kwh": 300.0,
     "generator_engine_shaft_power_guess_hp_each": 1150.0,
@@ -355,7 +356,7 @@
     ],
     "wing_loading_points": 500,
     "design_point": {
-      "wing_loading_psf": 35.7142857,
+      "wing_loading_psf": 44.8029,
       "power_loading_lb_per_hp": 9.25925926,
       "_status": "Initial scenario 12500 lbf / 350 ft^2 / 1350 shaft hp; NOT feasibility/least-engine selection."
     },
@@ -622,7 +623,7 @@
     }
   },
   "initial_example_only": {
-    "wing_area_ft2": 350.0,
+    "wing_area_ft2": 279,
     "takeoff_weight_lb": 12500.0,
     "water_run_wing_CL": 0.6,
     "water_run_speed_kt": [

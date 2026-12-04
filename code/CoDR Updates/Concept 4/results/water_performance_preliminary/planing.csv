@@ -1,0 +1,1882 @@
+speed_kt,trim_deg,wing_cl,water_load_lb,planing_drag_lb,status
+1,3,0.4,12101.2927783857,NaN,Planing Cv outside correlation screen.
+1.5,3,0.4,12100.8204970543,NaN,Planing Cv outside correlation screen.
+2,3,0.4,12100.1593031902,NaN,Planing Cv outside correlation screen.
+2.5,3,0.4,12099.3091967936,NaN,Planing Cv outside correlation screen.
+3,3,0.4,12098.2701778644,NaN,Planing Cv outside correlation screen.
+3.5,3,0.4,12097.0422464026,NaN,Planing Cv outside correlation screen.
+4,3,0.4,12095.6254024083,NaN,Wetted-length ratio outside correlation screen.
+4.5,3,0.4,12094.0196458813,NaN,Wetted-length ratio outside correlation screen.
+5,3,0.4,12092.2249768218,NaN,Wetted-length ratio outside correlation screen.
+5.5,3,0.4,12090.2413952297,NaN,Wetted-length ratio outside correlation screen.
+6,3,0.4,12088.068901105,NaN,Wetted-length ratio outside correlation screen.
+6.5,3,0.4,12085.7074944477,NaN,Wetted-length ratio outside correlation screen.
+7,3,0.4,12083.1571752579,NaN,Wetted-length ratio outside correlation screen.
+7.5,3,0.4,12080.4179435355,NaN,Wetted-length ratio outside correlation screen.
+8,3,0.4,12077.4897992805,NaN,Wetted-length ratio outside correlation screen.
+8.5,3,0.4,12074.3727424929,NaN,Wetted-length ratio outside correlation screen.
+9,3,0.4,12071.0667731727,NaN,Wetted-length ratio outside correlation screen.
+9.5,3,0.4,12067.5718913199,NaN,Wetted-length ratio outside correlation screen.
+10,3,0.4,12063.8880969346,NaN,Wetted-length ratio outside correlation screen.
+10.5,3,0.4,12060.0153900167,NaN,Wetted-length ratio outside correlation screen.
+11,3,0.4,12055.9537705662,NaN,Wetted-length ratio outside correlation screen.
+11.5,3,0.4,12051.7032385831,NaN,Wetted-length ratio outside correlation screen.
+12,3,0.4,12047.2637940675,NaN,Wetted-length ratio outside correlation screen.
+12.5,3,0.4,12042.6354370192,NaN,Wetted-length ratio outside correlation screen.
+13,3,0.4,12037.8181674384,NaN,Wetted-length ratio outside correlation screen.
+13.5,3,0.4,12032.811985325,NaN,Wetted-length ratio outside correlation screen.
+14,3,0.4,12027.616890679,NaN,Wetted-length ratio outside correlation screen.
+14.5,3,0.4,12022.2328835004,NaN,Wetted-length ratio outside correlation screen.
+15,3,0.4,12016.6599637893,NaN,Wetted-length ratio outside correlation screen.
+15.5,3,0.4,12010.8981315455,NaN,Wetted-length ratio outside correlation screen.
+16,3,0.4,12004.9473867692,NaN,Wetted-length ratio outside correlation screen.
+16.5,3,0.4,11998.8077294603,NaN,Wetted-length ratio outside correlation screen.
+17,3,0.4,11992.4791596189,NaN,Wetted-length ratio outside correlation screen.
+17.5,3,0.4,11985.9616772448,NaN,Wetted-length ratio outside correlation screen.
+18,3,0.4,11979.2552823382,NaN,Wetted-length ratio outside correlation screen.
+18.5,3,0.4,11972.359974899,NaN,Wetted-length ratio outside correlation screen.
+19,3,0.4,11965.2757549272,NaN,Wetted-length ratio outside correlation screen.
+19.5,3,0.4,11958.0026224228,NaN,Wetted-length ratio outside correlation screen.
+20,3,0.4,11950.5405773858,NaN,Wetted-length ratio outside correlation screen.
+20.5,3,0.4,11942.8896198163,NaN,Wetted-length ratio outside correlation screen.
+21,3,0.4,11935.0497497142,NaN,Wetted-length ratio outside correlation screen.
+21.5,3,0.4,11927.0209670794,NaN,Wetted-length ratio outside correlation screen.
+22,3,0.4,11918.8032719122,NaN,Wetted-length ratio outside correlation screen.
+22.5,3,0.4,11910.3966642123,NaN,Wetted-length ratio outside correlation screen.
+23,3,0.4,11901.8011439798,NaN,Wetted-length ratio outside correlation screen.
+23.5,3,0.4,11893.0167112148,NaN,Wetted-length ratio outside correlation screen.
+24,3,0.4,11884.0433659172,NaN,Wetted-length ratio outside correlation screen.
+24.5,3,0.4,11874.881108087,NaN,Wetted-length ratio outside correlation screen.
+25,3,0.4,11865.5299377242,NaN,Wetted-length ratio outside correlation screen.
+25.5,3,0.4,11855.9898548289,NaN,Wetted-length ratio outside correlation screen.
+26,3,0.4,11846.2608594009,NaN,Wetted-length ratio outside correlation screen.
+26.5,3,0.4,11836.3429514404,NaN,Wetted-length ratio outside correlation screen.
+27,3,0.4,11826.2361309473,NaN,Wetted-length ratio outside correlation screen.
+27.5,3,0.4,11815.9403979216,NaN,Wetted-length ratio outside correlation screen.
+28,3,0.4,11805.4557523634,NaN,Wetted-length ratio outside correlation screen.
+28.5,3,0.4,11794.7821942725,NaN,Wetted-length ratio outside correlation screen.
+29,3,0.4,11783.9197236491,NaN,Wetted-length ratio outside correlation screen.
+29.5,3,0.4,11772.8683404931,NaN,Wetted-length ratio outside correlation screen.
+30,3,0.4,11761.6280448045,NaN,Wetted-length ratio outside correlation screen.
+30.5,3,0.4,11750.1988365833,NaN,Wetted-length ratio outside correlation screen.
+31,3,0.4,11738.5807158296,NaN,Wetted-length ratio outside correlation screen.
+31.5,3,0.4,11726.7736825433,NaN,Wetted-length ratio outside correlation screen.
+32,3,0.4,11714.7777367243,NaN,Wetted-length ratio outside correlation screen.
+32.5,3,0.4,11702.5928783729,NaN,Wetted-length ratio outside correlation screen.
+33,3,0.4,11690.2191074888,NaN,Wetted-length ratio outside correlation screen.
+33.5,3,0.4,11677.6564240721,NaN,Wetted-length ratio outside correlation screen.
+34,3,0.4,11664.9048281229,NaN,Wetted-length ratio outside correlation screen.
+34.5,3,0.4,11651.9643196411,NaN,Wetted-length ratio outside correlation screen.
+35,3,0.4,11638.8348986267,NaN,Wetted-length ratio outside correlation screen.
+35.5,3,0.4,11625.5165650797,NaN,Wetted-length ratio outside correlation screen.
+36,3,0.4,11612.0093190001,NaN,Wetted-length ratio outside correlation screen.
+36.5,3,0.4,11598.313160388,NaN,Wetted-length ratio outside correlation screen.
+37,3,0.4,11584.4280892432,NaN,Wetted-length ratio outside correlation screen.
+37.5,3,0.4,11570.3541055659,NaN,Wetted-length ratio outside correlation screen.
+38,3,0.4,11556.091209356,NaN,Wetted-length ratio outside correlation screen.
+38.5,3,0.4,11541.6394006136,NaN,Wetted-length ratio outside correlation screen.
+39,3,0.4,11526.9986793385,NaN,Wetted-length ratio outside correlation screen.
+39.5,3,0.4,11512.1690455309,NaN,Wetted-length ratio outside correlation screen.
+40,3,0.4,11497.1504991907,NaN,Wetted-length ratio outside correlation screen.
+40.5,3,0.4,11481.9430403179,NaN,Wetted-length ratio outside correlation screen.
+41,3,0.4,11466.5466689125,NaN,Wetted-length ratio outside correlation screen.
+41.5,3,0.4,11450.9613849746,NaN,Wetted-length ratio outside correlation screen.
+42,3,0.4,11435.187188504,NaN,Wetted-length ratio outside correlation screen.
+42.5,3,0.4,11419.2240795009,NaN,Wetted-length ratio outside correlation screen.
+43,3,0.4,11403.0720579652,NaN,Wetted-length ratio outside correlation screen.
+43.5,3,0.4,11386.7311238969,NaN,Wetted-length ratio outside correlation screen.
+44,3,0.4,11370.201277296,NaN,Wetted-length ratio outside correlation screen.
+44.5,3,0.4,11353.4825181626,NaN,Wetted-length ratio outside correlation screen.
+45,3,0.4,11336.5748464966,NaN,Wetted-length ratio outside correlation screen.
+45.5,3,0.4,11319.478262298,NaN,Wetted-length ratio outside correlation screen.
+46,3,0.4,11302.1927655668,NaN,Wetted-length ratio outside correlation screen.
+46.5,3,0.4,11284.718356303,NaN,Wetted-length ratio outside correlation screen.
+47,3,0.4,11267.0550345066,NaN,Wetted-length ratio outside correlation screen.
+47.5,3,0.4,11249.2028001777,NaN,Wetted-length ratio outside correlation screen.
+48,3,0.4,11231.1616533162,NaN,Wetted-length ratio outside correlation screen.
+48.5,3,0.4,11212.9315939221,1905.90830181067,prismatic_planing_screen
+49,3,0.4,11194.5126219954,1901.22756058985,prismatic_planing_screen
+49.5,3,0.4,11175.9047375362,1895.83024016627,prismatic_planing_screen
+50,3,0.4,11157.1079405443,1889.74686694255,prismatic_planing_screen
+50.5,3,0.4,11138.1222310199,1883.00992995551,prismatic_planing_screen
+51,3,0.4,11118.9476089629,1875.6535711483,prismatic_planing_screen
+51.5,3,0.4,11099.5840743733,1867.7132586045,prismatic_planing_screen
+52,3,0.4,11080.0316272512,1859.22545008058,prismatic_planing_screen
+52.5,3,0.4,11060.2902675964,1850.22725433486,prismatic_planing_screen
+53,3,0.4,11040.3599954091,1840.75609759064,prismatic_planing_screen
+53.5,3,0.4,11020.2408106892,1830.84940200554,prismatic_planing_screen
+54,3,0.4,10999.9327134367,1820.5442822911,prismatic_planing_screen
+54.5,3,0.4,10979.4357036516,1809.87726568949,prismatic_planing_screen
+55,3,0.4,10958.749781334,1798.88403943475,prismatic_planing_screen
+55.5,3,0.4,10937.8749464837,1787.59922867365,prismatic_planing_screen
+56,3,0.4,10916.8111991009,1776.05620666204,prismatic_planing_screen
+56.5,3,0.4,10895.5585391855,1764.28693794773,prismatic_planing_screen
+57,3,0.4,10874.1169667375,1752.32185424746,prismatic_planing_screen
+57.5,3,0.4,10852.486481757,1740.18976186001,prismatic_planing_screen
+58,3,0.4,10830.6670842438,1727.91777875112,prismatic_planing_screen
+58.5,3,0.4,10808.6587741981,1715.53129890752,prismatic_planing_screen
+59,3,0.4,10786.4615516198,1703.05398118439,prismatic_planing_screen
+59.5,3,0.4,10764.0754165089,1690.50775965151,prismatic_planing_screen
+60,3,0.4,10741.5003688655,1677.91287236075,prismatic_planing_screen
+60.5,3,0.4,10718.7364086894,1665.28790548931,prismatic_planing_screen
+61,3,0.4,10695.7835359808,1652.64984993633,prismatic_planing_screen
+61.5,3,0.4,10672.6417507396,1640.01416764231,prismatic_planing_screen
+62,3,0.4,10649.3110529658,1627.3948651398,prismatic_planing_screen
+62.5,3,0.4,10625.7914426594,1614.80457211054,prismatic_planing_screen
+63,3,0.4,10602.0829198204,1602.25462300424,prismatic_planing_screen
+63.5,3,0.4,10578.1854844489,1589.75514005288,prismatic_planing_screen
+64,3,0.4,10554.0991365448,1577.31511628332,prismatic_planing_screen
+64.5,3,0.4,10529.8238761081,1564.94249738313,prismatic_planing_screen
+65,3,0.4,10505.3597031388,1552.6442615041,prismatic_planing_screen
+65.5,3,0.4,10480.706617637,1540.42649629434,prismatic_planing_screen
+66,3,0.4,10455.8646196025,1528.29447262985,prismatic_planing_screen
+66.5,3,0.4,10430.8337090355,1516.25271467276,prismatic_planing_screen
+67,3,0.4,10405.6138859359,1504.30506601466,prismatic_planing_screen
+67.5,3,0.4,10380.2051503037,1492.45475177354,prismatic_planing_screen
+68,3,0.4,10354.6075021389,1480.70443660211,prismatic_planing_screen
+68.5,3,0.4,10328.8209414416,1469.05627863712,prismatic_planing_screen
+69,3,0.4,10302.8454682117,1457.51197947515,prismatic_planing_screen
+69.5,3,0.4,10276.6810824491,1446.07283030328,prismatic_planing_screen
+70,3,0.4,10250.3277841541,1434.73975434384,prismatic_planing_screen
+70.5,3,0.4,10223.7855733264,1423.51334579435,prismatic_planing_screen
+71,3,0.4,10197.0544499661,1412.3939054578,prismatic_planing_screen
+71.5,3,0.4,10170.1344140733,1401.38147326563,prismatic_planing_screen
+72,3,0.4,10143.0254656479,1390.47585789838,prismatic_planing_screen
+72.5,3,0.4,10115.7276046899,1379.67666370779,prismatic_planing_screen
+73,3,0.4,10088.2408311993,1368.98331513914,prismatic_planing_screen
+73.5,3,0.4,10060.5651451761,1358.39507884646,prismatic_planing_screen
+74,3,0.4,10032.7005466204,1347.91108368444,prismatic_planing_screen
+74.5,3,0.4,10004.6470355321,1337.53033875203,prismatic_planing_screen
+75,3,0.4,9976.40461191116,1327.25174965193,prismatic_planing_screen
+75.5,3,0.4,9947.97327575767,1317.07413312075,prismatic_planing_screen
+76,3,0.4,9919.3530270716,1306.99623017317,prismatic_planing_screen
+76.5,3,0.4,9890.54386585295,1297.01671789397,prismatic_planing_screen
+77,3,0.4,9861.54579210172,1287.13422000119,prismatic_planing_screen
+77.5,3,0.4,9832.35880581791,1277.34731629435,prismatic_planing_screen
+78,3,0.4,9802.98290700151,1267.65455109222,prismatic_planing_screen
+78.5,3,0.4,9773.41809565254,1258.05444075612,prismatic_planing_screen
+79,3,0.4,9743.66437177098,1248.5454803865,prismatic_planing_screen
+79.5,3,0.4,9713.72173535685,1239.12614977274,prismatic_planing_screen
+80,3,0.4,9683.59018641013,1229.79491866934,prismatic_planing_screen
+80.5,3,0.4,9653.26972493083,1220.55025146486,prismatic_planing_screen
+81,3,0.4,9622.76035091895,1211.39061130381,prismatic_planing_screen
+81.5,3,0.4,9592.06206437448,1202.31446371654,prismatic_planing_screen
+82,3,0.4,9561.17486529744,NaN,Planing Cv outside correlation screen.
+82.5,3,0.4,9530.09875368782,NaN,Planing Cv outside correlation screen.
+83,3,0.4,9498.83372954561,NaN,Planing Cv outside correlation screen.
+83.5,3,0.4,9467.37979287082,NaN,Planing Cv outside correlation screen.
+84,3,0.4,9435.73694366345,NaN,Planing Cv outside correlation screen.
+84.5,3,0.4,9403.9051819235,NaN,Planing Cv outside correlation screen.
+85,3,0.4,9371.88450765097,NaN,Planing Cv outside correlation screen.
+85.5,3,0.4,9339.67492084586,NaN,Planing Cv outside correlation screen.
+86,3,0.4,9307.27642150816,NaN,Planing Cv outside correlation screen.
+86.5,3,0.4,9274.68900963789,NaN,Planing Cv outside correlation screen.
+87,3,0.4,9241.91268523503,NaN,Planing Cv outside correlation screen.
+87.5,3,0.4,9208.94744829959,NaN,Planing Cv outside correlation screen.
+88,3,0.4,9175.79329883157,NaN,Planing Cv outside correlation screen.
+88.5,3,0.4,9142.45023683097,NaN,Planing Cv outside correlation screen.
+89,3,0.4,9108.91826229779,NaN,Planing Cv outside correlation screen.
+89.5,3,0.4,9075.19737523203,NaN,Planing Cv outside correlation screen.
+90,3,0.4,9041.28757563368,NaN,Planing Cv outside correlation screen.
+90.5,3,0.4,9007.18886350276,NaN,Planing Cv outside correlation screen.
+91,3,0.4,8972.90123883925,NaN,Planing Cv outside correlation screen.
+91.5,3,0.4,8938.42470164316,NaN,Planing Cv outside correlation screen.
+92,3,0.4,8903.75925191449,NaN,Planing Cv outside correlation screen.
+92.5,3,0.4,8868.90488965324,NaN,Planing Cv outside correlation screen.
+93,3,0.4,8833.86161485941,NaN,Planing Cv outside correlation screen.
+93.5,3,0.4,8798.62942753299,NaN,Planing Cv outside correlation screen.
+94,3,0.4,8763.208327674,NaN,Planing Cv outside correlation screen.
+94.5,3,0.4,8727.59831528242,NaN,Planing Cv outside correlation screen.
+95,3,0.4,8691.79939035826,NaN,Planing Cv outside correlation screen.
+95.5,3,0.4,8655.81155290152,NaN,Planing Cv outside correlation screen.
+96,3,0.4,8619.6348029122,NaN,Planing Cv outside correlation screen.
+96.5,3,0.4,8583.2691403903,NaN,Planing Cv outside correlation screen.
+97,3,0.4,8546.71456533582,NaN,Planing Cv outside correlation screen.
+97.5,3,0.4,8509.97107774876,NaN,Planing Cv outside correlation screen.
+98,3,0.4,8473.03867762911,NaN,Planing Cv outside correlation screen.
+98.5,3,0.4,8435.91736497688,NaN,Planing Cv outside correlation screen.
+99,3,0.4,8398.60713979208,NaN,Planing Cv outside correlation screen.
+99.5,3,0.4,8361.10800207468,NaN,Planing Cv outside correlation screen.
+100,3,0.4,8323.41995182472,NaN,Planing Cv outside correlation screen.
+100.5,3,0.4,8285.54298904216,NaN,Planing Cv outside correlation screen.
+101,3,0.4,8247.47711372703,NaN,Planing Cv outside correlation screen.
+101.5,3,0.4,8209.22232587931,NaN,Planing Cv outside correlation screen.
+102,3,0.4,8170.77862549902,NaN,Planing Cv outside correlation screen.
+102.5,3,0.4,8132.14601258614,NaN,Planing Cv outside correlation screen.
+103,3,0.4,8093.32448714068,NaN,Planing Cv outside correlation screen.
+103.5,3,0.4,8054.31404916264,NaN,Planing Cv outside correlation screen.
+104,3,0.4,8015.11469865202,NaN,Planing Cv outside correlation screen.
+104.5,3,0.4,7975.72643560882,NaN,Planing Cv outside correlation screen.
+105,3,0.4,7936.14926003303,NaN,Planing Cv outside correlation screen.
+1,4,0.4,12101.2927783857,NaN,Planing Cv outside correlation screen.
+1.5,4,0.4,12100.8204970543,NaN,Planing Cv outside correlation screen.
+2,4,0.4,12100.1593031902,NaN,Planing Cv outside correlation screen.
+2.5,4,0.4,12099.3091967936,NaN,Planing Cv outside correlation screen.
+3,4,0.4,12098.2701778644,NaN,Planing Cv outside correlation screen.
+3.5,4,0.4,12097.0422464026,NaN,Planing Cv outside correlation screen.
+4,4,0.4,12095.6254024083,NaN,Wetted-length ratio outside correlation screen.
+4.5,4,0.4,12094.0196458813,NaN,Wetted-length ratio outside correlation screen.
+5,4,0.4,12092.2249768218,NaN,Wetted-length ratio outside correlation screen.
+5.5,4,0.4,12090.2413952297,NaN,Wetted-length ratio outside correlation screen.
+6,4,0.4,12088.068901105,NaN,Wetted-length ratio outside correlation screen.
+6.5,4,0.4,12085.7074944477,NaN,Wetted-length ratio outside correlation screen.
+7,4,0.4,12083.1571752579,NaN,Wetted-length ratio outside correlation screen.
+7.5,4,0.4,12080.4179435355,NaN,Wetted-length ratio outside correlation screen.
+8,4,0.4,12077.4897992805,NaN,Wetted-length ratio outside correlation screen.
+8.5,4,0.4,12074.3727424929,NaN,Wetted-length ratio outside correlation screen.
+9,4,0.4,12071.0667731727,NaN,Wetted-length ratio outside correlation screen.
+9.5,4,0.4,12067.5718913199,NaN,Wetted-length ratio outside correlation screen.
+10,4,0.4,12063.8880969346,NaN,Wetted-length ratio outside correlation screen.
+10.5,4,0.4,12060.0153900167,NaN,Wetted-length ratio outside correlation screen.
+11,4,0.4,12055.9537705662,NaN,Wetted-length ratio outside correlation screen.
+11.5,4,0.4,12051.7032385831,NaN,Wetted-length ratio outside correlation screen.
+12,4,0.4,12047.2637940675,NaN,Wetted-length ratio outside correlation screen.
+12.5,4,0.4,12042.6354370192,NaN,Wetted-length ratio outside correlation screen.
+13,4,0.4,12037.8181674384,NaN,Wetted-length ratio outside correlation screen.
+13.5,4,0.4,12032.811985325,NaN,Wetted-length ratio outside correlation screen.
+14,4,0.4,12027.616890679,NaN,Wetted-length ratio outside correlation screen.
+14.5,4,0.4,12022.2328835004,NaN,Wetted-length ratio outside correlation screen.
+15,4,0.4,12016.6599637893,NaN,Wetted-length ratio outside correlation screen.
+15.5,4,0.4,12010.8981315455,NaN,Wetted-length ratio outside correlation screen.
+16,4,0.4,12004.9473867692,NaN,Wetted-length ratio outside correlation screen.
+16.5,4,0.4,11998.8077294603,NaN,Wetted-length ratio outside correlation screen.
+17,4,0.4,11992.4791596189,NaN,Wetted-length ratio outside correlation screen.
+17.5,4,0.4,11985.9616772448,NaN,Wetted-length ratio outside correlation screen.
+18,4,0.4,11979.2552823382,NaN,Wetted-length ratio outside correlation screen.
+18.5,4,0.4,11972.359974899,NaN,Wetted-length ratio outside correlation screen.
+19,4,0.4,11965.2757549272,NaN,Wetted-length ratio outside correlation screen.
+19.5,4,0.4,11958.0026224228,NaN,Wetted-length ratio outside correlation screen.
+20,4,0.4,11950.5405773858,NaN,Wetted-length ratio outside correlation screen.
+20.5,4,0.4,11942.8896198163,NaN,Wetted-length ratio outside correlation screen.
+21,4,0.4,11935.0497497142,NaN,Wetted-length ratio outside correlation screen.
+21.5,4,0.4,11927.0209670794,NaN,Wetted-length ratio outside correlation screen.
+22,4,0.4,11918.8032719122,NaN,Wetted-length ratio outside correlation screen.
+22.5,4,0.4,11910.3966642123,NaN,Wetted-length ratio outside correlation screen.
+23,4,0.4,11901.8011439798,NaN,Wetted-length ratio outside correlation screen.
+23.5,4,0.4,11893.0167112148,NaN,Wetted-length ratio outside correlation screen.
+24,4,0.4,11884.0433659172,NaN,Wetted-length ratio outside correlation screen.
+24.5,4,0.4,11874.881108087,NaN,Wetted-length ratio outside correlation screen.
+25,4,0.4,11865.5299377242,NaN,Wetted-length ratio outside correlation screen.
+25.5,4,0.4,11855.9898548289,NaN,Wetted-length ratio outside correlation screen.
+26,4,0.4,11846.2608594009,NaN,Wetted-length ratio outside correlation screen.
+26.5,4,0.4,11836.3429514404,NaN,Wetted-length ratio outside correlation screen.
+27,4,0.4,11826.2361309473,NaN,Wetted-length ratio outside correlation screen.
+27.5,4,0.4,11815.9403979216,NaN,Wetted-length ratio outside correlation screen.
+28,4,0.4,11805.4557523634,NaN,Wetted-length ratio outside correlation screen.
+28.5,4,0.4,11794.7821942725,NaN,Wetted-length ratio outside correlation screen.
+29,4,0.4,11783.9197236491,NaN,Wetted-length ratio outside correlation screen.
+29.5,4,0.4,11772.8683404931,NaN,Wetted-length ratio outside correlation screen.
+30,4,0.4,11761.6280448045,NaN,Wetted-length ratio outside correlation screen.
+30.5,4,0.4,11750.1988365833,NaN,Wetted-length ratio outside correlation screen.
+31,4,0.4,11738.5807158296,NaN,Wetted-length ratio outside correlation screen.
+31.5,4,0.4,11726.7736825433,NaN,Wetted-length ratio outside correlation screen.
+32,4,0.4,11714.7777367243,NaN,Wetted-length ratio outside correlation screen.
+32.5,4,0.4,11702.5928783729,NaN,Wetted-length ratio outside correlation screen.
+33,4,0.4,11690.2191074888,NaN,Wetted-length ratio outside correlation screen.
+33.5,4,0.4,11677.6564240721,NaN,Wetted-length ratio outside correlation screen.
+34,4,0.4,11664.9048281229,NaN,Wetted-length ratio outside correlation screen.
+34.5,4,0.4,11651.9643196411,NaN,Wetted-length ratio outside correlation screen.
+35,4,0.4,11638.8348986267,NaN,Wetted-length ratio outside correlation screen.
+35.5,4,0.4,11625.5165650797,NaN,Wetted-length ratio outside correlation screen.
+36,4,0.4,11612.0093190001,NaN,Wetted-length ratio outside correlation screen.
+36.5,4,0.4,11598.313160388,NaN,Wetted-length ratio outside correlation screen.
+37,4,0.4,11584.4280892432,NaN,Wetted-length ratio outside correlation screen.
+37.5,4,0.4,11570.3541055659,NaN,Wetted-length ratio outside correlation screen.
+38,4,0.4,11556.091209356,NaN,Wetted-length ratio outside correlation screen.
+38.5,4,0.4,11541.6394006136,NaN,Wetted-length ratio outside correlation screen.
+39,4,0.4,11526.9986793385,NaN,Wetted-length ratio outside correlation screen.
+39.5,4,0.4,11512.1690455309,NaN,Wetted-length ratio outside correlation screen.
+40,4,0.4,11497.1504991907,1737.29693152811,prismatic_planing_screen
+40.5,4,0.4,11481.9430403179,1737.13466142503,prismatic_planing_screen
+41,4,0.4,11466.5466689125,1736.21295981816,prismatic_planing_screen
+41.5,4,0.4,11450.9613849746,1734.54715145915,prismatic_planing_screen
+42,4,0.4,11435.187188504,1732.15614298064,prismatic_planing_screen
+42.5,4,0.4,11419.2240795009,1729.06226589866,prismatic_planing_screen
+43,4,0.4,11403.0720579652,1725.29105765975,prismatic_planing_screen
+43.5,4,0.4,11386.7311238969,1720.87098420063,prismatic_planing_screen
+44,4,0.4,11370.201277296,1715.8331099996,prismatic_planing_screen
+44.5,4,0.4,11353.4825181626,1710.21072390559,prismatic_planing_screen
+45,4,0.4,11336.5748464966,1704.03893095609,prismatic_planing_screen
+45.5,4,0.4,11319.478262298,1697.35422178804,prismatic_planing_screen
+46,4,0.4,11302.1927655668,1690.19403199924,prismatic_planing_screen
+46.5,4,0.4,11284.718356303,1682.59630388427,prismatic_planing_screen
+47,4,0.4,11267.0550345066,1674.59906236202,prismatic_planing_screen
+47.5,4,0.4,11249.2028001777,1666.24001570514,prismatic_planing_screen
+48,4,0.4,11231.1616533162,1657.55618999626,prismatic_planing_screen
+48.5,4,0.4,11212.9315939221,1648.58360422605,prismatic_planing_screen
+49,4,0.4,11194.5126219954,1639.35699077847,prismatic_planing_screen
+49.5,4,0.4,11175.9047375362,1629.90956388056,prismatic_planing_screen
+50,4,0.4,11157.1079405443,1620.27283656606,prismatic_planing_screen
+50.5,4,0.4,11138.1222310199,1610.47648492122,prismatic_planing_screen
+51,4,0.4,11118.9476089629,1600.54825691943,prismatic_planing_screen
+51.5,4,0.4,11099.5840743733,1590.51392204132,prismatic_planing_screen
+52,4,0.4,11080.0316272512,1580.39725712188,prismatic_planing_screen
+52.5,4,0.4,11060.2902675964,1570.22006344177,prismatic_planing_screen
+53,4,0.4,11040.3599954091,1560.00220994317,prismatic_planing_screen
+53.5,4,0.4,11020.2408106892,1549.76169755132,prismatic_planing_screen
+54,4,0.4,10999.9327134367,1539.51473986267,prismatic_planing_screen
+54.5,4,0.4,10979.4357036516,1529.27585586821,prismatic_planing_screen
+55,4,0.4,10958.749781334,1519.05797086472,prismatic_planing_screen
+55.5,4,0.4,10937.8749464837,1508.87252222864,prismatic_planing_screen
+56,4,0.4,10916.8111991009,1498.72956725249,prismatic_planing_screen
+56.5,4,0.4,10895.5585391855,1488.63789074934,prismatic_planing_screen
+57,4,0.4,10874.1169667375,1478.60511059865,prismatic_planing_screen
+57.5,4,0.4,10852.486481757,1468.63777982811,prismatic_planing_screen
+58,4,0.4,10830.6670842438,1458.74148419403,prismatic_planing_screen
+58.5,4,0.4,10808.6587741981,1448.92093453784,prismatic_planing_screen
+59,4,0.4,10786.4615516198,1439.18005345928,prismatic_planing_screen
+59.5,4,0.4,10764.0754165089,1429.52205606142,prismatic_planing_screen
+60,4,0.4,10741.5003688655,1419.94952469436,prismatic_planing_screen
+60.5,4,0.4,10718.7364086894,1410.46447775743,prismatic_planing_screen
+61,4,0.4,10695.7835359808,1401.06843272071,prismatic_planing_screen
+61.5,4,0.4,10672.6417507396,1391.76246359941,prismatic_planing_screen
+62,4,0.4,10649.3110529658,1382.54725316554,prismatic_planing_screen
+62.5,4,0.4,10625.7914426594,1373.42314021303,prismatic_planing_screen
+63,4,0.4,10602.0829198204,1364.39016221037,prismatic_planing_screen
+63.5,4,0.4,10578.1854844489,1355.44809368056,prismatic_planing_screen
+64,4,0.4,10554.0991365448,1346.59648064627,prismatic_planing_screen
+64.5,4,0.4,10529.8238761081,1337.83467146882,prismatic_planing_screen
+65,4,0.4,10505.3597031388,1329.16184439665,prismatic_planing_screen
+65.5,4,0.4,10480.706617637,1320.57703212227,prismatic_planing_screen
+66,4,0.4,10455.8646196025,1312.07914362864,prismatic_planing_screen
+66.5,4,0.4,10430.8337090355,1303.66698358647,prismatic_planing_screen
+67,4,0.4,10405.6138859359,1295.33926954439,prismatic_planing_screen
+67.5,4,0.4,10380.2051503037,1287.09464713471,prismatic_planing_screen
+68,4,0.4,10354.6075021389,1278.9317034983,prismatic_planing_screen
+68.5,4,0.4,10328.8209414416,1270.84897911448,prismatic_planing_screen
+69,4,0.4,10302.8454682117,1262.84497820462,prismatic_planing_screen
+69.5,4,0.4,10276.6810824491,1254.9181778621,prismatic_planing_screen
+70,4,0.4,10250.3277841541,1247.06703604675,prismatic_planing_screen
+70.5,4,0.4,10223.7855733264,1239.28999856799,prismatic_planing_screen
+71,4,0.4,10197.0544499661,1231.58550516846,prismatic_planing_screen
+71.5,4,0.4,10170.1344140733,1223.95199480849,prismatic_planing_screen
+72,4,0.4,10143.0254656479,1216.38791024118,prismatic_planing_screen
+72.5,4,0.4,10115.7276046899,1208.89170195876,prismatic_planing_screen
+73,4,0.4,10088.2408311993,1201.46183158187,prismatic_planing_screen
+73.5,4,0.4,10060.5651451761,1194.09677475611,prismatic_planing_screen
+74,4,0.4,10032.7005466204,1186.79502361308,prismatic_planing_screen
+74.5,4,0.4,10004.6470355321,1179.55508884684,prismatic_planing_screen
+75,4,0.4,9976.40461191116,1172.37550145133,prismatic_planing_screen
+75.5,4,0.4,9947.97327575767,1165.25481415906,prismatic_planing_screen
+76,4,0.4,9919.3530270716,1158.19160261708,prismatic_planing_screen
+76.5,4,0.4,9890.54386585295,1151.18446633209,prismatic_planing_screen
+77,4,0.4,9861.54579210172,1144.23202941313,prismatic_planing_screen
+77.5,4,0.4,9832.35880581791,1137.33294113691,prismatic_planing_screen
+78,4,0.4,9802.98290700151,1130.48587635827,prismatic_planing_screen
+78.5,4,0.4,9773.41809565254,1123.68953578534,prismatic_planing_screen
+79,4,0.4,9743.66437177098,1116.94264613717,prismatic_planing_screen
+79.5,4,0.4,9713.72173535685,1110.24396019924,prismatic_planing_screen
+80,4,0.4,9683.59018641013,1103.59225679058,prismatic_planing_screen
+80.5,4,0.4,9653.26972493083,1096.98634065482,prismatic_planing_screen
+81,4,0.4,9622.76035091895,1090.42504228567,prismatic_planing_screen
+81.5,4,0.4,9592.06206437448,1083.9072176966,prismatic_planing_screen
+82,4,0.4,9561.17486529744,NaN,Planing Cv outside correlation screen.
+82.5,4,0.4,9530.09875368782,NaN,Planing Cv outside correlation screen.
+83,4,0.4,9498.83372954561,NaN,Planing Cv outside correlation screen.
+83.5,4,0.4,9467.37979287082,NaN,Planing Cv outside correlation screen.
+84,4,0.4,9435.73694366345,NaN,Planing Cv outside correlation screen.
+84.5,4,0.4,9403.9051819235,NaN,Planing Cv outside correlation screen.
+85,4,0.4,9371.88450765097,NaN,Planing Cv outside correlation screen.
+85.5,4,0.4,9339.67492084586,NaN,Planing Cv outside correlation screen.
+86,4,0.4,9307.27642150816,NaN,Planing Cv outside correlation screen.
+86.5,4,0.4,9274.68900963789,NaN,Planing Cv outside correlation screen.
+87,4,0.4,9241.91268523503,NaN,Planing Cv outside correlation screen.
+87.5,4,0.4,9208.94744829959,NaN,Planing Cv outside correlation screen.
+88,4,0.4,9175.79329883157,NaN,Planing Cv outside correlation screen.
+88.5,4,0.4,9142.45023683097,NaN,Planing Cv outside correlation screen.
+89,4,0.4,9108.91826229779,NaN,Planing Cv outside correlation screen.
+89.5,4,0.4,9075.19737523203,NaN,Planing Cv outside correlation screen.
+90,4,0.4,9041.28757563368,NaN,Planing Cv outside correlation screen.
+90.5,4,0.4,9007.18886350276,NaN,Planing Cv outside correlation screen.
+91,4,0.4,8972.90123883925,NaN,Planing Cv outside correlation screen.
+91.5,4,0.4,8938.42470164316,NaN,Planing Cv outside correlation screen.
+92,4,0.4,8903.75925191449,NaN,Planing Cv outside correlation screen.
+92.5,4,0.4,8868.90488965324,NaN,Planing Cv outside correlation screen.
+93,4,0.4,8833.86161485941,NaN,Planing Cv outside correlation screen.
+93.5,4,0.4,8798.62942753299,NaN,Planing Cv outside correlation screen.
+94,4,0.4,8763.208327674,NaN,Planing Cv outside correlation screen.
+94.5,4,0.4,8727.59831528242,NaN,Planing Cv outside correlation screen.
+95,4,0.4,8691.79939035826,NaN,Planing Cv outside correlation screen.
+95.5,4,0.4,8655.81155290152,NaN,Planing Cv outside correlation screen.
+96,4,0.4,8619.6348029122,NaN,Planing Cv outside correlation screen.
+96.5,4,0.4,8583.2691403903,NaN,Planing Cv outside correlation screen.
+97,4,0.4,8546.71456533582,NaN,Planing Cv outside correlation screen.
+97.5,4,0.4,8509.97107774876,NaN,Planing Cv outside correlation screen.
+98,4,0.4,8473.03867762911,NaN,Planing Cv outside correlation screen.
+98.5,4,0.4,8435.91736497688,NaN,Planing Cv outside correlation screen.
+99,4,0.4,8398.60713979208,NaN,Planing Cv outside correlation screen.
+99.5,4,0.4,8361.10800207468,NaN,Planing Cv outside correlation screen.
+100,4,0.4,8323.41995182472,NaN,Planing Cv outside correlation screen.
+100.5,4,0.4,8285.54298904216,NaN,Planing Cv outside correlation screen.
+101,4,0.4,8247.47711372703,NaN,Planing Cv outside correlation screen.
+101.5,4,0.4,8209.22232587931,NaN,Planing Cv outside correlation screen.
+102,4,0.4,8170.77862549902,NaN,Planing Cv outside correlation screen.
+102.5,4,0.4,8132.14601258614,NaN,Planing Cv outside correlation screen.
+103,4,0.4,8093.32448714068,NaN,Planing Cv outside correlation screen.
+103.5,4,0.4,8054.31404916264,NaN,Planing Cv outside correlation screen.
+104,4,0.4,8015.11469865202,NaN,Planing Cv outside correlation screen.
+104.5,4,0.4,7975.72643560882,NaN,Planing Cv outside correlation screen.
+105,4,0.4,7936.14926003303,NaN,Planing Cv outside correlation screen.
+1,5,0.4,12101.2927783857,NaN,Planing Cv outside correlation screen.
+1.5,5,0.4,12100.8204970543,NaN,Planing Cv outside correlation screen.
+2,5,0.4,12100.1593031902,NaN,Planing Cv outside correlation screen.
+2.5,5,0.4,12099.3091967936,NaN,Planing Cv outside correlation screen.
+3,5,0.4,12098.2701778644,NaN,Planing Cv outside correlation screen.
+3.5,5,0.4,12097.0422464026,NaN,Planing Cv outside correlation screen.
+4,5,0.4,12095.6254024083,NaN,Wetted-length ratio outside correlation screen.
+4.5,5,0.4,12094.0196458813,NaN,Wetted-length ratio outside correlation screen.
+5,5,0.4,12092.2249768218,NaN,Wetted-length ratio outside correlation screen.
+5.5,5,0.4,12090.2413952297,NaN,Wetted-length ratio outside correlation screen.
+6,5,0.4,12088.068901105,NaN,Wetted-length ratio outside correlation screen.
+6.5,5,0.4,12085.7074944477,NaN,Wetted-length ratio outside correlation screen.
+7,5,0.4,12083.1571752579,NaN,Wetted-length ratio outside correlation screen.
+7.5,5,0.4,12080.4179435355,NaN,Wetted-length ratio outside correlation screen.
+8,5,0.4,12077.4897992805,NaN,Wetted-length ratio outside correlation screen.
+8.5,5,0.4,12074.3727424929,NaN,Wetted-length ratio outside correlation screen.
+9,5,0.4,12071.0667731727,NaN,Wetted-length ratio outside correlation screen.
+9.5,5,0.4,12067.5718913199,NaN,Wetted-length ratio outside correlation screen.
+10,5,0.4,12063.8880969346,NaN,Wetted-length ratio outside correlation screen.
+10.5,5,0.4,12060.0153900167,NaN,Wetted-length ratio outside correlation screen.
+11,5,0.4,12055.9537705662,NaN,Wetted-length ratio outside correlation screen.
+11.5,5,0.4,12051.7032385831,NaN,Wetted-length ratio outside correlation screen.
+12,5,0.4,12047.2637940675,NaN,Wetted-length ratio outside correlation screen.
+12.5,5,0.4,12042.6354370192,NaN,Wetted-length ratio outside correlation screen.
+13,5,0.4,12037.8181674384,NaN,Wetted-length ratio outside correlation screen.
+13.5,5,0.4,12032.811985325,NaN,Wetted-length ratio outside correlation screen.
+14,5,0.4,12027.616890679,NaN,Wetted-length ratio outside correlation screen.
+14.5,5,0.4,12022.2328835004,NaN,Wetted-length ratio outside correlation screen.
+15,5,0.4,12016.6599637893,NaN,Wetted-length ratio outside correlation screen.
+15.5,5,0.4,12010.8981315455,NaN,Wetted-length ratio outside correlation screen.
+16,5,0.4,12004.9473867692,NaN,Wetted-length ratio outside correlation screen.
+16.5,5,0.4,11998.8077294603,NaN,Wetted-length ratio outside correlation screen.
+17,5,0.4,11992.4791596189,NaN,Wetted-length ratio outside correlation screen.
+17.5,5,0.4,11985.9616772448,NaN,Wetted-length ratio outside correlation screen.
+18,5,0.4,11979.2552823382,NaN,Wetted-length ratio outside correlation screen.
+18.5,5,0.4,11972.359974899,NaN,Wetted-length ratio outside correlation screen.
+19,5,0.4,11965.2757549272,NaN,Wetted-length ratio outside correlation screen.
+19.5,5,0.4,11958.0026224228,NaN,Wetted-length ratio outside correlation screen.
+20,5,0.4,11950.5405773858,NaN,Wetted-length ratio outside correlation screen.
+20.5,5,0.4,11942.8896198163,NaN,Wetted-length ratio outside correlation screen.
+21,5,0.4,11935.0497497142,NaN,Wetted-length ratio outside correlation screen.
+21.5,5,0.4,11927.0209670794,NaN,Wetted-length ratio outside correlation screen.
+22,5,0.4,11918.8032719122,NaN,Wetted-length ratio outside correlation screen.
+22.5,5,0.4,11910.3966642123,NaN,Wetted-length ratio outside correlation screen.
+23,5,0.4,11901.8011439798,NaN,Wetted-length ratio outside correlation screen.
+23.5,5,0.4,11893.0167112148,NaN,Wetted-length ratio outside correlation screen.
+24,5,0.4,11884.0433659172,NaN,Wetted-length ratio outside correlation screen.
+24.5,5,0.4,11874.881108087,NaN,Wetted-length ratio outside correlation screen.
+25,5,0.4,11865.5299377242,NaN,Wetted-length ratio outside correlation screen.
+25.5,5,0.4,11855.9898548289,NaN,Wetted-length ratio outside correlation screen.
+26,5,0.4,11846.2608594009,NaN,Wetted-length ratio outside correlation screen.
+26.5,5,0.4,11836.3429514404,NaN,Wetted-length ratio outside correlation screen.
+27,5,0.4,11826.2361309473,NaN,Wetted-length ratio outside correlation screen.
+27.5,5,0.4,11815.9403979216,NaN,Wetted-length ratio outside correlation screen.
+28,5,0.4,11805.4557523634,NaN,Wetted-length ratio outside correlation screen.
+28.5,5,0.4,11794.7821942725,NaN,Wetted-length ratio outside correlation screen.
+29,5,0.4,11783.9197236491,NaN,Wetted-length ratio outside correlation screen.
+29.5,5,0.4,11772.8683404931,NaN,Wetted-length ratio outside correlation screen.
+30,5,0.4,11761.6280448045,NaN,Wetted-length ratio outside correlation screen.
+30.5,5,0.4,11750.1988365833,NaN,Wetted-length ratio outside correlation screen.
+31,5,0.4,11738.5807158296,NaN,Wetted-length ratio outside correlation screen.
+31.5,5,0.4,11726.7736825433,NaN,Wetted-length ratio outside correlation screen.
+32,5,0.4,11714.7777367243,NaN,Wetted-length ratio outside correlation screen.
+32.5,5,0.4,11702.5928783729,NaN,Wetted-length ratio outside correlation screen.
+33,5,0.4,11690.2191074888,NaN,Wetted-length ratio outside correlation screen.
+33.5,5,0.4,11677.6564240721,NaN,Wetted-length ratio outside correlation screen.
+34,5,0.4,11664.9048281229,NaN,Wetted-length ratio outside correlation screen.
+34.5,5,0.4,11651.9643196411,1723.28539627036,prismatic_planing_screen
+35,5,0.4,11638.8348986267,1725.2933595804,prismatic_planing_screen
+35.5,5,0.4,11625.5165650797,1726.5727751441,prismatic_planing_screen
+36,5,0.4,11612.0093190001,1727.12623104209,prismatic_planing_screen
+36.5,5,0.4,11598.313160388,1726.96043108129,prismatic_planing_screen
+37,5,0.4,11584.4280892432,1726.08624972787,prismatic_planing_screen
+37.5,5,0.4,11570.3541055659,1724.51870976851,prismatic_planing_screen
+38,5,0.4,11556.091209356,1722.27687671066,prismatic_planing_screen
+38.5,5,0.4,11541.6394006136,1719.3836672899,prismatic_planing_screen
+39,5,0.4,11526.9986793385,1715.86557336823,prismatic_planing_screen
+39.5,5,0.4,11512.1690455309,1711.75230670427,prismatic_planing_screen
+40,5,0.4,11497.1504991907,1707.07637421333,prismatic_planing_screen
+40.5,5,0.4,11481.9430403179,1701.87259704107,prismatic_planing_screen
+41,5,0.4,11466.5466689125,1696.17758970308,prismatic_planing_screen
+41.5,5,0.4,11450.9613849746,1690.02921741445,prismatic_planing_screen
+42,5,0.4,11435.187188504,1683.46605038531,prismatic_planing_screen
+42.5,5,0.4,11419.2240795009,1676.52683325719,prismatic_planing_screen
+43,5,0.4,11403.0720579652,1669.24998610689,prismatic_planing_screen
+43.5,5,0.4,11386.7311238969,1661.67315076994,prismatic_planing_screen
+44,5,0.4,11370.201277296,1653.83279293311,prismatic_planing_screen
+44.5,5,0.4,11353.4825181626,1645.76386684855,prismatic_planing_screen
+45,5,0.4,11336.5748464966,1637.49954594975,prismatic_planing_screen
+45.5,5,0.4,11319.478262298,1629.071019374,prismatic_planing_screen
+46,5,0.4,11302.1927655668,1620.50735161621,prismatic_planing_screen
+46.5,5,0.4,11284.718356303,1611.83540037078,prismatic_planing_screen
+47,5,0.4,11267.0550345066,1603.07978610214,prismatic_planing_screen
+47.5,5,0.4,11249.2028001777,1594.2629059935,prismatic_planing_screen
+48,5,0.4,11231.1616533162,1585.40498458431,prismatic_planing_screen
+48.5,5,0.4,11212.9315939221,1576.52415351973,prismatic_planing_screen
+49,5,0.4,11194.5126219954,1567.63655328742,prismatic_planing_screen
+49.5,5,0.4,11175.9047375362,1558.75645050007,prismatic_planing_screen
+50,5,0.4,11157.1079405443,1549.89636509883,prismatic_planing_screen
+50.5,5,0.4,11138.1222310199,1541.06720272316,prismatic_planing_screen
+51,5,0.4,11118.9476089629,1532.27838835545,prismatic_planing_screen
+51.5,5,0.4,11099.5840743733,1523.53799816024,prismatic_planing_screen
+52,5,0.4,11080.0316272512,1514.85288717119,prismatic_planing_screen
+52.5,5,0.4,11060.2902675964,1506.22881111862,prismatic_planing_screen
+53,5,0.4,11040.3599954091,1497.67054123276,prismatic_planing_screen
+53.5,5,0.4,11020.2408106892,1489.18197130442,prismatic_planing_screen
+54,5,0.4,10999.9327134367,1480.76621664249,prismatic_planing_screen
+54.5,5,0.4,10979.4357036516,1472.42570484722,prismatic_planing_screen
+55,5,0.4,10958.749781334,1464.16225852834,prismatic_planing_screen
+55.5,5,0.4,10937.8749464837,1455.97717025042,prismatic_planing_screen
+56,5,0.4,10916.8111991009,1447.87127009405,prismatic_planing_screen
+56.5,5,0.4,10895.5585391855,1439.84498628891,prismatic_planing_screen
+57,5,0.4,10874.1169667375,1431.89839941375,prismatic_planing_screen
+57.5,5,0.4,10852.486481757,1424.03129067333,prismatic_planing_screen
+58,5,0.4,10830.6670842438,1416.24318476134,prismatic_planing_screen
+58.5,5,0.4,10808.6587741981,1408.53338780452,prismatic_planing_screen
+59,5,0.4,10786.4615516198,1400.90102086124,prismatic_planing_screen
+59.5,5,0.4,10764.0754165089,1393.34504942007,prismatic_planing_screen
+60,5,0.4,10741.5003688655,1385.86430931349,prismatic_planing_screen
+60.5,5,0.4,10718.7364086894,1378.45752942928,prismatic_planing_screen
+61,5,0.4,10695.7835359808,1371.12335156994,prismatic_planing_screen
+61.5,5,0.4,10672.6417507396,1363.86034777882,prismatic_planing_screen
+62,5,0.4,10649.3110529658,1356.66703542095,prismatic_planing_screen
+62.5,5,0.4,10625.7914426594,1349.54189027822,prismatic_planing_screen
+63,5,0.4,10602.0829198204,1342.48335789146,prismatic_planing_screen
+63.5,5,0.4,10578.1854844489,1335.48986335761,prismatic_planing_screen
+64,5,0.4,10554.0991365448,1328.55981976733,prismatic_planing_screen
+64.5,5,0.4,10529.8238761081,1321.691635448,prismatic_planing_screen
+65,5,0.4,10505.3597031388,1314.88372015834,prismatic_planing_screen
+65.5,5,0.4,10480.706617637,1308.13449036433,prismatic_planing_screen
+66,5,0.4,10455.8646196025,1301.44237371091,prismatic_planing_screen
+66.5,5,0.4,10430.8337090355,1294.80581279072,prismatic_planing_screen
+67,5,0.4,10405.6138859359,1288.223268299,prismatic_planing_screen
+67.5,5,0.4,10380.2051503037,1281.69322165332,prismatic_planing_screen
+68,5,0.4,10354.6075021389,1275.2141771472,prismatic_planing_screen
+68.5,5,0.4,10328.8209414416,1268.78466369863,prismatic_planing_screen
+69,5,0.4,10302.8454682117,1262.40323624658,prismatic_planing_screen
+69.5,5,0.4,10276.6810824491,1256.06847684283,prismatic_planing_screen
+70,5,0.4,10250.3277841541,1249.77899547979,prismatic_planing_screen
+70.5,5,0.4,10223.7855733264,1243.53343069084,prismatic_planing_screen
+71,5,0.4,10197.0544499661,1237.33044995441,prismatic_planing_screen
+71.5,5,0.4,10170.1344140733,1231.16874992974,prismatic_planing_screen
+72,5,0.4,10143.0254656479,1225.04705654831,prismatic_planing_screen
+72.5,5,0.4,10115.7276046899,1218.96412498233,prismatic_planing_screen
+73,5,0.4,10088.2408311993,1212.91873950857,prismatic_planing_screen
+73.5,5,0.4,10060.5651451761,1206.90971328383,prismatic_planing_screen
+74,5,0.4,10032.7005466204,1200.93588804605,prismatic_planing_screen
+74.5,5,0.4,10004.6470355321,1194.99613375338,prismatic_planing_screen
+75,5,0.4,9976.40461191116,1189.08934817188,prismatic_planing_screen
+75.5,5,0.4,9947.97327575767,1183.21445642111,prismatic_planing_screen
+76,5,0.4,9919.3530270716,1177.37041048581,prismatic_planing_screen
+76.5,5,0.4,9890.54386585295,1171.55618870046,prismatic_planing_screen
+77,5,0.4,9861.54579210172,1165.77079521303,prismatic_planing_screen
+77.5,5,0.4,9832.35880581791,1160.01325943292,prismatic_planing_screen
+78,5,0.4,9802.98290700151,1154.28263546787,prismatic_planing_screen
+78.5,5,0.4,9773.41809565254,1148.57800155343,prismatic_planing_screen
+79,5,0.4,9743.66437177098,1142.89845947861,prismatic_planing_screen
+79.5,5,0.4,9713.72173535685,1137.24313401043,prismatic_planing_screen
+80,5,0.4,9683.59018641013,1131.61117231975,prismatic_planing_screen
+80.5,5,0.4,9653.26972493083,1126.00174341057,prismatic_planing_screen
+81,5,0.4,9622.76035091895,1120.41403755448,prismatic_planing_screen
+81.5,5,0.4,9592.06206437448,1114.84726573173,prismatic_planing_screen
+82,5,0.4,9561.17486529744,NaN,Planing Cv outside correlation screen.
+82.5,5,0.4,9530.09875368782,NaN,Planing Cv outside correlation screen.
+83,5,0.4,9498.83372954561,NaN,Planing Cv outside correlation screen.
+83.5,5,0.4,9467.37979287082,NaN,Planing Cv outside correlation screen.
+84,5,0.4,9435.73694366345,NaN,Planing Cv outside correlation screen.
+84.5,5,0.4,9403.9051819235,NaN,Planing Cv outside correlation screen.
+85,5,0.4,9371.88450765097,NaN,Planing Cv outside correlation screen.
+85.5,5,0.4,9339.67492084586,NaN,Planing Cv outside correlation screen.
+86,5,0.4,9307.27642150816,NaN,Planing Cv outside correlation screen.
+86.5,5,0.4,9274.68900963789,NaN,Planing Cv outside correlation screen.
+87,5,0.4,9241.91268523503,NaN,Planing Cv outside correlation screen.
+87.5,5,0.4,9208.94744829959,NaN,Planing Cv outside correlation screen.
+88,5,0.4,9175.79329883157,NaN,Planing Cv outside correlation screen.
+88.5,5,0.4,9142.45023683097,NaN,Planing Cv outside correlation screen.
+89,5,0.4,9108.91826229779,NaN,Planing Cv outside correlation screen.
+89.5,5,0.4,9075.19737523203,NaN,Planing Cv outside correlation screen.
+90,5,0.4,9041.28757563368,NaN,Planing Cv outside correlation screen.
+90.5,5,0.4,9007.18886350276,NaN,Planing Cv outside correlation screen.
+91,5,0.4,8972.90123883925,NaN,Planing Cv outside correlation screen.
+91.5,5,0.4,8938.42470164316,NaN,Planing Cv outside correlation screen.
+92,5,0.4,8903.75925191449,NaN,Planing Cv outside correlation screen.
+92.5,5,0.4,8868.90488965324,NaN,Planing Cv outside correlation screen.
+93,5,0.4,8833.86161485941,NaN,Planing Cv outside correlation screen.
+93.5,5,0.4,8798.62942753299,NaN,Planing Cv outside correlation screen.
+94,5,0.4,8763.208327674,NaN,Planing Cv outside correlation screen.
+94.5,5,0.4,8727.59831528242,NaN,Planing Cv outside correlation screen.
+95,5,0.4,8691.79939035826,NaN,Planing Cv outside correlation screen.
+95.5,5,0.4,8655.81155290152,NaN,Planing Cv outside correlation screen.
+96,5,0.4,8619.6348029122,NaN,Planing Cv outside correlation screen.
+96.5,5,0.4,8583.2691403903,NaN,Planing Cv outside correlation screen.
+97,5,0.4,8546.71456533582,NaN,Planing Cv outside correlation screen.
+97.5,5,0.4,8509.97107774876,NaN,Planing Cv outside correlation screen.
+98,5,0.4,8473.03867762911,NaN,Planing Cv outside correlation screen.
+98.5,5,0.4,8435.91736497688,NaN,Planing Cv outside correlation screen.
+99,5,0.4,8398.60713979208,NaN,Planing Cv outside correlation screen.
+99.5,5,0.4,8361.10800207468,NaN,Planing Cv outside correlation screen.
+100,5,0.4,8323.41995182472,NaN,Planing Cv outside correlation screen.
+100.5,5,0.4,8285.54298904216,NaN,Planing Cv outside correlation screen.
+101,5,0.4,8247.47711372703,NaN,Planing Cv outside correlation screen.
+101.5,5,0.4,8209.22232587931,NaN,Planing Cv outside correlation screen.
+102,5,0.4,8170.77862549902,NaN,Planing Cv outside correlation screen.
+102.5,5,0.4,8132.14601258614,NaN,Planing Cv outside correlation screen.
+103,5,0.4,8093.32448714068,NaN,Planing Cv outside correlation screen.
+103.5,5,0.4,8054.31404916264,NaN,Planing Cv outside correlation screen.
+104,5,0.4,8015.11469865202,NaN,Planing Cv outside correlation screen.
+104.5,5,0.4,7975.72643560882,NaN,Planing Cv outside correlation screen.
+105,5,0.4,7936.14926003303,NaN,Planing Cv outside correlation screen.
+1,3,0.6,12101.1038658531,NaN,Planing Cv outside correlation screen.
+1.5,3,0.6,12100.3954438559,NaN,Planing Cv outside correlation screen.
+2,3,0.6,12099.4036530599,NaN,Planing Cv outside correlation screen.
+2.5,3,0.6,12098.128493465,NaN,Planing Cv outside correlation screen.
+3,3,0.6,12096.5699650712,NaN,Planing Cv outside correlation screen.
+3.5,3,0.6,12094.7280678785,NaN,Planing Cv outside correlation screen.
+4,3,0.6,12092.602801887,NaN,Wetted-length ratio outside correlation screen.
+4.5,3,0.6,12090.1941670966,NaN,Wetted-length ratio outside correlation screen.
+5,3,0.6,12087.5021635073,NaN,Wetted-length ratio outside correlation screen.
+5.5,3,0.6,12084.5267911191,NaN,Wetted-length ratio outside correlation screen.
+6,3,0.6,12081.2680499321,NaN,Wetted-length ratio outside correlation screen.
+6.5,3,0.6,12077.7259399462,NaN,Wetted-length ratio outside correlation screen.
+7,3,0.6,12073.9004611614,NaN,Wetted-length ratio outside correlation screen.
+7.5,3,0.6,12069.7916135778,NaN,Wetted-length ratio outside correlation screen.
+8,3,0.6,12065.3993971953,NaN,Wetted-length ratio outside correlation screen.
+8.5,3,0.6,12060.7238120139,NaN,Wetted-length ratio outside correlation screen.
+9,3,0.6,12055.7648580336,NaN,Wetted-length ratio outside correlation screen.
+9.5,3,0.6,12050.5225352545,NaN,Wetted-length ratio outside correlation screen.
+10,3,0.6,12044.9968436765,NaN,Wetted-length ratio outside correlation screen.
+10.5,3,0.6,12039.1877832996,NaN,Wetted-length ratio outside correlation screen.
+11,3,0.6,12033.0953541239,NaN,Wetted-length ratio outside correlation screen.
+11.5,3,0.6,12026.7195561492,NaN,Wetted-length ratio outside correlation screen.
+12,3,0.6,12020.0603893757,NaN,Wetted-length ratio outside correlation screen.
+12.5,3,0.6,12013.1178538034,NaN,Wetted-length ratio outside correlation screen.
+13,3,0.6,12005.8919494321,NaN,Wetted-length ratio outside correlation screen.
+13.5,3,0.6,11998.382676262,NaN,Wetted-length ratio outside correlation screen.
+14,3,0.6,11990.5900342931,NaN,Wetted-length ratio outside correlation screen.
+14.5,3,0.6,11982.5140235252,NaN,Wetted-length ratio outside correlation screen.
+15,3,0.6,11974.1546439585,NaN,Wetted-length ratio outside correlation screen.
+15.5,3,0.6,11965.5118955929,NaN,Wetted-length ratio outside correlation screen.
+16,3,0.6,11956.5857784284,NaN,Wetted-length ratio outside correlation screen.
+16.5,3,0.6,11947.3762924651,NaN,Wetted-length ratio outside correlation screen.
+17,3,0.6,11937.8834377029,NaN,Wetted-length ratio outside correlation screen.
+17.5,3,0.6,11928.1072141418,NaN,Wetted-length ratio outside correlation screen.
+18,3,0.6,11918.0476217818,NaN,Wetted-length ratio outside correlation screen.
+18.5,3,0.6,11907.704660623,NaN,Wetted-length ratio outside correlation screen.
+19,3,0.6,11897.0783306653,NaN,Wetted-length ratio outside correlation screen.
+19.5,3,0.6,11886.1686319087,NaN,Wetted-length ratio outside correlation screen.
+20,3,0.6,11874.9755643533,NaN,Wetted-length ratio outside correlation screen.
+20.5,3,0.6,11863.499127999,NaN,Wetted-length ratio outside correlation screen.
+21,3,0.6,11851.7393228458,NaN,Wetted-length ratio outside correlation screen.
+21.5,3,0.6,11839.6961488937,NaN,Wetted-length ratio outside correlation screen.
+22,3,0.6,11827.3696061428,NaN,Wetted-length ratio outside correlation screen.
+22.5,3,0.6,11814.759694593,NaN,Wetted-length ratio outside correlation screen.
+23,3,0.6,11801.8664142443,NaN,Wetted-length ratio outside correlation screen.
+23.5,3,0.6,11788.6897650968,NaN,Wetted-length ratio outside correlation screen.
+24,3,0.6,11775.2297471504,NaN,Wetted-length ratio outside correlation screen.
+24.5,3,0.6,11761.4863604051,NaN,Wetted-length ratio outside correlation screen.
+25,3,0.6,11747.4596048609,NaN,Wetted-length ratio outside correlation screen.
+25.5,3,0.6,11733.1494805179,NaN,Wetted-length ratio outside correlation screen.
+26,3,0.6,11718.555987376,NaN,Wetted-length ratio outside correlation screen.
+26.5,3,0.6,11703.6791254352,NaN,Wetted-length ratio outside correlation screen.
+27,3,0.6,11688.5188946955,NaN,Wetted-length ratio outside correlation screen.
+27.5,3,0.6,11673.075295157,NaN,Wetted-length ratio outside correlation screen.
+28,3,0.6,11657.3483268196,NaN,Wetted-length ratio outside correlation screen.
+28.5,3,0.6,11641.3379896834,NaN,Wetted-length ratio outside correlation screen.
+29,3,0.6,11625.0442837482,NaN,Wetted-length ratio outside correlation screen.
+29.5,3,0.6,11608.4672090142,NaN,Wetted-length ratio outside correlation screen.
+30,3,0.6,11591.6067654813,NaN,Wetted-length ratio outside correlation screen.
+30.5,3,0.6,11574.4629531496,NaN,Wetted-length ratio outside correlation screen.
+31,3,0.6,11557.035772019,NaN,Wetted-length ratio outside correlation screen.
+31.5,3,0.6,11539.3252220895,NaN,Wetted-length ratio outside correlation screen.
+32,3,0.6,11521.3313033611,NaN,Wetted-length ratio outside correlation screen.
+32.5,3,0.6,11503.0540158338,NaN,Wetted-length ratio outside correlation screen.
+33,3,0.6,11484.4933595077,NaN,Wetted-length ratio outside correlation screen.
+33.5,3,0.6,11465.6493343827,NaN,Wetted-length ratio outside correlation screen.
+34,3,0.6,11446.5219404589,NaN,Wetted-length ratio outside correlation screen.
+34.5,3,0.6,11427.1111777362,NaN,Wetted-length ratio outside correlation screen.
+35,3,0.6,11407.4170462146,NaN,Wetted-length ratio outside correlation screen.
+35.5,3,0.6,11387.4395458941,NaN,Wetted-length ratio outside correlation screen.
+36,3,0.6,11367.1786767747,NaN,Wetted-length ratio outside correlation screen.
+36.5,3,0.6,11346.6344388565,NaN,Wetted-length ratio outside correlation screen.
+37,3,0.6,11325.8068321394,NaN,Wetted-length ratio outside correlation screen.
+37.5,3,0.6,11304.6958566235,NaN,Wetted-length ratio outside correlation screen.
+38,3,0.6,11283.3015123086,NaN,Wetted-length ratio outside correlation screen.
+38.5,3,0.6,11261.6237991949,NaN,Wetted-length ratio outside correlation screen.
+39,3,0.6,11239.6627172824,NaN,Wetted-length ratio outside correlation screen.
+39.5,3,0.6,11217.4182665709,NaN,Wetted-length ratio outside correlation screen.
+40,3,0.6,11194.8904470606,NaN,Wetted-length ratio outside correlation screen.
+40.5,3,0.6,11172.0792587514,NaN,Wetted-length ratio outside correlation screen.
+41,3,0.6,11148.9847016433,NaN,Wetted-length ratio outside correlation screen.
+41.5,3,0.6,11125.6067757364,NaN,Wetted-length ratio outside correlation screen.
+42,3,0.6,11101.9454810306,NaN,Wetted-length ratio outside correlation screen.
+42.5,3,0.6,11078.0008175259,NaN,Wetted-length ratio outside correlation screen.
+43,3,0.6,11053.7727852224,NaN,Wetted-length ratio outside correlation screen.
+43.5,3,0.6,11029.2613841199,NaN,Wetted-length ratio outside correlation screen.
+44,3,0.6,11004.4666142186,NaN,Wetted-length ratio outside correlation screen.
+44.5,3,0.6,10979.3884755185,NaN,Wetted-length ratio outside correlation screen.
+45,3,0.6,10954.0269680194,NaN,Wetted-length ratio outside correlation screen.
+45.5,3,0.6,10928.3820917215,NaN,Wetted-length ratio outside correlation screen.
+46,3,0.6,10902.4538466247,NaN,Wetted-length ratio outside correlation screen.
+46.5,3,0.6,10876.2422327291,NaN,Wetted-length ratio outside correlation screen.
+47,3,0.6,10849.7472500345,NaN,Wetted-length ratio outside correlation screen.
+47.5,3,0.6,10822.9688985411,1837.31996761903,prismatic_planing_screen
+48,3,0.6,10795.9071782489,1831.55891887117,prismatic_planing_screen
+48.5,3,0.6,10768.5620891577,1825.01504382676,prismatic_planing_screen
+49,3,0.6,10740.9336312677,1817.72031387979,prismatic_planing_screen
+49.5,3,0.6,10713.0218045788,1809.70922446327,prismatic_planing_screen
+50,3,0.6,10684.8266090911,1801.01844896497,prismatic_planing_screen
+50.5,3,0.6,10656.3480448044,1791.68646347212,prismatic_planing_screen
+51,3,0.6,10627.5861117189,1781.75315141862,prismatic_planing_screen
+51.5,3,0.6,10598.5408098345,1771.25939782556,prismatic_planing_screen
+52,3,0.6,10569.2121391513,1760.24668298042,prismatic_planing_screen
+52.5,3,0.6,10539.6000996692,1748.75668509344,prismatic_planing_screen
+53,3,0.6,10509.7046913882,1736.83090073553,prismatic_planing_screen
+53.5,3,0.6,10479.5259143083,1724.51029076751,prismatic_planing_screen
+54,3,0.6,10449.0637684296,1711.8349581032,prismatic_planing_screen
+54.5,3,0.6,10418.318253752,1698.84386211142,prismatic_planing_screen
+55,3,0.6,10387.2893702755,1685.57457285766,prismatic_planing_screen
+55.5,3,0.6,10355.9771180001,1672.06306681304,prismatic_planing_screen
+56,3,0.6,10324.3814969259,1658.34356419827,prismatic_planing_screen
+56.5,3,0.6,10292.5025070528,1644.44840684839,prismatic_planing_screen
+57,3,0.6,10260.3401483809,1630.40797442104,prismatic_planing_screen
+57.5,3,0.6,10227.89442091,1616.25063594833,prismatic_planing_screen
+58,3,0.6,10195.1653246403,1602.00273315226,prismatic_planing_screen
+58.5,3,0.6,10162.1528595717,1587.68859159157,prismatic_planing_screen
+59,3,0.6,10128.8570257043,1573.33055555992,prismatic_planing_screen
+59.5,3,0.6,10095.2778230379,1558.94904267946,prismatic_planing_screen
+60,3,0.6,10061.4152515727,1544.56261429477,prismatic_planing_screen
+60.5,3,0.6,10027.2693113087,1530.18805803573,prismatic_planing_screen
+61,3,0.6,9992.84000224573,1515.84047925016,prismatic_planing_screen
+61.5,3,0.6,9958.12732438392,1501.53339838096,prismatic_planing_screen
+62,3,0.6,9923.13127772323,1487.27885175215,prismatic_planing_screen
+62.5,3,0.6,9887.85186226367,1473.0874936162,prismatic_planing_screen
+63,3,0.6,9852.28907800524,1458.96869768585,prismatic_planing_screen
+63.5,3,0.6,9816.44292494793,1444.93065671772,prismatic_planing_screen
+64,3,0.6,9780.31340309176,1430.98047902675,prismatic_planing_screen
+64.5,3,0.6,9743.90051243671,1417.12428108563,prismatic_planing_screen
+65,3,0.6,9707.20425298279,1403.36727560165,prismatic_planing_screen
+65.5,3,0.6,9670.22462473,1389.71385466619,prismatic_planing_screen
+66,3,0.6,9632.96162767834,1376.16766774021,prismatic_planing_screen
+66.5,3,0.6,9595.4152618278,1362.73169437714,prismatic_planing_screen
+67,3,0.6,9557.5855271784,1349.40831169404,prismatic_planing_screen
+67.5,3,0.6,9519.47242373012,1336.19935668801,prismatic_planing_screen
+68,3,0.6,9481.07595148297,1323.10618355967,prismatic_planing_screen
+68.5,3,0.6,9442.39611043694,1310.12971625262,prismatic_planing_screen
+69,3,0.6,9403.43290059205,1297.27049645106,prismatic_planing_screen
+69.5,3,0.6,9364.18632194828,1284.52872729801,prismatic_planing_screen
+70,3,0.6,9324.65637450564,1271.90431310815,prismatic_planing_screen
+70.5,3,0.6,9284.84305826413,1259.39689535281,prismatic_planing_screen
+71,3,0.6,9244.74637322375,1247.00588519234,prismatic_planing_screen
+71.5,3,0.6,9204.3663193845,1234.73049282454,prismatic_planing_screen
+72,3,0.6,9163.70289674637,1222.56975390786,prismatic_planing_screen
+72.5,3,0.6,9122.75610530937,1210.52255330607,prismatic_planing_screen
+73,3,0.6,9081.5259450735,1198.58764638734,prismatic_planing_screen
+73.5,3,0.6,9040.01241603876,1186.76367809634,prismatic_planing_screen
+74,3,0.6,8998.21551820514,1175.04920000315,prismatic_planing_screen
+74.5,3,0.6,8956.13525157266,1163.44268551787,prismatic_planing_screen
+75,3,0.6,8913.7716161413,1151.94254344539,prismatic_planing_screen
+75.5,3,0.6,8871.12461191107,1140.54713004077,prismatic_planing_screen
+76,3,0.6,8828.19423888197,1129.25475971213,prismatic_planing_screen
+76.5,3,0.6,8784.980497054,1118.06371450547,prismatic_planing_screen
+77,3,0.6,8741.48338642715,1106.97225249368,prismatic_planing_screen
+77.5,3,0.6,8697.70290700143,1095.97861518119,prismatic_planing_screen
+78,3,0.6,8653.63905877684,1085.08103402512,prismatic_planing_screen
+78.5,3,0.6,8609.29184175338,1074.27773616449,prismatic_planing_screen
+79,3,0.6,8564.66125593105,1063.56694944011,prismatic_planing_screen
+79.5,3,0.6,8519.74730130984,1052.94690678002,prismatic_planing_screen
+80,3,0.6,8474.54997788976,1042.41585001766,prismatic_planing_screen
+80.5,3,0.6,8429.06928567081,1031.97203320362,prismatic_planing_screen
+81,3,0.6,8383.30522465299,1021.61372546559,prismatic_planing_screen
+81.5,3,0.6,8337.25779483629,1011.33921346554,prismatic_planing_screen
+82,3,0.6,8290.92699622073,NaN,Planing Cv outside correlation screen.
+82.5,3,0.6,8244.31282880629,NaN,Planing Cv outside correlation screen.
+83,3,0.6,8197.41529259298,NaN,Planing Cv outside correlation screen.
+83.5,3,0.6,8150.2343875808,NaN,Planing Cv outside correlation screen.
+84,3,0.6,8102.77011376975,NaN,Planing Cv outside correlation screen.
+84.5,3,0.6,8055.02247115982,NaN,Planing Cv outside correlation screen.
+85,3,0.6,8006.99145975102,NaN,Planing Cv outside correlation screen.
+85.5,3,0.6,7958.67707954335,NaN,Planing Cv outside correlation screen.
+86,3,0.6,7910.07933053681,NaN,Planing Cv outside correlation screen.
+86.5,3,0.6,7861.1982127314,NaN,Planing Cv outside correlation screen.
+87,3,0.6,7812.03372612711,NaN,Planing Cv outside correlation screen.
+87.5,3,0.6,7762.58587072396,NaN,Planing Cv outside correlation screen.
+88,3,0.6,7712.85464652193,NaN,Planing Cv outside correlation screen.
+88.5,3,0.6,7662.84005352103,NaN,Planing Cv outside correlation screen.
+89,3,0.6,7612.54209172125,NaN,Planing Cv outside correlation screen.
+89.5,3,0.6,7561.96076112261,NaN,Planing Cv outside correlation screen.
+90,3,0.6,7511.09606172509,NaN,Planing Cv outside correlation screen.
+90.5,3,0.6,7459.9479935287,NaN,Planing Cv outside correlation screen.
+91,3,0.6,7408.51655653344,NaN,Planing Cv outside correlation screen.
+91.5,3,0.6,7356.80175073931,NaN,Planing Cv outside correlation screen.
+92,3,0.6,7304.8035761463,NaN,Planing Cv outside correlation screen.
+92.5,3,0.6,7252.52203275443,NaN,Planing Cv outside correlation screen.
+93,3,0.6,7199.95712056368,NaN,Planing Cv outside correlation screen.
+93.5,3,0.6,7147.10883957406,NaN,Planing Cv outside correlation screen.
+94,3,0.6,7093.97718978557,NaN,Planing Cv outside correlation screen.
+94.5,3,0.6,7040.5621711982,NaN,Planing Cv outside correlation screen.
+95,3,0.6,6986.86378381196,NaN,Planing Cv outside correlation screen.
+95.5,3,0.6,6932.88202762686,NaN,Planing Cv outside correlation screen.
+96,3,0.6,6878.61690264287,NaN,Planing Cv outside correlation screen.
+96.5,3,0.6,6824.06840886002,NaN,Planing Cv outside correlation screen.
+97,3,0.6,6769.2365462783,NaN,Planing Cv outside correlation screen.
+97.5,3,0.6,6714.1213148977,NaN,Planing Cv outside correlation screen.
+98,3,0.6,6658.72271471823,NaN,Planing Cv outside correlation screen.
+98.5,3,0.6,6603.04074573989,NaN,Planing Cv outside correlation screen.
+99,3,0.6,6547.07540796268,NaN,Planing Cv outside correlation screen.
+99.5,3,0.6,6490.82670138659,NaN,Planing Cv outside correlation screen.
+100,3,0.6,6434.29462601164,NaN,Planing Cv outside correlation screen.
+100.5,3,0.6,6377.47918183781,NaN,Planing Cv outside correlation screen.
+101,3,0.6,6320.38036886511,NaN,Planing Cv outside correlation screen.
+101.5,3,0.6,6262.99818709354,NaN,Planing Cv outside correlation screen.
+102,3,0.6,6205.3326365231,NaN,Planing Cv outside correlation screen.
+102.5,3,0.6,6147.38371715378,NaN,Planing Cv outside correlation screen.
+103,3,0.6,6089.15142898559,NaN,Planing Cv outside correlation screen.
+103.5,3,0.6,6030.63577201853,NaN,Planing Cv outside correlation screen.
+104,3,0.6,5971.8367462526,NaN,Planing Cv outside correlation screen.
+104.5,3,0.6,5912.75435168779,NaN,Planing Cv outside correlation screen.
+105,3,0.6,5853.38858832412,NaN,Planing Cv outside correlation screen.
+1,4,0.6,12101.1038658531,NaN,Planing Cv outside correlation screen.
+1.5,4,0.6,12100.3954438559,NaN,Planing Cv outside correlation screen.
+2,4,0.6,12099.4036530599,NaN,Planing Cv outside correlation screen.
+2.5,4,0.6,12098.128493465,NaN,Planing Cv outside correlation screen.
+3,4,0.6,12096.5699650712,NaN,Planing Cv outside correlation screen.
+3.5,4,0.6,12094.7280678785,NaN,Planing Cv outside correlation screen.
+4,4,0.6,12092.602801887,NaN,Wetted-length ratio outside correlation screen.
+4.5,4,0.6,12090.1941670966,NaN,Wetted-length ratio outside correlation screen.
+5,4,0.6,12087.5021635073,NaN,Wetted-length ratio outside correlation screen.
+5.5,4,0.6,12084.5267911191,NaN,Wetted-length ratio outside correlation screen.
+6,4,0.6,12081.2680499321,NaN,Wetted-length ratio outside correlation screen.
+6.5,4,0.6,12077.7259399462,NaN,Wetted-length ratio outside correlation screen.
+7,4,0.6,12073.9004611614,NaN,Wetted-length ratio outside correlation screen.
+7.5,4,0.6,12069.7916135778,NaN,Wetted-length ratio outside correlation screen.
+8,4,0.6,12065.3993971953,NaN,Wetted-length ratio outside correlation screen.
+8.5,4,0.6,12060.7238120139,NaN,Wetted-length ratio outside correlation screen.
+9,4,0.6,12055.7648580336,NaN,Wetted-length ratio outside correlation screen.
+9.5,4,0.6,12050.5225352545,NaN,Wetted-length ratio outside correlation screen.
+10,4,0.6,12044.9968436765,NaN,Wetted-length ratio outside correlation screen.
+10.5,4,0.6,12039.1877832996,NaN,Wetted-length ratio outside correlation screen.
+11,4,0.6,12033.0953541239,NaN,Wetted-length ratio outside correlation screen.
+11.5,4,0.6,12026.7195561492,NaN,Wetted-length ratio outside correlation screen.
+12,4,0.6,12020.0603893757,NaN,Wetted-length ratio outside correlation screen.
+12.5,4,0.6,12013.1178538034,NaN,Wetted-length ratio outside correlation screen.
+13,4,0.6,12005.8919494321,NaN,Wetted-length ratio outside correlation screen.
+13.5,4,0.6,11998.382676262,NaN,Wetted-length ratio outside correlation screen.
+14,4,0.6,11990.5900342931,NaN,Wetted-length ratio outside correlation screen.
+14.5,4,0.6,11982.5140235252,NaN,Wetted-length ratio outside correlation screen.
+15,4,0.6,11974.1546439585,NaN,Wetted-length ratio outside correlation screen.
+15.5,4,0.6,11965.5118955929,NaN,Wetted-length ratio outside correlation screen.
+16,4,0.6,11956.5857784284,NaN,Wetted-length ratio outside correlation screen.
+16.5,4,0.6,11947.3762924651,NaN,Wetted-length ratio outside correlation screen.
+17,4,0.6,11937.8834377029,NaN,Wetted-length ratio outside correlation screen.
+17.5,4,0.6,11928.1072141418,NaN,Wetted-length ratio outside correlation screen.
+18,4,0.6,11918.0476217818,NaN,Wetted-length ratio outside correlation screen.
+18.5,4,0.6,11907.704660623,NaN,Wetted-length ratio outside correlation screen.
+19,4,0.6,11897.0783306653,NaN,Wetted-length ratio outside correlation screen.
+19.5,4,0.6,11886.1686319087,NaN,Wetted-length ratio outside correlation screen.
+20,4,0.6,11874.9755643533,NaN,Wetted-length ratio outside correlation screen.
+20.5,4,0.6,11863.499127999,NaN,Wetted-length ratio outside correlation screen.
+21,4,0.6,11851.7393228458,NaN,Wetted-length ratio outside correlation screen.
+21.5,4,0.6,11839.6961488937,NaN,Wetted-length ratio outside correlation screen.
+22,4,0.6,11827.3696061428,NaN,Wetted-length ratio outside correlation screen.
+22.5,4,0.6,11814.759694593,NaN,Wetted-length ratio outside correlation screen.
+23,4,0.6,11801.8664142443,NaN,Wetted-length ratio outside correlation screen.
+23.5,4,0.6,11788.6897650968,NaN,Wetted-length ratio outside correlation screen.
+24,4,0.6,11775.2297471504,NaN,Wetted-length ratio outside correlation screen.
+24.5,4,0.6,11761.4863604051,NaN,Wetted-length ratio outside correlation screen.
+25,4,0.6,11747.4596048609,NaN,Wetted-length ratio outside correlation screen.
+25.5,4,0.6,11733.1494805179,NaN,Wetted-length ratio outside correlation screen.
+26,4,0.6,11718.555987376,NaN,Wetted-length ratio outside correlation screen.
+26.5,4,0.6,11703.6791254352,NaN,Wetted-length ratio outside correlation screen.
+27,4,0.6,11688.5188946955,NaN,Wetted-length ratio outside correlation screen.
+27.5,4,0.6,11673.075295157,NaN,Wetted-length ratio outside correlation screen.
+28,4,0.6,11657.3483268196,NaN,Wetted-length ratio outside correlation screen.
+28.5,4,0.6,11641.3379896834,NaN,Wetted-length ratio outside correlation screen.
+29,4,0.6,11625.0442837482,NaN,Wetted-length ratio outside correlation screen.
+29.5,4,0.6,11608.4672090142,NaN,Wetted-length ratio outside correlation screen.
+30,4,0.6,11591.6067654813,NaN,Wetted-length ratio outside correlation screen.
+30.5,4,0.6,11574.4629531496,NaN,Wetted-length ratio outside correlation screen.
+31,4,0.6,11557.035772019,NaN,Wetted-length ratio outside correlation screen.
+31.5,4,0.6,11539.3252220895,NaN,Wetted-length ratio outside correlation screen.
+32,4,0.6,11521.3313033611,NaN,Wetted-length ratio outside correlation screen.
+32.5,4,0.6,11503.0540158338,NaN,Wetted-length ratio outside correlation screen.
+33,4,0.6,11484.4933595077,NaN,Wetted-length ratio outside correlation screen.
+33.5,4,0.6,11465.6493343827,NaN,Wetted-length ratio outside correlation screen.
+34,4,0.6,11446.5219404589,NaN,Wetted-length ratio outside correlation screen.
+34.5,4,0.6,11427.1111777362,NaN,Wetted-length ratio outside correlation screen.
+35,4,0.6,11407.4170462146,NaN,Wetted-length ratio outside correlation screen.
+35.5,4,0.6,11387.4395458941,NaN,Wetted-length ratio outside correlation screen.
+36,4,0.6,11367.1786767747,NaN,Wetted-length ratio outside correlation screen.
+36.5,4,0.6,11346.6344388565,NaN,Wetted-length ratio outside correlation screen.
+37,4,0.6,11325.8068321394,NaN,Wetted-length ratio outside correlation screen.
+37.5,4,0.6,11304.6958566235,NaN,Wetted-length ratio outside correlation screen.
+38,4,0.6,11283.3015123086,NaN,Wetted-length ratio outside correlation screen.
+38.5,4,0.6,11261.6237991949,NaN,Wetted-length ratio outside correlation screen.
+39,4,0.6,11239.6627172824,NaN,Wetted-length ratio outside correlation screen.
+39.5,4,0.6,11217.4182665709,1693.00261256024,prismatic_planing_screen
+40,4,0.6,11194.8904470606,1691.86603605246,prismatic_planing_screen
+40.5,4,0.6,11172.0792587514,1689.92744212686,prismatic_planing_screen
+41,4,0.6,11148.9847016433,1687.20229266041,prismatic_planing_screen
+41.5,4,0.6,11125.6067757364,1683.71005513129,prismatic_planing_screen
+42,4,0.6,11101.9454810306,1679.47405158853,prismatic_planing_screen
+42.5,4,0.6,11078.0008175259,1674.52123328634,prismatic_planing_screen
+43,4,0.6,11053.7727852224,1668.8818839736,prismatic_planing_screen
+43.5,4,0.6,11029.2613841199,1662.58925806206,prismatic_planing_screen
+44,4,0.6,11004.4666142186,1655.6791629559,prismatic_planing_screen
+44.5,4,0.6,10979.3884755185,1648.18949746107,prismatic_planing_screen
+45,4,0.6,10954.0269680194,1640.15976018457,prismatic_planing_screen
+45.5,4,0.6,10928.3820917215,1631.63054301478,prismatic_planing_screen
+46,4,0.6,10902.4538466247,1622.64302505639,prismatic_planing_screen
+46.5,4,0.6,10876.2422327291,1613.23848177582,prismatic_planing_screen
+47,4,0.6,10849.7472500345,1603.45782268002,prismatic_planing_screen
+47.5,4,0.6,10822.9688985411,1593.34116876052,prismatic_planing_screen
+48,4,0.6,10795.9071782489,1582.92747838999,prismatic_planing_screen
+48.5,4,0.6,10768.5620891577,1572.25422758761,prismatic_planing_screen
+49,4,0.6,10740.9336312677,1561.35714779273,prismatic_planing_screen
+49.5,4,0.6,10713.0218045788,1550.27002169452,prismatic_planing_screen
+50,4,0.6,10684.8266090911,1539.02453540606,prismatic_planing_screen
+50.5,4,0.6,10656.3480448044,1527.65018343853,prismatic_planing_screen
+51,4,0.6,10627.5861117189,1516.17422156947,prismatic_planing_screen
+51.5,4,0.6,10598.5408098345,1504.62166180428,prismatic_planing_screen
+52,4,0.6,10569.2121391513,1493.01530316692,prismatic_planing_screen
+52.5,4,0.6,10539.6000996692,1481.3757919614,prismatic_planing_screen
+53,4,0.6,10509.7046913882,1469.72170534707,prismatic_planing_screen
+53.5,4,0.6,10479.5259143083,1458.06965249169,prismatic_planing_screen
+54,4,0.6,10449.0637684296,1446.43438813252,prismatic_planing_screen
+54.5,4,0.6,10418.318253752,1434.82893402564,prismatic_planing_screen
+55,4,0.6,10387.2893702755,1423.26470444303,prismatic_planing_screen
+55.5,4,0.6,10355.9771180001,1411.75163254649,prismatic_planing_screen
+56,4,0.6,10324.3814969259,1400.29829509791,prismatic_planing_screen
+56.5,4,0.6,10292.5025070528,1388.91203353857,prismatic_planing_screen
+57,4,0.6,10260.3401483809,1377.59906997493,prismatic_planing_screen
+57.5,4,0.6,10227.89442091,1366.36461704194,prismatic_planing_screen
+58,4,0.6,10195.1653246403,1355.21298097778,prismatic_planing_screen
+58.5,4,0.6,10162.1528595717,1344.14765754007,prismatic_planing_screen
+59,4,0.6,10128.8570257043,1333.17142063011,prismatic_planing_screen
+59.5,4,0.6,10095.2778230379,1322.28640367476,prismatic_planing_screen
+60,4,0.6,10061.4152515727,1311.49417395333,prismatic_planing_screen
+60.5,4,0.6,10027.2693113087,1300.79580015667,prismatic_planing_screen
+61,4,0.6,9992.84000224573,1290.19191353369,prismatic_planing_screen
+61.5,4,0.6,9958.12732438392,1279.68276302384,prismatic_planing_screen
+62,4,0.6,9923.13127772323,1269.26826479704,prismatic_planing_screen
+62.5,4,0.6,9887.85186226367,1258.94804663028,prismatic_planing_screen
+63,4,0.6,9852.28907800524,1248.72148754649,prismatic_planing_screen
+63.5,4,0.6,9816.44292494793,1238.587753129,prismatic_planing_screen
+64,4,0.6,9780.31340309176,1228.54582690664,prismatic_planing_screen
+64.5,4,0.6,9743.90051243671,1218.59453818274,prismatic_planing_screen
+65,4,0.6,9707.20425298279,1208.73258665696,prismatic_planing_screen
+65.5,4,0.6,9670.22462473,1198.95856416316,prismatic_planing_screen
+66,4,0.6,9632.96162767834,1189.27097382132,prismatic_planing_screen
+66.5,4,0.6,9595.4152618278,1179.66824687581,prismatic_planing_screen
+67,4,0.6,9557.5855271784,1170.14875746838,prismatic_planing_screen
+67.5,4,0.6,9519.47242373012,1160.71083557083,prismatic_planing_screen
+68,4,0.6,9481.07595148297,1151.35277828086,prismatic_planing_screen
+68.5,4,0.6,9442.39611043694,1142.07285966428,prismatic_planing_screen
+69,4,0.6,9403.43290059205,1132.86933930803,prismatic_planing_screen
+69.5,4,0.6,9364.18632194828,1123.74046973173,prismatic_planing_screen
+70,4,0.6,9324.65637450564,1114.68450278938,prismatic_planing_screen
+70.5,4,0.6,9284.84305826413,1105.69969517916,prismatic_planing_screen
+71,4,0.6,9244.74637322375,1096.78431316618,prismatic_planing_screen
+71.5,4,0.6,9204.3663193845,1087.93663661158,prismatic_planing_screen
+72,4,0.6,9163.70289674637,1079.15496239099,prismatic_planing_screen
+72.5,4,0.6,9122.75610530937,1070.43760727612,prismatic_planing_screen
+73,4,0.6,9081.5259450735,1061.78291034481,prismatic_planing_screen
+73.5,4,0.6,9040.01241603876,1053.18923497748,prismatic_planing_screen
+74,4,0.6,8998.21551820514,1044.65497049141,prismatic_planing_screen
+74.5,4,0.6,8956.13525157266,1036.17853345811,prismatic_planing_screen
+75,4,0.6,8913.7716161413,1027.758368744,prismatic_planing_screen
+75.5,4,0.6,8871.12461191107,1019.39295030991,prismatic_planing_screen
+76,4,0.6,8828.19423888197,1011.08078180066,prismatic_planing_screen
+76.5,4,0.6,8784.980497054,1002.82039695247,prismatic_planing_screen
+77,4,0.6,8741.48338642715,994.61035984246,prismatic_planing_screen
+77.5,4,0.6,8697.70290700143,986.449265001881,prismatic_planing_screen
+78,4,0.6,8653.63905877684,978.335737411879,prismatic_planing_screen
+78.5,4,0.6,8609.29184175338,970.268432398583,prismatic_planing_screen
+79,4,0.6,8564.66125593105,962.246035442107,prismatic_planing_screen
+79.5,4,0.6,8519.74730130984,954.267261912382,prismatic_planing_screen
+80,4,0.6,8474.54997788976,946.330856743153,prismatic_planing_screen
+80.5,4,0.6,8429.06928567081,938.43559405406,prismatic_planing_screen
+81,4,0.6,8383.30522465299,930.580276729525,prismatic_planing_screen
+81.5,4,0.6,8337.25779483629,922.763735962079,prismatic_planing_screen
+82,4,0.6,8290.92699622073,NaN,Planing Cv outside correlation screen.
+82.5,4,0.6,8244.31282880629,NaN,Planing Cv outside correlation screen.
+83,4,0.6,8197.41529259298,NaN,Planing Cv outside correlation screen.
+83.5,4,0.6,8150.2343875808,NaN,Planing Cv outside correlation screen.
+84,4,0.6,8102.77011376975,NaN,Planing Cv outside correlation screen.
+84.5,4,0.6,8055.02247115982,NaN,Planing Cv outside correlation screen.
+85,4,0.6,8006.99145975102,NaN,Planing Cv outside correlation screen.
+85.5,4,0.6,7958.67707954335,NaN,Planing Cv outside correlation screen.
+86,4,0.6,7910.07933053681,NaN,Planing Cv outside correlation screen.
+86.5,4,0.6,7861.1982127314,NaN,Planing Cv outside correlation screen.
+87,4,0.6,7812.03372612711,NaN,Planing Cv outside correlation screen.
+87.5,4,0.6,7762.58587072396,NaN,Planing Cv outside correlation screen.
+88,4,0.6,7712.85464652193,NaN,Planing Cv outside correlation screen.
+88.5,4,0.6,7662.84005352103,NaN,Planing Cv outside correlation screen.
+89,4,0.6,7612.54209172125,NaN,Planing Cv outside correlation screen.
+89.5,4,0.6,7561.96076112261,NaN,Planing Cv outside correlation screen.
+90,4,0.6,7511.09606172509,NaN,Planing Cv outside correlation screen.
+90.5,4,0.6,7459.9479935287,NaN,Planing Cv outside correlation screen.
+91,4,0.6,7408.51655653344,NaN,Planing Cv outside correlation screen.
+91.5,4,0.6,7356.80175073931,NaN,Planing Cv outside correlation screen.
+92,4,0.6,7304.8035761463,NaN,Planing Cv outside correlation screen.
+92.5,4,0.6,7252.52203275443,NaN,Planing Cv outside correlation screen.
+93,4,0.6,7199.95712056368,NaN,Planing Cv outside correlation screen.
+93.5,4,0.6,7147.10883957406,NaN,Planing Cv outside correlation screen.
+94,4,0.6,7093.97718978557,NaN,Planing Cv outside correlation screen.
+94.5,4,0.6,7040.5621711982,NaN,Planing Cv outside correlation screen.
+95,4,0.6,6986.86378381196,NaN,Planing Cv outside correlation screen.
+95.5,4,0.6,6932.88202762686,NaN,Planing Cv outside correlation screen.
+96,4,0.6,6878.61690264287,NaN,Planing Cv outside correlation screen.
+96.5,4,0.6,6824.06840886002,NaN,Planing Cv outside correlation screen.
+97,4,0.6,6769.2365462783,NaN,Planing Cv outside correlation screen.
+97.5,4,0.6,6714.1213148977,NaN,Planing Cv outside correlation screen.
+98,4,0.6,6658.72271471823,NaN,Planing Cv outside correlation screen.
+98.5,4,0.6,6603.04074573989,NaN,Planing Cv outside correlation screen.
+99,4,0.6,6547.07540796268,NaN,Planing Cv outside correlation screen.
+99.5,4,0.6,6490.82670138659,NaN,Planing Cv outside correlation screen.
+100,4,0.6,6434.29462601164,NaN,Planing Cv outside correlation screen.
+100.5,4,0.6,6377.47918183781,NaN,Planing Cv outside correlation screen.
+101,4,0.6,6320.38036886511,NaN,Planing Cv outside correlation screen.
+101.5,4,0.6,6262.99818709354,NaN,Planing Cv outside correlation screen.
+102,4,0.6,6205.3326365231,NaN,Planing Cv outside correlation screen.
+102.5,4,0.6,6147.38371715378,NaN,Planing Cv outside correlation screen.
+103,4,0.6,6089.15142898559,NaN,Planing Cv outside correlation screen.
+103.5,4,0.6,6030.63577201853,NaN,Planing Cv outside correlation screen.
+104,4,0.6,5971.8367462526,NaN,Planing Cv outside correlation screen.
+104.5,4,0.6,5912.75435168779,NaN,Planing Cv outside correlation screen.
+105,4,0.6,5853.38858832412,NaN,Planing Cv outside correlation screen.
+1,5,0.6,12101.1038658531,NaN,Planing Cv outside correlation screen.
+1.5,5,0.6,12100.3954438559,NaN,Planing Cv outside correlation screen.
+2,5,0.6,12099.4036530599,NaN,Planing Cv outside correlation screen.
+2.5,5,0.6,12098.128493465,NaN,Planing Cv outside correlation screen.
+3,5,0.6,12096.5699650712,NaN,Planing Cv outside correlation screen.
+3.5,5,0.6,12094.7280678785,NaN,Planing Cv outside correlation screen.
+4,5,0.6,12092.602801887,NaN,Wetted-length ratio outside correlation screen.
+4.5,5,0.6,12090.1941670966,NaN,Wetted-length ratio outside correlation screen.
+5,5,0.6,12087.5021635073,NaN,Wetted-length ratio outside correlation screen.
+5.5,5,0.6,12084.5267911191,NaN,Wetted-length ratio outside correlation screen.
+6,5,0.6,12081.2680499321,NaN,Wetted-length ratio outside correlation screen.
+6.5,5,0.6,12077.7259399462,NaN,Wetted-length ratio outside correlation screen.
+7,5,0.6,12073.9004611614,NaN,Wetted-length ratio outside correlation screen.
+7.5,5,0.6,12069.7916135778,NaN,Wetted-length ratio outside correlation screen.
+8,5,0.6,12065.3993971953,NaN,Wetted-length ratio outside correlation screen.
+8.5,5,0.6,12060.7238120139,NaN,Wetted-length ratio outside correlation screen.
+9,5,0.6,12055.7648580336,NaN,Wetted-length ratio outside correlation screen.
+9.5,5,0.6,12050.5225352545,NaN,Wetted-length ratio outside correlation screen.
+10,5,0.6,12044.9968436765,NaN,Wetted-length ratio outside correlation screen.
+10.5,5,0.6,12039.1877832996,NaN,Wetted-length ratio outside correlation screen.
+11,5,0.6,12033.0953541239,NaN,Wetted-length ratio outside correlation screen.
+11.5,5,0.6,12026.7195561492,NaN,Wetted-length ratio outside correlation screen.
+12,5,0.6,12020.0603893757,NaN,Wetted-length ratio outside correlation screen.
+12.5,5,0.6,12013.1178538034,NaN,Wetted-length ratio outside correlation screen.
+13,5,0.6,12005.8919494321,NaN,Wetted-length ratio outside correlation screen.
+13.5,5,0.6,11998.382676262,NaN,Wetted-length ratio outside correlation screen.
+14,5,0.6,11990.5900342931,NaN,Wetted-length ratio outside correlation screen.
+14.5,5,0.6,11982.5140235252,NaN,Wetted-length ratio outside correlation screen.
+15,5,0.6,11974.1546439585,NaN,Wetted-length ratio outside correlation screen.
+15.5,5,0.6,11965.5118955929,NaN,Wetted-length ratio outside correlation screen.
+16,5,0.6,11956.5857784284,NaN,Wetted-length ratio outside correlation screen.
+16.5,5,0.6,11947.3762924651,NaN,Wetted-length ratio outside correlation screen.
+17,5,0.6,11937.8834377029,NaN,Wetted-length ratio outside correlation screen.
+17.5,5,0.6,11928.1072141418,NaN,Wetted-length ratio outside correlation screen.
+18,5,0.6,11918.0476217818,NaN,Wetted-length ratio outside correlation screen.
+18.5,5,0.6,11907.704660623,NaN,Wetted-length ratio outside correlation screen.
+19,5,0.6,11897.0783306653,NaN,Wetted-length ratio outside correlation screen.
+19.5,5,0.6,11886.1686319087,NaN,Wetted-length ratio outside correlation screen.
+20,5,0.6,11874.9755643533,NaN,Wetted-length ratio outside correlation screen.
+20.5,5,0.6,11863.499127999,NaN,Wetted-length ratio outside correlation screen.
+21,5,0.6,11851.7393228458,NaN,Wetted-length ratio outside correlation screen.
+21.5,5,0.6,11839.6961488937,NaN,Wetted-length ratio outside correlation screen.
+22,5,0.6,11827.3696061428,NaN,Wetted-length ratio outside correlation screen.
+22.5,5,0.6,11814.759694593,NaN,Wetted-length ratio outside correlation screen.
+23,5,0.6,11801.8664142443,NaN,Wetted-length ratio outside correlation screen.
+23.5,5,0.6,11788.6897650968,NaN,Wetted-length ratio outside correlation screen.
+24,5,0.6,11775.2297471504,NaN,Wetted-length ratio outside correlation screen.
+24.5,5,0.6,11761.4863604051,NaN,Wetted-length ratio outside correlation screen.
+25,5,0.6,11747.4596048609,NaN,Wetted-length ratio outside correlation screen.
+25.5,5,0.6,11733.1494805179,NaN,Wetted-length ratio outside correlation screen.
+26,5,0.6,11718.555987376,NaN,Wetted-length ratio outside correlation screen.
+26.5,5,0.6,11703.6791254352,NaN,Wetted-length ratio outside correlation screen.
+27,5,0.6,11688.5188946955,NaN,Wetted-length ratio outside correlation screen.
+27.5,5,0.6,11673.075295157,NaN,Wetted-length ratio outside correlation screen.
+28,5,0.6,11657.3483268196,NaN,Wetted-length ratio outside correlation screen.
+28.5,5,0.6,11641.3379896834,NaN,Wetted-length ratio outside correlation screen.
+29,5,0.6,11625.0442837482,NaN,Wetted-length ratio outside correlation screen.
+29.5,5,0.6,11608.4672090142,NaN,Wetted-length ratio outside correlation screen.
+30,5,0.6,11591.6067654813,NaN,Wetted-length ratio outside correlation screen.
+30.5,5,0.6,11574.4629531496,NaN,Wetted-length ratio outside correlation screen.
+31,5,0.6,11557.035772019,NaN,Wetted-length ratio outside correlation screen.
+31.5,5,0.6,11539.3252220895,NaN,Wetted-length ratio outside correlation screen.
+32,5,0.6,11521.3313033611,NaN,Wetted-length ratio outside correlation screen.
+32.5,5,0.6,11503.0540158338,NaN,Wetted-length ratio outside correlation screen.
+33,5,0.6,11484.4933595077,NaN,Wetted-length ratio outside correlation screen.
+33.5,5,0.6,11465.6493343827,NaN,Wetted-length ratio outside correlation screen.
+34,5,0.6,11446.5219404589,1689.84502180126,prismatic_planing_screen
+34.5,5,0.6,11427.1111777362,1691.2606851844,prismatic_planing_screen
+35,5,0.6,11407.4170462146,1691.9145635913,prismatic_planing_screen
+35.5,5,0.6,11387.4395458941,1691.80718169078,prismatic_planing_screen
+36,5,0.6,11367.1786767747,1690.94344431632,prismatic_planing_screen
+36.5,5,0.6,11346.6344388565,1689.33274844425,prismatic_planing_screen
+37,5,0.6,11325.8068321394,1686.98901264778,prismatic_planing_screen
+37.5,5,0.6,11304.6958566235,1683.93061483589,prismatic_planing_screen
+38,5,0.6,11283.3015123086,1680.18023260346,prismatic_planing_screen
+38.5,5,0.6,11261.6237991949,1675.76458489505,prismatic_planing_screen
+39,5,0.6,11239.6627172824,1670.71407863553,prismatic_planing_screen
+39.5,5,0.6,11217.4182665709,1665.0623691102,prismatic_planing_screen
+40,5,0.6,11194.8904470606,1658.84584772367,prismatic_planing_screen
+40.5,5,0.6,11172.0792587514,1652.1030748585,prismatic_planing_screen
+41,5,0.6,11148.9847016433,1644.87417848186,prismatic_planing_screen
+41.5,5,0.6,11125.6067757364,1637.20024062165,prismatic_planing_screen
+42,5,0.6,11101.9454810306,1629.12269373296,prismatic_planing_screen
+42.5,5,0.6,11078.0008175259,1620.68274736252,prismatic_planing_screen
+43,5,0.6,11053.7727852224,1611.92086262286,prismatic_planing_screen
+43.5,5,0.6,11029.2613841199,1602.87628816402,prismatic_planing_screen
+44,5,0.6,11004.4666142186,1593.58666700043,prismatic_planing_screen
+44.5,5,0.6,10979.3884755185,1584.08771913748,prismatic_planing_screen
+45,5,0.6,10954.0269680194,1574.41300081987,prismatic_planing_screen
+45.5,5,0.6,10928.3820917215,1564.59373767397,prismatic_planing_screen
+46,5,0.6,10902.4538466247,1554.65872621594,prismatic_planing_screen
+46.5,5,0.6,10876.2422327291,1544.63429621434,prismatic_planing_screen
+47,5,0.6,10849.7472500345,1534.54432521033,prismatic_planing_screen
+47.5,5,0.6,10822.9688985411,1524.41029602301,prismatic_planing_screen
+48,5,0.6,10795.9071782489,1514.25138817252,prismatic_planing_screen
+48.5,5,0.6,10768.5620891577,1504.0845946969,prismatic_planing_screen
+49,5,0.6,10740.9336312677,1493.92485667683,prismatic_planing_screen
+49.5,5,0.6,10713.0218045788,1483.78520878962,prismatic_planing_screen
+50,5,0.6,10684.8266090911,1473.67693028656,prismatic_planing_screen
+50.5,5,0.6,10656.3480448044,1463.60969684598,prismatic_planing_screen
+51,5,0.6,10627.5861117189,1453.59172974503,prismatic_planing_screen
+51.5,5,0.6,10598.5408098345,1443.62993968025,prismatic_planing_screen
+52,5,0.6,10569.2121391513,1433.73006333515,prismatic_planing_screen
+52.5,5,0.6,10539.6000996692,1423.89679143654,prismatic_planing_screen
+53,5,0.6,10509.7046913882,1414.13388756551,prismatic_planing_screen
+53.5,5,0.6,10479.5259143083,1404.44429740314,prismatic_planing_screen
+54,5,0.6,10449.0637684296,1394.83024840875,prismatic_planing_screen
+54.5,5,0.6,10418.318253752,1385.29334016328,prismatic_planing_screen
+55,5,0.6,10387.2893702755,1375.83462577714,prismatic_planing_screen
+55.5,5,0.6,10355.9771180001,1366.45468487241,prismatic_planing_screen
+56,5,0.6,10324.3814969259,1357.15368871667,prismatic_planing_screen
+56.5,5,0.6,10292.5025070528,1347.93145811893,prismatic_planing_screen
+57,5,0.6,10260.3401483809,1338.78751470581,prismatic_planing_screen
+57.5,5,0.6,10227.89442091,1329.72112618579,prismatic_planing_screen
+58,5,0.6,10195.1653246403,1320.73134618602,prismatic_planing_screen
+58.5,5,0.6,10162.1528595717,1311.81704921375,prismatic_planing_screen
+59,5,0.6,10128.8570257043,1302.97696125789,prismatic_planing_screen
+59.5,5,0.6,10095.2778230379,1294.20968650614,prismatic_planing_screen
+60,5,0.6,10061.4152515727,1285.51373061263,prismatic_planing_screen
+60.5,5,0.6,10027.2693113087,1276.88752091144,prismatic_planing_screen
+61,5,0.6,9992.84000224573,1268.32942393252,prismatic_planing_screen
+61.5,5,0.6,9958.12732438392,1259.83776054061,prismatic_planing_screen
+62,5,0.6,9923.13127772323,1251.41081898386,prismatic_planing_screen
+62.5,5,0.6,9887.85186226367,1243.0468661074,prismatic_planing_screen
+63,5,0.6,9852.28907800524,1234.74415695899,prismatic_planing_screen
+63.5,5,0.6,9816.44292494793,1226.50094298773,prismatic_planing_screen
+64,5,0.6,9780.31340309176,1218.31547901356,prismatic_planing_screen
+64.5,5,0.6,9743.90051243671,1210.18602912444,prismatic_planing_screen
+65,5,0.6,9707.20425298279,1202.11087163911,prismatic_planing_screen
+65.5,5,0.6,9670.22462473,1194.08830325713,prismatic_planing_screen
+66,5,0.6,9632.96162767834,1186.11664250252,prismatic_planing_screen
+66.5,5,0.6,9595.4152618278,1178.19423255474,prismatic_planing_screen
+67,5,0.6,9557.5855271784,1170.3194435489,prismatic_planing_screen
+67.5,5,0.6,9519.47242373012,1162.49067441683,prismatic_planing_screen
+68,5,0.6,9481.07595148297,1154.70635433186,prismatic_planing_screen
+68.5,5,0.6,9442.39611043694,1146.96494381206,prismatic_planing_screen
+69,5,0.6,9403.43290059205,1139.26493552982,prismatic_planing_screen
+69.5,5,0.6,9364.18632194828,1131.60485486952,prismatic_planing_screen
+70,5,0.6,9324.65637450564,1123.98326026978,prismatic_planing_screen
+70.5,5,0.6,9284.84305826413,1116.39874338184,prismatic_planing_screen
+71,5,0.6,9244.74637322375,1108.84992907195,prismatic_planing_screen
+71.5,5,0.6,9204.3663193845,1101.33547529157,prismatic_planing_screen
+72,5,0.6,9163.70289674637,1093.85407283638,prismatic_planing_screen
+72.5,5,0.6,9122.75610530937,1086.40444501226,prismatic_planing_screen
+73,5,0.6,9081.5259450735,1078.9853472239,prismatic_planing_screen
+73.5,5,0.6,9040.01241603876,1071.59556649977,prismatic_planing_screen
+74,5,0.6,8998.21551820514,1064.23392096518,prismatic_planing_screen
+74.5,5,0.6,8956.13525157266,1056.89925927373,prismatic_planing_screen
+75,5,0.6,8913.7716161413,1049.59046000584,prismatic_planing_screen
+75.5,5,0.6,8871.12461191107,1042.30643104208,prismatic_planing_screen
+76,5,0.6,8828.19423888197,1035.04610891775,prismatic_planing_screen
+76.5,5,0.6,8784.980497054,1027.80845816437,prismatic_planing_screen
+77,5,0.6,8741.48338642715,1020.59247064278,prismatic_planing_screen
+77.5,5,0.6,8697.70290700143,1013.3971648721,prismatic_planing_screen
+78,5,0.6,8653.63905877684,1006.22158535784,prismatic_planing_screen
+78.5,5,0.6,8609.29184175338,999.064801922296,prismatic_planing_screen
+79,5,0.6,8564.66125593105,991.925909039535,prismatic_planing_screen
+79.5,5,0.6,8519.74730130984,984.804025177208,prismatic_planing_screen
+80,5,0.6,8474.54997788976,977.698292146813,prismatic_planing_screen
+80.5,5,0.6,8429.06928567081,970.607874463873,prismatic_planing_screen
+81,5,0.6,8383.30522465299,963.531958719195,prismatic_planing_screen
+81.5,5,0.6,8337.25779483629,956.469752962145,prismatic_planing_screen
+82,5,0.6,8290.92699622073,NaN,Planing Cv outside correlation screen.
+82.5,5,0.6,8244.31282880629,NaN,Planing Cv outside correlation screen.
+83,5,0.6,8197.41529259298,NaN,Planing Cv outside correlation screen.
+83.5,5,0.6,8150.2343875808,NaN,Planing Cv outside correlation screen.
+84,5,0.6,8102.77011376975,NaN,Planing Cv outside correlation screen.
+84.5,5,0.6,8055.02247115982,NaN,Planing Cv outside correlation screen.
+85,5,0.6,8006.99145975102,NaN,Planing Cv outside correlation screen.
+85.5,5,0.6,7958.67707954335,NaN,Planing Cv outside correlation screen.
+86,5,0.6,7910.07933053681,NaN,Planing Cv outside correlation screen.
+86.5,5,0.6,7861.1982127314,NaN,Planing Cv outside correlation screen.
+87,5,0.6,7812.03372612711,NaN,Planing Cv outside correlation screen.
+87.5,5,0.6,7762.58587072396,NaN,Planing Cv outside correlation screen.
+88,5,0.6,7712.85464652193,NaN,Planing Cv outside correlation screen.
+88.5,5,0.6,7662.84005352103,NaN,Planing Cv outside correlation screen.
+89,5,0.6,7612.54209172125,NaN,Planing Cv outside correlation screen.
+89.5,5,0.6,7561.96076112261,NaN,Planing Cv outside correlation screen.
+90,5,0.6,7511.09606172509,NaN,Planing Cv outside correlation screen.
+90.5,5,0.6,7459.9479935287,NaN,Planing Cv outside correlation screen.
+91,5,0.6,7408.51655653344,NaN,Planing Cv outside correlation screen.
+91.5,5,0.6,7356.80175073931,NaN,Planing Cv outside correlation screen.
+92,5,0.6,7304.8035761463,NaN,Planing Cv outside correlation screen.
+92.5,5,0.6,7252.52203275443,NaN,Planing Cv outside correlation screen.
+93,5,0.6,7199.95712056368,NaN,Planing Cv outside correlation screen.
+93.5,5,0.6,7147.10883957406,NaN,Planing Cv outside correlation screen.
+94,5,0.6,7093.97718978557,NaN,Planing Cv outside correlation screen.
+94.5,5,0.6,7040.5621711982,NaN,Planing Cv outside correlation screen.
+95,5,0.6,6986.86378381196,NaN,Planing Cv outside correlation screen.
+95.5,5,0.6,6932.88202762686,NaN,Planing Cv outside correlation screen.
+96,5,0.6,6878.61690264287,NaN,Planing Cv outside correlation screen.
+96.5,5,0.6,6824.06840886002,NaN,Planing Cv outside correlation screen.
+97,5,0.6,6769.2365462783,NaN,Planing Cv outside correlation screen.
+97.5,5,0.6,6714.1213148977,NaN,Planing Cv outside correlation screen.
+98,5,0.6,6658.72271471823,NaN,Planing Cv outside correlation screen.
+98.5,5,0.6,6603.04074573989,NaN,Planing Cv outside correlation screen.
+99,5,0.6,6547.07540796268,NaN,Planing Cv outside correlation screen.
+99.5,5,0.6,6490.82670138659,NaN,Planing Cv outside correlation screen.
+100,5,0.6,6434.29462601164,NaN,Planing Cv outside correlation screen.
+100.5,5,0.6,6377.47918183781,NaN,Planing Cv outside correlation screen.
+101,5,0.6,6320.38036886511,NaN,Planing Cv outside correlation screen.
+101.5,5,0.6,6262.99818709354,NaN,Planing Cv outside correlation screen.
+102,5,0.6,6205.3326365231,NaN,Planing Cv outside correlation screen.
+102.5,5,0.6,6147.38371715378,NaN,Planing Cv outside correlation screen.
+103,5,0.6,6089.15142898559,NaN,Planing Cv outside correlation screen.
+103.5,5,0.6,6030.63577201853,NaN,Planing Cv outside correlation screen.
+104,5,0.6,5971.8367462526,NaN,Planing Cv outside correlation screen.
+104.5,5,0.6,5912.75435168779,NaN,Planing Cv outside correlation screen.
+105,5,0.6,5853.38858832412,NaN,Planing Cv outside correlation screen.
+1,3,0.8,12100.9149533205,NaN,Planing Cv outside correlation screen.
+1.5,3,0.8,12099.9703906576,NaN,Planing Cv outside correlation screen.
+2,3,0.8,12098.6480029296,NaN,Planing Cv outside correlation screen.
+2.5,3,0.8,12096.9477901363,NaN,Planing Cv outside correlation screen.
+3,3,0.8,12094.8697522779,NaN,Planing Cv outside correlation screen.
+3.5,3,0.8,12092.4138893544,NaN,Planing Cv outside correlation screen.
+4,3,0.8,12089.5802013657,NaN,Wetted-length ratio outside correlation screen.
+4.5,3,0.8,12086.3686883118,NaN,Wetted-length ratio outside correlation screen.
+5,3,0.8,12082.7793501927,NaN,Wetted-length ratio outside correlation screen.
+5.5,3,0.8,12078.8121870085,NaN,Wetted-length ratio outside correlation screen.
+6,3,0.8,12074.4671987592,NaN,Wetted-length ratio outside correlation screen.
+6.5,3,0.8,12069.7443854446,NaN,Wetted-length ratio outside correlation screen.
+7,3,0.8,12064.6437470649,NaN,Wetted-length ratio outside correlation screen.
+7.5,3,0.8,12059.1652836201,NaN,Wetted-length ratio outside correlation screen.
+8,3,0.8,12053.3089951101,NaN,Wetted-length ratio outside correlation screen.
+8.5,3,0.8,12047.0748815349,NaN,Wetted-length ratio outside correlation screen.
+9,3,0.8,12040.4629428945,NaN,Wetted-length ratio outside correlation screen.
+9.5,3,0.8,12033.473179189,NaN,Wetted-length ratio outside correlation screen.
+10,3,0.8,12026.1055904183,NaN,Wetted-length ratio outside correlation screen.
+10.5,3,0.8,12018.3601765825,NaN,Wetted-length ratio outside correlation screen.
+11,3,0.8,12010.2369376815,NaN,Wetted-length ratio outside correlation screen.
+11.5,3,0.8,12001.7358737154,NaN,Wetted-length ratio outside correlation screen.
+12,3,0.8,11992.856984684,NaN,Wetted-length ratio outside correlation screen.
+12.5,3,0.8,11983.6002705875,NaN,Wetted-length ratio outside correlation screen.
+13,3,0.8,11973.9657314259,NaN,Wetted-length ratio outside correlation screen.
+13.5,3,0.8,11963.9533671991,NaN,Wetted-length ratio outside correlation screen.
+14,3,0.8,11953.5631779071,NaN,Wetted-length ratio outside correlation screen.
+14.5,3,0.8,11942.79516355,NaN,Wetted-length ratio outside correlation screen.
+15,3,0.8,11931.6493241277,NaN,Wetted-length ratio outside correlation screen.
+15.5,3,0.8,11920.1256596402,NaN,Wetted-length ratio outside correlation screen.
+16,3,0.8,11908.2241700876,NaN,Wetted-length ratio outside correlation screen.
+16.5,3,0.8,11895.9448554698,NaN,Wetted-length ratio outside correlation screen.
+17,3,0.8,11883.2877157869,NaN,Wetted-length ratio outside correlation screen.
+17.5,3,0.8,11870.2527510388,NaN,Wetted-length ratio outside correlation screen.
+18,3,0.8,11856.8399612255,NaN,Wetted-length ratio outside correlation screen.
+18.5,3,0.8,11843.0493463471,NaN,Wetted-length ratio outside correlation screen.
+19,3,0.8,11828.8809064035,NaN,Wetted-length ratio outside correlation screen.
+19.5,3,0.8,11814.3346413947,NaN,Wetted-length ratio outside correlation screen.
+20,3,0.8,11799.4105513208,NaN,Wetted-length ratio outside correlation screen.
+20.5,3,0.8,11784.1086361817,NaN,Wetted-length ratio outside correlation screen.
+21,3,0.8,11768.4288959774,NaN,Wetted-length ratio outside correlation screen.
+21.5,3,0.8,11752.371330708,NaN,Wetted-length ratio outside correlation screen.
+22,3,0.8,11735.9359403735,NaN,Wetted-length ratio outside correlation screen.
+22.5,3,0.8,11719.1227249737,NaN,Wetted-length ratio outside correlation screen.
+23,3,0.8,11701.9316845088,NaN,Wetted-length ratio outside correlation screen.
+23.5,3,0.8,11684.3628189788,NaN,Wetted-length ratio outside correlation screen.
+24,3,0.8,11666.4161283835,NaN,Wetted-length ratio outside correlation screen.
+24.5,3,0.8,11648.0916127231,NaN,Wetted-length ratio outside correlation screen.
+25,3,0.8,11629.3892719976,NaN,Wetted-length ratio outside correlation screen.
+25.5,3,0.8,11610.3091062069,NaN,Wetted-length ratio outside correlation screen.
+26,3,0.8,11590.851115351,NaN,Wetted-length ratio outside correlation screen.
+26.5,3,0.8,11571.01529943,NaN,Wetted-length ratio outside correlation screen.
+27,3,0.8,11550.8016584438,NaN,Wetted-length ratio outside correlation screen.
+27.5,3,0.8,11530.2101923924,NaN,Wetted-length ratio outside correlation screen.
+28,3,0.8,11509.2409012759,NaN,Wetted-length ratio outside correlation screen.
+28.5,3,0.8,11487.8937850942,NaN,Wetted-length ratio outside correlation screen.
+29,3,0.8,11466.1688438473,NaN,Wetted-length ratio outside correlation screen.
+29.5,3,0.8,11444.0660775353,NaN,Wetted-length ratio outside correlation screen.
+30,3,0.8,11421.5854861582,NaN,Wetted-length ratio outside correlation screen.
+30.5,3,0.8,11398.7270697158,NaN,Wetted-length ratio outside correlation screen.
+31,3,0.8,11375.4908282083,NaN,Wetted-length ratio outside correlation screen.
+31.5,3,0.8,11351.8767616357,NaN,Wetted-length ratio outside correlation screen.
+32,3,0.8,11327.8848699978,NaN,Wetted-length ratio outside correlation screen.
+32.5,3,0.8,11303.5151532948,NaN,Wetted-length ratio outside correlation screen.
+33,3,0.8,11278.7676115267,NaN,Wetted-length ratio outside correlation screen.
+33.5,3,0.8,11253.6422446934,NaN,Wetted-length ratio outside correlation screen.
+34,3,0.8,11228.1390527949,NaN,Wetted-length ratio outside correlation screen.
+34.5,3,0.8,11202.2580358313,NaN,Wetted-length ratio outside correlation screen.
+35,3,0.8,11175.9991938025,NaN,Wetted-length ratio outside correlation screen.
+35.5,3,0.8,11149.3625267085,NaN,Wetted-length ratio outside correlation screen.
+36,3,0.8,11122.3480345494,NaN,Wetted-length ratio outside correlation screen.
+36.5,3,0.8,11094.9557173251,NaN,Wetted-length ratio outside correlation screen.
+37,3,0.8,11067.1855750356,NaN,Wetted-length ratio outside correlation screen.
+37.5,3,0.8,11039.037607681,NaN,Wetted-length ratio outside correlation screen.
+38,3,0.8,11010.5118152612,NaN,Wetted-length ratio outside correlation screen.
+38.5,3,0.8,10981.6081977763,NaN,Wetted-length ratio outside correlation screen.
+39,3,0.8,10952.3267552262,NaN,Wetted-length ratio outside correlation screen.
+39.5,3,0.8,10922.6674876109,NaN,Wetted-length ratio outside correlation screen.
+40,3,0.8,10892.6303949305,NaN,Wetted-length ratio outside correlation screen.
+40.5,3,0.8,10862.2154771849,NaN,Wetted-length ratio outside correlation screen.
+41,3,0.8,10831.4227343742,NaN,Wetted-length ratio outside correlation screen.
+41.5,3,0.8,10800.2521664982,NaN,Wetted-length ratio outside correlation screen.
+42,3,0.8,10768.7037735572,NaN,Wetted-length ratio outside correlation screen.
+42.5,3,0.8,10736.7775555509,NaN,Wetted-length ratio outside correlation screen.
+43,3,0.8,10704.4735124795,NaN,Wetted-length ratio outside correlation screen.
+43.5,3,0.8,10671.7916443429,NaN,Wetted-length ratio outside correlation screen.
+44,3,0.8,10638.7319511412,NaN,Wetted-length ratio outside correlation screen.
+44.5,3,0.8,10605.2944328743,NaN,Wetted-length ratio outside correlation screen.
+45,3,0.8,10571.4790895423,NaN,Wetted-length ratio outside correlation screen.
+45.5,3,0.8,10537.2859211451,NaN,Wetted-length ratio outside correlation screen.
+46,3,0.8,10502.7149276827,NaN,Wetted-length ratio outside correlation screen.
+46.5,3,0.8,10467.7661091551,1774.67893422864,prismatic_planing_screen
+47,3,0.8,10432.4394655624,1768.00061934981,prismatic_planing_screen
+47.5,3,0.8,10396.7349969046,1760.46859531606,prismatic_planing_screen
+48,3,0.8,10360.6527031815,1752.11568374055,prismatic_planing_screen
+48.5,3,0.8,10324.1925843933,1742.97791149216,prismatic_planing_screen
+49,3,0.8,10287.35464054,1733.09413862082,prismatic_planing_screen
+49.5,3,0.8,10250.1388716215,1722.50564013818,prismatic_planing_screen
+50,3,0.8,10212.5452776378,1711.2556522402,prismatic_planing_screen
+50.5,3,0.8,10174.5738585889,1699.38889495501,prismatic_planing_screen
+51,3,0.8,10136.2246144749,1686.95108398144,prismatic_planing_screen
+51.5,3,0.8,10097.4975452958,1673.98844460133,prismatic_planing_screen
+52,3,0.8,10058.3926510514,1660.54724001008,prismatic_planing_screen
+52.5,3,0.8,10018.9099317419,1646.67332527433,prismatic_planing_screen
+53,3,0.8,9979.04938736729,1632.41173650312,prismatic_planing_screen
+53.5,3,0.8,9938.81101792748,1617.80632284643,prismatic_planing_screen
+54,3,0.8,9898.19482342249,1602.89942677009,prismatic_planing_screen
+54.5,3,0.8,9857.20080385235,1587.73161585126,prismatic_planing_screen
+55,3,0.8,9815.82895921704,1572.34146723355,prismatic_planing_screen
+55.5,3,0.8,9774.07928951658,1556.76540398702,prismatic_planing_screen
+56,3,0.8,9731.95179475094,1541.03758101602,prismatic_planing_screen
+56.5,3,0.8,9689.44647492015,1525.18981689242,prismatic_planing_screen
+57,3,0.8,9646.56333002419,1509.2515670777,prismatic_planing_screen
+57.5,3,0.8,9603.30236006307,1493.2499334215,prismatic_planing_screen
+58,3,0.8,9559.66356503679,1477.2097045541,prismatic_planing_screen
+58.5,3,0.8,9515.64694494535,1461.15342178071,prismatic_planing_screen
+59,3,0.8,9471.25249978874,1445.10146528286,prismatic_planing_screen
+59.5,3,0.8,9426.48022956697,1429.0721557853,prismatic_planing_screen
+60,3,0.8,9381.33013428004,1413.08186730389,prismatic_planing_screen
+60.5,3,0.8,9335.80221392794,1397.14514710862,prismatic_planing_screen
+61,3,0.8,9289.89646851068,1381.27483957741,prismatic_planing_screen
+61.5,3,0.8,9243.61289802826,1365.48221115436,prismatic_planing_screen
+62,3,0.8,9196.95150248068,1349.77707413721,prismatic_planing_screen
+62.5,3,0.8,9149.91228186794,1334.16790748973,prismatic_planing_screen
+63,3,0.8,9102.49523619003,1318.66197329661,prismatic_planing_screen
+63.5,3,0.8,9054.70036544696,1303.26542784743,prismatic_planing_screen
+64,3,0.8,9006.52766963872,1287.98342665106,prismatic_planing_screen
+64.5,3,0.8,8957.97714876533,1272.82022294578,prismatic_planing_screen
+65,3,0.8,8909.04880282677,1257.77925948608,prismatic_planing_screen
+65.5,3,0.8,8859.74263182305,1242.86325355966,prismatic_planing_screen
+66,3,0.8,8810.05863575416,1228.07427532315,prismatic_planing_screen
+66.5,3,0.8,8759.99681462012,1213.41381964695,prismatic_planing_screen
+67,3,0.8,8709.55716842091,1198.88287173426,prismatic_planing_screen
+67.5,3,0.8,8658.73969715654,1184.48196683093,prismatic_planing_screen
+68,3,0.8,8607.544400827,1170.21124437592,prismatic_planing_screen
+68.5,3,0.8,8555.9712794323,1156.07049696004,prismatic_planing_screen
+69,3,0.8,8504.02033297244,1142.05921446741,prismatic_planing_screen
+69.5,3,0.8,8451.69156144742,1128.17662377124,prismatic_planing_screen
+70,3,0.8,8398.98496485724,1114.42172434668,prismatic_planing_screen
+70.5,3,0.8,8345.90054320189,1100.79332014904,prismatic_planing_screen
+71,3,0.8,8292.43829648138,1087.2900480889,prismatic_planing_screen
+71.5,3,0.8,8238.59822469571,1073.91040341573,prismatic_planing_screen
+72,3,0.8,8184.38032784487,1060.65276230139,prismatic_planing_screen
+72.5,3,0.8,8129.78460592887,1047.51540189368,prismatic_planing_screen
+73,3,0.8,8074.81105894771,1034.49651808935,prismatic_planing_screen
+73.5,3,0.8,8019.45968690139,1021.59424125552,prismatic_planing_screen
+74,3,0.8,7963.7304897899,1008.8066501088,prismatic_planing_screen
+74.5,3,0.8,7907.62346761326,996.131783943066,prismatic_planing_screen
+75,3,0.8,7851.13862037145,983.567653379014,prismatic_planing_screen
+75.5,3,0.8,7794.27594806447,971.11224979263,prismatic_planing_screen
+76,3,0.8,7737.03545069234,958.763553564363,prismatic_planing_screen
+76.5,3,0.8,7679.41712825504,946.519541277009,prismatic_planing_screen
+77,3,0.8,7621.42098075258,934.378191977458,prismatic_planing_screen
+77.5,3,0.8,7563.04700818495,922.337492605842,prismatic_planing_screen
+78,3,0.8,7504.29521055216,910.395442684952,prismatic_planing_screen
+78.5,3,0.8,7445.16558785421,898.550058353206,prismatic_planing_screen
+79,3,0.8,7385.6581400911,886.799375815666,prismatic_planing_screen
+79.5,3,0.8,7325.77286726283,875.141454279772,prismatic_planing_screen
+80,3,0.8,7265.50976936939,863.574378435333,prismatic_planing_screen
+80.5,3,0.8,7204.86884641079,852.096260531913,prismatic_planing_screen
+81,3,0.8,7143.85009838703,840.705242101033,prismatic_planing_screen
+81.5,3,0.8,7082.4535252981,829.399495365448,prismatic_planing_screen
+82,3,0.8,7020.67912714402,NaN,Planing Cv outside correlation screen.
+82.5,3,0.8,6958.52690392477,NaN,Planing Cv outside correlation screen.
+83,3,0.8,6895.99685564036,NaN,Planing Cv outside correlation screen.
+83.5,3,0.8,6833.08898229078,NaN,Planing Cv outside correlation screen.
+84,3,0.8,6769.80328387604,NaN,Planing Cv outside correlation screen.
+84.5,3,0.8,6706.13976039614,NaN,Planing Cv outside correlation screen.
+85,3,0.8,6642.09841185108,NaN,Planing Cv outside correlation screen.
+85.5,3,0.8,6577.67923824085,NaN,Planing Cv outside correlation screen.
+86,3,0.8,6512.88223956546,NaN,Planing Cv outside correlation screen.
+86.5,3,0.8,6447.70741582491,NaN,Planing Cv outside correlation screen.
+87,3,0.8,6382.1547670192,NaN,Planing Cv outside correlation screen.
+87.5,3,0.8,6316.22429314832,NaN,Planing Cv outside correlation screen.
+88,3,0.8,6249.91599421228,NaN,Planing Cv outside correlation screen.
+88.5,3,0.8,6183.22987021108,NaN,Planing Cv outside correlation screen.
+89,3,0.8,6116.16592114472,NaN,Planing Cv outside correlation screen.
+89.5,3,0.8,6048.72414701319,NaN,Planing Cv outside correlation screen.
+90,3,0.8,5980.9045478165,NaN,Planing Cv outside correlation screen.
+90.5,3,0.8,5912.70712355465,NaN,Planing Cv outside correlation screen.
+91,3,0.8,5844.13187422763,NaN,Planing Cv outside correlation screen.
+91.5,3,0.8,5775.17879983546,NaN,Planing Cv outside correlation screen.
+92,3,0.8,5705.84790037812,NaN,Planing Cv outside correlation screen.
+92.5,3,0.8,5636.13917585561,NaN,Planing Cv outside correlation screen.
+93,3,0.8,5566.05262626795,NaN,Planing Cv outside correlation screen.
+93.5,3,0.8,5495.58825161512,NaN,Planing Cv outside correlation screen.
+94,3,0.8,5424.74605189713,NaN,Planing Cv outside correlation screen.
+94.5,3,0.8,5353.52602711398,NaN,Planing Cv outside correlation screen.
+95,3,0.8,5281.92817726566,NaN,Planing Cv outside correlation screen.
+95.5,3,0.8,5209.95250235218,NaN,Planing Cv outside correlation screen.
+96,3,0.8,5137.59900237354,NaN,Planing Cv outside correlation screen.
+96.5,3,0.8,5064.86767732974,NaN,Planing Cv outside correlation screen.
+97,3,0.8,4991.75852722077,NaN,Planing Cv outside correlation screen.
+97.5,3,0.8,4918.27155204665,NaN,Planing Cv outside correlation screen.
+98,3,0.8,4844.40675180736,NaN,Planing Cv outside correlation screen.
+98.5,3,0.8,4770.1641265029,NaN,Planing Cv outside correlation screen.
+99,3,0.8,4695.54367613328,NaN,Planing Cv outside correlation screen.
+99.5,3,0.8,4620.5454006985,NaN,Planing Cv outside correlation screen.
+100,3,0.8,4545.16930019856,NaN,Planing Cv outside correlation screen.
+100.5,3,0.8,4469.41537463346,NaN,Planing Cv outside correlation screen.
+101,3,0.8,4393.28362400319,NaN,Planing Cv outside correlation screen.
+101.5,3,0.8,4316.77404830776,NaN,Planing Cv outside correlation screen.
+102,3,0.8,4239.88664754717,NaN,Planing Cv outside correlation screen.
+102.5,3,0.8,4162.62142172141,NaN,Planing Cv outside correlation screen.
+103,3,0.8,4084.9783708305,NaN,Planing Cv outside correlation screen.
+103.5,3,0.8,4006.95749487442,NaN,Planing Cv outside correlation screen.
+104,3,0.8,3928.55879385317,NaN,Planing Cv outside correlation screen.
+104.5,3,0.8,3849.78226776677,NaN,Planing Cv outside correlation screen.
+105,3,0.8,3770.6279166152,NaN,Planing Cv outside correlation screen.
+1,4,0.8,12100.9149533205,NaN,Planing Cv outside correlation screen.
+1.5,4,0.8,12099.9703906576,NaN,Planing Cv outside correlation screen.
+2,4,0.8,12098.6480029296,NaN,Planing Cv outside correlation screen.
+2.5,4,0.8,12096.9477901363,NaN,Planing Cv outside correlation screen.
+3,4,0.8,12094.8697522779,NaN,Planing Cv outside correlation screen.
+3.5,4,0.8,12092.4138893544,NaN,Planing Cv outside correlation screen.
+4,4,0.8,12089.5802013657,NaN,Wetted-length ratio outside correlation screen.
+4.5,4,0.8,12086.3686883118,NaN,Wetted-length ratio outside correlation screen.
+5,4,0.8,12082.7793501927,NaN,Wetted-length ratio outside correlation screen.
+5.5,4,0.8,12078.8121870085,NaN,Wetted-length ratio outside correlation screen.
+6,4,0.8,12074.4671987592,NaN,Wetted-length ratio outside correlation screen.
+6.5,4,0.8,12069.7443854446,NaN,Wetted-length ratio outside correlation screen.
+7,4,0.8,12064.6437470649,NaN,Wetted-length ratio outside correlation screen.
+7.5,4,0.8,12059.1652836201,NaN,Wetted-length ratio outside correlation screen.
+8,4,0.8,12053.3089951101,NaN,Wetted-length ratio outside correlation screen.
+8.5,4,0.8,12047.0748815349,NaN,Wetted-length ratio outside correlation screen.
+9,4,0.8,12040.4629428945,NaN,Wetted-length ratio outside correlation screen.
+9.5,4,0.8,12033.473179189,NaN,Wetted-length ratio outside correlation screen.
+10,4,0.8,12026.1055904183,NaN,Wetted-length ratio outside correlation screen.
+10.5,4,0.8,12018.3601765825,NaN,Wetted-length ratio outside correlation screen.
+11,4,0.8,12010.2369376815,NaN,Wetted-length ratio outside correlation screen.
+11.5,4,0.8,12001.7358737154,NaN,Wetted-length ratio outside correlation screen.
+12,4,0.8,11992.856984684,NaN,Wetted-length ratio outside correlation screen.
+12.5,4,0.8,11983.6002705875,NaN,Wetted-length ratio outside correlation screen.
+13,4,0.8,11973.9657314259,NaN,Wetted-length ratio outside correlation screen.
+13.5,4,0.8,11963.9533671991,NaN,Wetted-length ratio outside correlation screen.
+14,4,0.8,11953.5631779071,NaN,Wetted-length ratio outside correlation screen.
+14.5,4,0.8,11942.79516355,NaN,Wetted-length ratio outside correlation screen.
+15,4,0.8,11931.6493241277,NaN,Wetted-length ratio outside correlation screen.
+15.5,4,0.8,11920.1256596402,NaN,Wetted-length ratio outside correlation screen.
+16,4,0.8,11908.2241700876,NaN,Wetted-length ratio outside correlation screen.
+16.5,4,0.8,11895.9448554698,NaN,Wetted-length ratio outside correlation screen.
+17,4,0.8,11883.2877157869,NaN,Wetted-length ratio outside correlation screen.
+17.5,4,0.8,11870.2527510388,NaN,Wetted-length ratio outside correlation screen.
+18,4,0.8,11856.8399612255,NaN,Wetted-length ratio outside correlation screen.
+18.5,4,0.8,11843.0493463471,NaN,Wetted-length ratio outside correlation screen.
+19,4,0.8,11828.8809064035,NaN,Wetted-length ratio outside correlation screen.
+19.5,4,0.8,11814.3346413947,NaN,Wetted-length ratio outside correlation screen.
+20,4,0.8,11799.4105513208,NaN,Wetted-length ratio outside correlation screen.
+20.5,4,0.8,11784.1086361817,NaN,Wetted-length ratio outside correlation screen.
+21,4,0.8,11768.4288959774,NaN,Wetted-length ratio outside correlation screen.
+21.5,4,0.8,11752.371330708,NaN,Wetted-length ratio outside correlation screen.
+22,4,0.8,11735.9359403735,NaN,Wetted-length ratio outside correlation screen.
+22.5,4,0.8,11719.1227249737,NaN,Wetted-length ratio outside correlation screen.
+23,4,0.8,11701.9316845088,NaN,Wetted-length ratio outside correlation screen.
+23.5,4,0.8,11684.3628189788,NaN,Wetted-length ratio outside correlation screen.
+24,4,0.8,11666.4161283835,NaN,Wetted-length ratio outside correlation screen.
+24.5,4,0.8,11648.0916127231,NaN,Wetted-length ratio outside correlation screen.
+25,4,0.8,11629.3892719976,NaN,Wetted-length ratio outside correlation screen.
+25.5,4,0.8,11610.3091062069,NaN,Wetted-length ratio outside correlation screen.
+26,4,0.8,11590.851115351,NaN,Wetted-length ratio outside correlation screen.
+26.5,4,0.8,11571.01529943,NaN,Wetted-length ratio outside correlation screen.
+27,4,0.8,11550.8016584438,NaN,Wetted-length ratio outside correlation screen.
+27.5,4,0.8,11530.2101923924,NaN,Wetted-length ratio outside correlation screen.
+28,4,0.8,11509.2409012759,NaN,Wetted-length ratio outside correlation screen.
+28.5,4,0.8,11487.8937850942,NaN,Wetted-length ratio outside correlation screen.
+29,4,0.8,11466.1688438473,NaN,Wetted-length ratio outside correlation screen.
+29.5,4,0.8,11444.0660775353,NaN,Wetted-length ratio outside correlation screen.
+30,4,0.8,11421.5854861582,NaN,Wetted-length ratio outside correlation screen.
+30.5,4,0.8,11398.7270697158,NaN,Wetted-length ratio outside correlation screen.
+31,4,0.8,11375.4908282083,NaN,Wetted-length ratio outside correlation screen.
+31.5,4,0.8,11351.8767616357,NaN,Wetted-length ratio outside correlation screen.
+32,4,0.8,11327.8848699978,NaN,Wetted-length ratio outside correlation screen.
+32.5,4,0.8,11303.5151532948,NaN,Wetted-length ratio outside correlation screen.
+33,4,0.8,11278.7676115267,NaN,Wetted-length ratio outside correlation screen.
+33.5,4,0.8,11253.6422446934,NaN,Wetted-length ratio outside correlation screen.
+34,4,0.8,11228.1390527949,NaN,Wetted-length ratio outside correlation screen.
+34.5,4,0.8,11202.2580358313,NaN,Wetted-length ratio outside correlation screen.
+35,4,0.8,11175.9991938025,NaN,Wetted-length ratio outside correlation screen.
+35.5,4,0.8,11149.3625267085,NaN,Wetted-length ratio outside correlation screen.
+36,4,0.8,11122.3480345494,NaN,Wetted-length ratio outside correlation screen.
+36.5,4,0.8,11094.9557173251,NaN,Wetted-length ratio outside correlation screen.
+37,4,0.8,11067.1855750356,NaN,Wetted-length ratio outside correlation screen.
+37.5,4,0.8,11039.037607681,NaN,Wetted-length ratio outside correlation screen.
+38,4,0.8,11010.5118152612,NaN,Wetted-length ratio outside correlation screen.
+38.5,4,0.8,10981.6081977763,NaN,Wetted-length ratio outside correlation screen.
+39,4,0.8,10952.3267552262,1650.93571193788,prismatic_planing_screen
+39.5,4,0.8,10922.6674876109,1648.8830474575,prismatic_planing_screen
+40,4,0.8,10892.6303949305,1645.98488170979,prismatic_planing_screen
+40.5,4,0.8,10862.2154771849,1642.25659473207,prismatic_planing_screen
+41,4,0.8,10831.4227343742,1637.71803345914,prismatic_planing_screen
+41.5,4,0.8,10800.2521664982,1632.39337428961,prismatic_planing_screen
+42,4,0.8,10768.7037735572,1626.31089717396,prismatic_planing_screen
+42.5,4,0.8,10736.7775555509,1619.50267324397,prismatic_planing_screen
+43,4,0.8,10704.4735124795,1612.00417211057,prismatic_planing_screen
+43.5,4,0.8,10671.7916443429,1603.85379896706,prismatic_planing_screen
+44,4,0.8,10638.7319511412,1595.09237520517,prismatic_planing_screen
+44.5,4,0.8,10605.2944328743,1585.7625790636,prismatic_planing_screen
+45,4,0.8,10571.4790895423,1575.90836462914,prismatic_planing_screen
+45.5,4,0.8,10537.2859211451,1565.57437814582,prismatic_planing_screen
+46,4,0.8,10502.7149276827,1554.80539002704,prismatic_planing_screen
+46.5,4,0.8,10467.7661091551,1543.64575930041,prismatic_planing_screen
+47,4,0.8,10432.4394655624,1532.13894464331,prismatic_planing_screen
+47.5,4,0.8,10396.7349969046,1520.32707296204,prismatic_planing_screen
+48,4,0.8,10360.6527031815,1508.25057293671,prismatic_planing_screen
+48.5,4,0.8,10324.1925843933,1495.9478774013,prismatic_planing_screen
+49,4,0.8,10287.35464054,1483.45519511683,prismatic_planing_screen
+49.5,4,0.8,10250.1388716215,1470.80634962681,prismatic_planing_screen
+50,4,0.8,10212.5452776378,1458.03268058582,prismatic_planing_screen
+50.5,4,0.8,10174.5738585889,1445.16300127823,prismatic_planing_screen
+51,4,0.8,10136.2246144749,1432.22360498733,prismatic_planing_screen
+51.5,4,0.8,10097.4975452958,1419.23831237732,prismatic_planing_screen
+52,4,0.8,10058.3926510514,1406.22855202503,prismatic_planing_screen
+52.5,4,0.8,10018.9099317419,1393.21346658141,prismatic_planing_screen
+53,4,0.8,9979.04938736729,1380.21003764937,prismatic_planing_screen
+53.5,4,0.8,9938.81101792748,1367.23322323852,prismatic_planing_screen
+54,4,0.8,9898.19482342249,1354.29610251517,prismatic_planing_screen
+54.5,4,0.8,9857.20080385235,1341.41002344104,prismatic_planing_screen
+55,4,0.8,9815.82895921704,1328.58474973868,prismatic_planing_screen
+55.5,4,0.8,9774.07928951658,1315.82860440027,prismatic_planing_screen
+56,4,0.8,9731.95179475094,1303.14860765118,prismatic_planing_screen
+56.5,4,0.8,9689.44647492015,1290.55060787953,prismatic_planing_screen
+57,4,0.8,9646.56333002419,1278.0394045476,prismatic_planing_screen
+57.5,4,0.8,9603.30236006307,1265.61886251404,prismatic_planing_screen
+58,4,0.8,9559.66356503679,1253.29201752537,prismatic_planing_screen
+58.5,4,0.8,9515.64694494535,1241.06117289066,prismatic_planing_screen
+59,4,0.8,9471.25249978874,1228.92798754498,prismatic_planing_screen
+59.5,4,0.8,9426.48022956697,1216.89355584577,prismatic_planing_screen
+60,4,0.8,9381.33013428004,1204.95847954068,prismatic_planing_screen
+60.5,4,0.8,9335.80221392794,1193.12293240489,prismatic_planing_screen
+61,4,0.8,9289.89646851068,1181.38671807794,prismatic_planing_screen
+61.5,4,0.8,9243.61289802826,1169.74932164078,prismatic_planing_screen
+62,4,0.8,9196.95150248068,1158.20995546869,prismatic_planing_screen
+62.5,4,0.8,9149.91228186794,1146.76759987968,prismatic_planing_screen
+63,4,0.8,9102.49523619003,1135.42103907365,prismatic_planing_screen
+63.5,4,0.8,9054.70036544696,1124.16889282839,prismatic_planing_screen
+64,4,0.8,9006.52766963872,1113.0096443865,prismatic_planing_screen
+64.5,4,0.8,8957.97714876533,1101.94166493397,prismatic_planing_screen
+65,4,0.8,8909.04880282677,1090.96323503735,prismatic_planing_screen
+65.5,4,0.8,8859.74263182305,1080.07256337417,prismatic_planing_screen
+66,4,0.8,8810.05863575416,1069.26780305954,prismatic_planing_screen
+66.5,4,0.8,8759.99681462012,1058.54706584231,prismatic_planing_screen
+67,4,0.8,8709.55716842091,1047.90843441666,prismatic_planing_screen
+67.5,4,0.8,8658.73969715654,1037.34997306933,prismatic_planing_screen
+68,4,0.8,8607.544400827,1026.86973685911,prismatic_planing_screen
+68.5,4,0.8,8555.9712794323,1016.46577950406,prismatic_planing_screen
+69,4,0.8,8504.02033297244,1006.13616013243,prismatic_planing_screen
+69.5,4,0.8,8451.69156144742,995.878949035698,prismatic_planing_screen
+70,4,0.8,8398.98496485724,985.692232546491,prismatic_planing_screen
+70.5,4,0.8,8345.90054320189,975.574117150056,prismatic_planing_screen
+71,4,0.8,8292.43829648138,965.522732925243,prismatic_planing_screen
+71.5,4,0.8,8238.59822469571,955.536236399856,prismatic_planing_screen
+72,4,0.8,8184.38032784487,945.612812895129,prismatic_planing_screen
+72.5,4,0.8,8129.78460592887,935.750678425265,prismatic_planing_screen
+73,4,0.8,8074.81105894771,925.948081210043,prismatic_planing_screen
+73.5,4,0.8,8019.45968690139,916.203302851608,prismatic_planing_screen
+74,4,0.8,7963.7304897899,906.514659220275,prismatic_planing_screen
+74.5,4,0.8,7907.62346761326,896.880501088852,prismatic_planing_screen
+75,4,0.8,7851.13862037145,887.299214550052,prismatic_planing_screen
+75.5,4,0.8,7794.27594806447,877.769221247418,prismatic_planing_screen
+76,4,0.8,7737.03545069234,868.28897844636,prismatic_planing_screen
+76.5,4,0.8,7679.41712825504,858.856978968661,prismatic_planing_screen
+77,4,0.8,7621.42098075258,849.471751010864,prismatic_planing_screen
+77.5,4,0.8,7563.04700818495,840.131857864416,prismatic_planing_screen
+78,4,0.8,7504.29521055216,830.835897553173,prismatic_planing_screen
+78.5,4,0.8,7445.16558785421,821.582502401909,prismatic_planing_screen
+79,4,0.8,7385.6581400911,812.370338547719,prismatic_planing_screen
+79.5,4,0.8,7325.77286726283,803.198105404675,prismatic_planing_screen
+80,4,0.8,7265.50976936939,794.064535090754,prismatic_planing_screen
+80.5,4,0.8,7204.86884641079,784.96839182486,prismatic_planing_screen
+81,4,0.8,7143.85009838703,775.90847130076,prismatic_planing_screen
+81.5,4,0.8,7082.4535252981,766.883600043787,prismatic_planing_screen
+82,4,0.8,7020.67912714402,NaN,Planing Cv outside correlation screen.
+82.5,4,0.8,6958.52690392477,NaN,Planing Cv outside correlation screen.
+83,4,0.8,6895.99685564036,NaN,Planing Cv outside correlation screen.
+83.5,4,0.8,6833.08898229078,NaN,Planing Cv outside correlation screen.
+84,4,0.8,6769.80328387604,NaN,Planing Cv outside correlation screen.
+84.5,4,0.8,6706.13976039614,NaN,Planing Cv outside correlation screen.
+85,4,0.8,6642.09841185108,NaN,Planing Cv outside correlation screen.
+85.5,4,0.8,6577.67923824085,NaN,Planing Cv outside correlation screen.
+86,4,0.8,6512.88223956546,NaN,Planing Cv outside correlation screen.
+86.5,4,0.8,6447.70741582491,NaN,Planing Cv outside correlation screen.
+87,4,0.8,6382.1547670192,NaN,Planing Cv outside correlation screen.
+87.5,4,0.8,6316.22429314832,NaN,Planing Cv outside correlation screen.
+88,4,0.8,6249.91599421228,NaN,Planing Cv outside correlation screen.
+88.5,4,0.8,6183.22987021108,NaN,Planing Cv outside correlation screen.
+89,4,0.8,6116.16592114472,NaN,Planing Cv outside correlation screen.
+89.5,4,0.8,6048.72414701319,NaN,Planing Cv outside correlation screen.
+90,4,0.8,5980.9045478165,NaN,Planing Cv outside correlation screen.
+90.5,4,0.8,5912.70712355465,NaN,Planing Cv outside correlation screen.
+91,4,0.8,5844.13187422763,NaN,Planing Cv outside correlation screen.
+91.5,4,0.8,5775.17879983546,NaN,Planing Cv outside correlation screen.
+92,4,0.8,5705.84790037812,NaN,Planing Cv outside correlation screen.
+92.5,4,0.8,5636.13917585561,NaN,Planing Cv outside correlation screen.
+93,4,0.8,5566.05262626795,NaN,Planing Cv outside correlation screen.
+93.5,4,0.8,5495.58825161512,NaN,Planing Cv outside correlation screen.
+94,4,0.8,5424.74605189713,NaN,Planing Cv outside correlation screen.
+94.5,4,0.8,5353.52602711398,NaN,Planing Cv outside correlation screen.
+95,4,0.8,5281.92817726566,NaN,Planing Cv outside correlation screen.
+95.5,4,0.8,5209.95250235218,NaN,Planing Cv outside correlation screen.
+96,4,0.8,5137.59900237354,NaN,Planing Cv outside correlation screen.
+96.5,4,0.8,5064.86767732974,NaN,Planing Cv outside correlation screen.
+97,4,0.8,4991.75852722077,NaN,Planing Cv outside correlation screen.
+97.5,4,0.8,4918.27155204665,NaN,Planing Cv outside correlation screen.
+98,4,0.8,4844.40675180736,NaN,Planing Cv outside correlation screen.
+98.5,4,0.8,4770.1641265029,NaN,Planing Cv outside correlation screen.
+99,4,0.8,4695.54367613328,NaN,Planing Cv outside correlation screen.
+99.5,4,0.8,4620.5454006985,NaN,Planing Cv outside correlation screen.
+100,4,0.8,4545.16930019856,NaN,Planing Cv outside correlation screen.
+100.5,4,0.8,4469.41537463346,NaN,Planing Cv outside correlation screen.
+101,4,0.8,4393.28362400319,NaN,Planing Cv outside correlation screen.
+101.5,4,0.8,4316.77404830776,NaN,Planing Cv outside correlation screen.
+102,4,0.8,4239.88664754717,NaN,Planing Cv outside correlation screen.
+102.5,4,0.8,4162.62142172141,NaN,Planing Cv outside correlation screen.
+103,4,0.8,4084.9783708305,NaN,Planing Cv outside correlation screen.
+103.5,4,0.8,4006.95749487442,NaN,Planing Cv outside correlation screen.
+104,4,0.8,3928.55879385317,NaN,Planing Cv outside correlation screen.
+104.5,4,0.8,3849.78226776677,NaN,Planing Cv outside correlation screen.
+105,4,0.8,3770.6279166152,NaN,Planing Cv outside correlation screen.
+1,5,0.8,12100.9149533205,NaN,Planing Cv outside correlation screen.
+1.5,5,0.8,12099.9703906576,NaN,Planing Cv outside correlation screen.
+2,5,0.8,12098.6480029296,NaN,Planing Cv outside correlation screen.
+2.5,5,0.8,12096.9477901363,NaN,Planing Cv outside correlation screen.
+3,5,0.8,12094.8697522779,NaN,Planing Cv outside correlation screen.
+3.5,5,0.8,12092.4138893544,NaN,Planing Cv outside correlation screen.
+4,5,0.8,12089.5802013657,NaN,Wetted-length ratio outside correlation screen.
+4.5,5,0.8,12086.3686883118,NaN,Wetted-length ratio outside correlation screen.
+5,5,0.8,12082.7793501927,NaN,Wetted-length ratio outside correlation screen.
+5.5,5,0.8,12078.8121870085,NaN,Wetted-length ratio outside correlation screen.
+6,5,0.8,12074.4671987592,NaN,Wetted-length ratio outside correlation screen.
+6.5,5,0.8,12069.7443854446,NaN,Wetted-length ratio outside correlation screen.
+7,5,0.8,12064.6437470649,NaN,Wetted-length ratio outside correlation screen.
+7.5,5,0.8,12059.1652836201,NaN,Wetted-length ratio outside correlation screen.
+8,5,0.8,12053.3089951101,NaN,Wetted-length ratio outside correlation screen.
+8.5,5,0.8,12047.0748815349,NaN,Wetted-length ratio outside correlation screen.
+9,5,0.8,12040.4629428945,NaN,Wetted-length ratio outside correlation screen.
+9.5,5,0.8,12033.473179189,NaN,Wetted-length ratio outside correlation screen.
+10,5,0.8,12026.1055904183,NaN,Wetted-length ratio outside correlation screen.
+10.5,5,0.8,12018.3601765825,NaN,Wetted-length ratio outside correlation screen.
+11,5,0.8,12010.2369376815,NaN,Wetted-length ratio outside correlation screen.
+11.5,5,0.8,12001.7358737154,NaN,Wetted-length ratio outside correlation screen.
+12,5,0.8,11992.856984684,NaN,Wetted-length ratio outside correlation screen.
+12.5,5,0.8,11983.6002705875,NaN,Wetted-length ratio outside correlation screen.
+13,5,0.8,11973.9657314259,NaN,Wetted-length ratio outside correlation screen.
+13.5,5,0.8,11963.9533671991,NaN,Wetted-length ratio outside correlation screen.
+14,5,0.8,11953.5631779071,NaN,Wetted-length ratio outside correlation screen.
+14.5,5,0.8,11942.79516355,NaN,Wetted-length ratio outside correlation screen.
+15,5,0.8,11931.6493241277,NaN,Wetted-length ratio outside correlation screen.
+15.5,5,0.8,11920.1256596402,NaN,Wetted-length ratio outside correlation screen.
+16,5,0.8,11908.2241700876,NaN,Wetted-length ratio outside correlation screen.
+16.5,5,0.8,11895.9448554698,NaN,Wetted-length ratio outside correlation screen.
+17,5,0.8,11883.2877157869,NaN,Wetted-length ratio outside correlation screen.
+17.5,5,0.8,11870.2527510388,NaN,Wetted-length ratio outside correlation screen.
+18,5,0.8,11856.8399612255,NaN,Wetted-length ratio outside correlation screen.
+18.5,5,0.8,11843.0493463471,NaN,Wetted-length ratio outside correlation screen.
+19,5,0.8,11828.8809064035,NaN,Wetted-length ratio outside correlation screen.
+19.5,5,0.8,11814.3346413947,NaN,Wetted-length ratio outside correlation screen.
+20,5,0.8,11799.4105513208,NaN,Wetted-length ratio outside correlation screen.
+20.5,5,0.8,11784.1086361817,NaN,Wetted-length ratio outside correlation screen.
+21,5,0.8,11768.4288959774,NaN,Wetted-length ratio outside correlation screen.
+21.5,5,0.8,11752.371330708,NaN,Wetted-length ratio outside correlation screen.
+22,5,0.8,11735.9359403735,NaN,Wetted-length ratio outside correlation screen.
+22.5,5,0.8,11719.1227249737,NaN,Wetted-length ratio outside correlation screen.
+23,5,0.8,11701.9316845088,NaN,Wetted-length ratio outside correlation screen.
+23.5,5,0.8,11684.3628189788,NaN,Wetted-length ratio outside correlation screen.
+24,5,0.8,11666.4161283835,NaN,Wetted-length ratio outside correlation screen.
+24.5,5,0.8,11648.0916127231,NaN,Wetted-length ratio outside correlation screen.
+25,5,0.8,11629.3892719976,NaN,Wetted-length ratio outside correlation screen.
+25.5,5,0.8,11610.3091062069,NaN,Wetted-length ratio outside correlation screen.
+26,5,0.8,11590.851115351,NaN,Wetted-length ratio outside correlation screen.
+26.5,5,0.8,11571.01529943,NaN,Wetted-length ratio outside correlation screen.
+27,5,0.8,11550.8016584438,NaN,Wetted-length ratio outside correlation screen.
+27.5,5,0.8,11530.2101923924,NaN,Wetted-length ratio outside correlation screen.
+28,5,0.8,11509.2409012759,NaN,Wetted-length ratio outside correlation screen.
+28.5,5,0.8,11487.8937850942,NaN,Wetted-length ratio outside correlation screen.
+29,5,0.8,11466.1688438473,NaN,Wetted-length ratio outside correlation screen.
+29.5,5,0.8,11444.0660775353,NaN,Wetted-length ratio outside correlation screen.
+30,5,0.8,11421.5854861582,NaN,Wetted-length ratio outside correlation screen.
+30.5,5,0.8,11398.7270697158,NaN,Wetted-length ratio outside correlation screen.
+31,5,0.8,11375.4908282083,NaN,Wetted-length ratio outside correlation screen.
+31.5,5,0.8,11351.8767616357,NaN,Wetted-length ratio outside correlation screen.
+32,5,0.8,11327.8848699978,NaN,Wetted-length ratio outside correlation screen.
+32.5,5,0.8,11303.5151532948,NaN,Wetted-length ratio outside correlation screen.
+33,5,0.8,11278.7676115267,NaN,Wetted-length ratio outside correlation screen.
+33.5,5,0.8,11253.6422446934,1658.08261956809,prismatic_planing_screen
+34,5,0.8,11228.1390527949,1658.96058199489,prismatic_planing_screen
+34.5,5,0.8,11202.2580358313,1659.04450622029,prismatic_planing_screen
+35,5,0.8,11175.9991938025,1658.33253903289,prismatic_planing_screen
+35.5,5,0.8,11149.3625267085,1656.82744735439,prismatic_planing_screen
+36,5,0.8,11122.3480345494,1654.53679680513,prismatic_planing_screen
+36.5,5,0.8,11094.9557173251,1651.47304433787,prismatic_planing_screen
+37,5,0.8,11067.1855750356,1647.65353199328,prismatic_planing_screen
+37.5,5,0.8,11039.037607681,1643.10037230212,prismatic_planing_screen
+38,5,0.8,11010.5118152612,1637.84022054843,prismatic_planing_screen
+38.5,5,0.8,10981.6081977763,1631.90393475292,prismatic_planing_screen
+39,5,0.8,10952.3267552262,1625.32613041099,prismatic_planing_screen
+39.5,5,0.8,10922.6674876109,1618.14464317331,prismatic_planing_screen
+40,5,0.8,10892.6303949305,1610.39991817972,prismatic_planing_screen
+40.5,5,0.8,10862.2154771849,1602.13434906883,prismatic_planing_screen
+41,5,0.8,10831.4227343742,1593.39159232826,prismatic_planing_screen
+41.5,5,0.8,10800.2521664982,1584.2158833633,prismatic_planing_screen
+42,5,0.8,10768.7037735572,1574.65137941841,prismatic_planing_screen
+42.5,5,0.8,10736.7775555509,1564.74155149988,prismatic_planing_screen
+43,5,0.8,10704.4735124795,1554.52864312023,prismatic_planing_screen
+43.5,5,0.8,10671.7916443429,1544.0532085384,prismatic_planing_screen
+44,5,0.8,10638.7319511412,1533.35373775839,prismatic_planing_screen
+44.5,5,0.8,10605.2944328743,1522.46637037949,prismatic_planing_screen
+45,5,0.8,10571.4790895423,1511.42469586458,prismatic_planing_screen
+45.5,5,0.8,10537.2859211451,1500.25963416896,prismatic_planing_screen
+46,5,0.8,10502.7149276827,1488.99938807113,prismatic_planing_screen
+46.5,5,0.8,10467.7661091551,1477.6694569585,prismatic_planing_screen
+47,5,0.8,10432.4394655624,1466.29270114637,prismatic_planing_screen
+47.5,5,0.8,10396.7349969046,1454.88944588421,prismatic_planing_screen
+48,5,0.8,10360.6527031815,1443.47761484521,prismatic_planing_screen
+48.5,5,0.8,10324.1925843933,1432.07288391727,prismatic_planing_screen
+49,5,0.8,10287.35464054,1420.68884735211,prismatic_planing_screen
+49.5,5,0.8,10250.1388716215,1409.33718964824,prismatic_planing_screen
+50,5,0.8,10212.5452776378,1398.02785784182,prismatic_planing_screen
+50.5,5,0.8,10174.5738585889,1386.76923008719,prismatic_planing_screen
+51,5,0.8,10136.2246144749,1375.56827748321,prismatic_planing_screen
+51.5,5,0.8,10097.4975452958,1364.43071702361,prismatic_planing_screen
+52,5,0.8,10058.3926510514,1353.36115431381,prismatic_planing_screen
+52.5,5,0.8,10018.9099317419,1342.36321531188,prismatic_planing_screen
+53,5,0.8,9979.04938736729,1331.43966683087,prismatic_planing_screen
+53.5,5,0.8,9938.81101792748,1320.59252590047,prismatic_planing_screen
+54,5,0.8,9898.19482342249,1309.82315834809,prismatic_planing_screen
+54.5,5,0.8,9857.20080385235,1299.13236713909,prismatic_planing_screen
+55,5,0.8,9815.82895921704,1288.52047113075,prismatic_planing_screen
+55.5,5,0.8,9774.07928951658,1277.98737495913,prismatic_planing_screen
+56,5,0.8,9731.95179475094,1267.53263080329,prismatic_planing_screen
+56.5,5,0.8,9689.44647492015,1257.15549276979,prismatic_planing_screen
+57,5,0.8,9646.56333002419,1246.8549646178,prismatic_planing_screen
+57.5,5,0.8,9603.30236006307,1236.62984150981,prismatic_planing_screen
+58,5,0.8,9559.66356503679,1226.47874642915,prismatic_planing_screen
+58.5,5,0.8,9515.64694494535,1216.40016185683,prismatic_planing_screen
+59,5,0.8,9471.25249978874,1206.39245725008,prismatic_planing_screen
+59.5,5,0.8,9426.48022956697,1196.45391281497,prismatic_planing_screen
+60,5,0.8,9381.33013428004,1186.58274001676,prismatic_planing_screen
+60.5,5,0.8,9335.80221392794,1176.77709922603,prismatic_planing_screen
+61,5,0.8,9289.89646851068,1167.03511485542,prismatic_planing_screen
+61.5,5,0.8,9243.61289802826,1157.35488830249,prismatic_planing_screen
+62,5,0.8,9196.95150248068,1147.73450897795,prismatic_planing_screen
+62.5,5,0.8,9149.91228186794,1138.17206366593,prismatic_planing_screen
+63,5,0.8,9102.49523619003,1128.66564443341,prismatic_planing_screen
+63.5,5,0.8,9054.70036544696,1119.21335527971,prismatic_planing_screen
+64,5,0.8,9006.52766963872,1109.81331769341,prismatic_planing_screen
+64.5,5,0.8,8957.97714876533,1100.46367526328,prismatic_planing_screen
+65,5,0.8,8909.04880282677,1091.16259747143,prismatic_planing_screen
+65.5,5,0.8,8859.74263182305,1081.90828278053,prismatic_planing_screen
+66,5,0.8,8810.05863575416,1072.69896111281,prismatic_planing_screen
+66.5,5,0.8,8759.99681462012,1063.53289580583,prismatic_planing_screen
+67,5,0.8,8709.55716842091,1054.40838511912,prismatic_planing_screen
+67.5,5,0.8,8658.73969715654,1045.32376335612,prismatic_planing_screen
+68,5,0.8,8607.544400827,1036.27740165732,prismatic_planing_screen
+68.5,5,0.8,8555.9712794323,1027.26770851329,prismatic_planing_screen
+69,5,0.8,8504.02033297244,1018.29313003975,prismatic_planing_screen
+69.5,5,0.8,8451.69156144742,1009.35215005118,prismatic_planing_screen
+70,5,0.8,8398.98496485724,1000.44328996476,prismatic_planing_screen
+70.5,5,0.8,8345.90054320189,991.565108561901,prismatic_planing_screen
+71,5,0.8,8292.43829648138,982.716201631221,prismatic_planing_screen
+71.5,5,0.8,8238.59822469571,973.895201513313,prismatic_planing_screen
+72,5,0.8,8184.38032784487,965.100776565038,prismatic_planing_screen
+72.5,5,0.8,8129.78460592887,956.331630558525,prismatic_planing_screen
+73,5,0.8,8074.81105894771,947.586502027995,prismatic_planing_screen
+73.5,5,0.8,8019.45968690139,938.86416357565,prismatic_planing_screen
+74,5,0.8,7963.7304897899,930.163421146272,prismatic_planing_screen
+74.5,5,0.8,7907.62346761326,921.483113278797,prismatic_planing_screen
+75,5,0.8,7851.13862037145,912.822110341903,prismatic_planing_screen
+75.5,5,0.8,7794.27594806447,904.179313759623,prismatic_planing_screen
+76,5,0.8,7737.03545069234,895.553655232072,prismatic_planing_screen
+76.5,5,0.8,7679.41712825504,886.944095955585,prismatic_planing_screen
+77,5,0.8,7621.42098075258,878.349625845908,prismatic_planing_screen
+77.5,5,0.8,7563.04700818495,869.769262767465,prismatic_planing_screen
+78,5,0.8,7504.29521055216,861.202051771225,prismatic_planing_screen
+78.5,5,0.8,7445.16558785421,852.64706434326,prismatic_planing_screen
+79,5,0.8,7385.6581400911,844.103397665694,prismatic_planing_screen
+79.5,5,0.8,7325.77286726283,835.570173891422,prismatic_planing_screen
+80,5,0.8,7265.50976936939,827.046539433692,prismatic_planing_screen
+80.5,5,0.8,7204.86884641079,818.531664271406,prismatic_planing_screen
+81,5,0.8,7143.85009838703,810.024741270784,prismatic_planing_screen
+81.5,5,0.8,7082.4535252981,801.524985523855,prismatic_planing_screen
+82,5,0.8,7020.67912714402,NaN,Planing Cv outside correlation screen.
+82.5,5,0.8,6958.52690392477,NaN,Planing Cv outside correlation screen.
+83,5,0.8,6895.99685564036,NaN,Planing Cv outside correlation screen.
+83.5,5,0.8,6833.08898229078,NaN,Planing Cv outside correlation screen.
+84,5,0.8,6769.80328387604,NaN,Planing Cv outside correlation screen.
+84.5,5,0.8,6706.13976039614,NaN,Planing Cv outside correlation screen.
+85,5,0.8,6642.09841185108,NaN,Planing Cv outside correlation screen.
+85.5,5,0.8,6577.67923824085,NaN,Planing Cv outside correlation screen.
+86,5,0.8,6512.88223956546,NaN,Planing Cv outside correlation screen.
+86.5,5,0.8,6447.70741582491,NaN,Planing Cv outside correlation screen.
+87,5,0.8,6382.1547670192,NaN,Planing Cv outside correlation screen.
+87.5,5,0.8,6316.22429314832,NaN,Planing Cv outside correlation screen.
+88,5,0.8,6249.91599421228,NaN,Planing Cv outside correlation screen.
+88.5,5,0.8,6183.22987021108,NaN,Planing Cv outside correlation screen.
+89,5,0.8,6116.16592114472,NaN,Planing Cv outside correlation screen.
+89.5,5,0.8,6048.72414701319,NaN,Planing Cv outside correlation screen.
+90,5,0.8,5980.9045478165,NaN,Planing Cv outside correlation screen.
+90.5,5,0.8,5912.70712355465,NaN,Planing Cv outside correlation screen.
+91,5,0.8,5844.13187422763,NaN,Planing Cv outside correlation screen.
+91.5,5,0.8,5775.17879983546,NaN,Planing Cv outside correlation screen.
+92,5,0.8,5705.84790037812,NaN,Planing Cv outside correlation screen.
+92.5,5,0.8,5636.13917585561,NaN,Planing Cv outside correlation screen.
+93,5,0.8,5566.05262626795,NaN,Planing Cv outside correlation screen.
+93.5,5,0.8,5495.58825161512,NaN,Planing Cv outside correlation screen.
+94,5,0.8,5424.74605189713,NaN,Planing Cv outside correlation screen.
+94.5,5,0.8,5353.52602711398,NaN,Planing Cv outside correlation screen.
+95,5,0.8,5281.92817726566,NaN,Planing Cv outside correlation screen.
+95.5,5,0.8,5209.95250235218,NaN,Planing Cv outside correlation screen.
+96,5,0.8,5137.59900237354,NaN,Planing Cv outside correlation screen.
+96.5,5,0.8,5064.86767732974,NaN,Planing Cv outside correlation screen.
+97,5,0.8,4991.75852722077,NaN,Planing Cv outside correlation screen.
+97.5,5,0.8,4918.27155204665,NaN,Planing Cv outside correlation screen.
+98,5,0.8,4844.40675180736,NaN,Planing Cv outside correlation screen.
+98.5,5,0.8,4770.1641265029,NaN,Planing Cv outside correlation screen.
+99,5,0.8,4695.54367613328,NaN,Planing Cv outside correlation screen.
+99.5,5,0.8,4620.5454006985,NaN,Planing Cv outside correlation screen.
+100,5,0.8,4545.16930019856,NaN,Planing Cv outside correlation screen.
+100.5,5,0.8,4469.41537463346,NaN,Planing Cv outside correlation screen.
+101,5,0.8,4393.28362400319,NaN,Planing Cv outside correlation screen.
+101.5,5,0.8,4316.77404830776,NaN,Planing Cv outside correlation screen.
+102,5,0.8,4239.88664754717,NaN,Planing Cv outside correlation screen.
+102.5,5,0.8,4162.62142172141,NaN,Planing Cv outside correlation screen.
+103,5,0.8,4084.9783708305,NaN,Planing Cv outside correlation screen.
+103.5,5,0.8,4006.95749487442,NaN,Planing Cv outside correlation screen.
+104,5,0.8,3928.55879385317,NaN,Planing Cv outside correlation screen.
+104.5,5,0.8,3849.78226776677,NaN,Planing Cv outside correlation screen.
+105,5,0.8,3770.6279166152,NaN,Planing Cv outside correlation screen.

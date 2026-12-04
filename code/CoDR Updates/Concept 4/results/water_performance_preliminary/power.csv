@@ -1,0 +1,2 @@
+continuous_motor_shp,peak_motor_shp,battery_bus_limit_kw,electric_only_limit_shp,takeoff_entry_soc,usable_bus_kwh,minutes_at_limit_energy_only,mission_takeoff_shp,mission_takeoff_min,mission_takeoff_bus_kw,mission_takeoff_exit_soc
+1305.84410210664,1536.28717894898,809.654390070682,990,0.842685572940933,79.0727156678454,5.85973842451043,900,2,736.049445518802,0.627756471469431

@@ -1,0 +1,14 @@
+item,status
+Six-disk spanwise envelope,PASS
+Installed disk clearance,UNVERIFIED
+150 shp per propeller electrical allocation,PASS
+Propeller power absorption at 1900 rpm,UNVERIFIED
+Installed low-speed thrust,UNVERIFIED
+8750 reserve buoyancy,FAIL
+13000 full displacement after weight penalty,PASS
+13000 installed reserve buoyancy,UNVERIFIED
+Mission takeoff power and SOC budget,PASS
+8750 water takeoff over 50 ft,UNVERIFIED
+8750 water landing from 50 ft,UNVERIFIED
+13000 water takeoff and landing,UNVERIFIED
+Water distance matching curves,UNVERIFIED
