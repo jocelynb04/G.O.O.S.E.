@@ -1,0 +1,4 @@
+Parameter,Nominal,Threshold
+"Water takeoff resistance coefficient, maximum at 2000 ft",0.1,0.170110989803985
+"Water landing deceleration coefficient, minimum at 2000 ft",0.15,0.138902220615331
+"Landing CLmax, minimum at 2000 ft water landing",2.6,2.43172813520719

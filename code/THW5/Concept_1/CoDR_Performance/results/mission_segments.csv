@@ -1,0 +1,31 @@
+Case,Aircraft,Phase,After_first_approach,Fuel_lb,Battery_draw_kwh,Stored_charge_kwh,Battery_end_SOC_pct
+RFP design point,Concept 1,Water takeoff,0,0,15.805442232668527,0,69.37318065663038
+RFP design point,Concept 1,Initial turboprop climb,0,60.81977905105305,0,0,69.37318065663038
+RFP design point,Concept 1,Cruise with recharge,0,2209.917071275353,0,18.152640896325128,100.0
+RFP design point,Concept 1,Descent to 500 ft,0,81.75410519738944,0,0,100.0
+RFP design point,Concept 1,Electric approach,0,0,2.3842577737199306,0,95.97732183869027
+RFP design point,Concept 1,Balked landing,1,4.028022283887149,14.542888029183079,0,71.44081461946735
+RFP design point,Concept 1,Turboprop climb to reserve,1,16.118157316419456,0,0,71.44081461946735
+RFP design point,Concept 1,IFR reserve loiter with recharge,1,172.61466852044578,0,16.92714580290301,100.0
+RFP design point,Concept 1,Descent to final approach,1,79.55798557084381,0,0,100.0
+RFP design point,Concept 1,Electric final approach,1,0,2.3471986636528515,0,96.03984732330339
+RFP design point,Concept 1,Water landing run,1,0,0,0,96.03984732330339
+Matched regional leg,Concept 1,Water takeoff,0,0,15.805442232668527,0,69.66573511900044
+Matched regional leg,Concept 1,Initial turboprop climb,0,38.77570404427934,0,0,69.66573511900044
+Matched regional leg,Concept 1,Cruise with recharge,0,554.4857124794462,0,17.979242671766396,100.0
+Matched regional leg,Concept 1,Descent to 500 ft,0,65.3549540142576,0,0,100.0
+Matched regional leg,Concept 1,Electric approach,0,0,2.185224903903329,0,96.31312662776091
+Matched regional leg,Concept 1,Balked landing,1,2.550904011470382,14.542888029183079,0,71.77661940853798
+Matched regional leg,Concept 1,Turboprop climb to reserve,1,12.32568348978839,0,0,71.77661940853798
+Matched regional leg,Concept 1,IFR reserve loiter with recharge,1,156.41395827174892,0,16.728112933086408,100.0
+Matched regional leg,Concept 1,Descent to final approach,1,63.461790015959195,0,0,100.0
+Matched regional leg,Concept 1,Electric final approach,1,0,2.173800442441735,0,96.3324017800254
+Matched regional leg,Concept 1,Water landing run,1,0,0,0,96.3324017800254
+Matched regional leg,Cessna 208B EX Amphibian,"Start, taxi and takeoff proxy",0,125.07495655728053,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Initial climb,0,46.80844835533844,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Cruise,0,537.9388006949775,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Descent to 500 ft,0,56.85890063377974,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Missed approach and climb to reserve proxy,1,13.909331684122662,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,IFR reserve loiter,1,151.8795316079877,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Final descent,1,55.07771852237238,0,0,
+Matched regional leg,Cessna 208B EX Amphibian,Landing proxy,1,54.637096774193196,0,0,

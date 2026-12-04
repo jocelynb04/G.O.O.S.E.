@@ -1,0 +1,21 @@
+Concept,Parameter,Parameter_units,Baseline_parameter_value,Parameter_value,Parameter_change_pct,Pack_mass_lb,Delta_pack_mass_lb,Held_mass_floor_lb,Fixed_other_weight_TOGW_lb,Fixed_other_weight_margin_to_12500_lb,Pack_mass_basis
+Concept 1,Pack specific energy,Wh/kg,300,270.0,-10,604.9485323827143,60.49485323827139,,12184.566589149672,315.4334108503281,Later installed-model case
+Concept 1,Pack specific energy,Wh/kg,300,285.0,-5,573.109135941519,28.655456797076,,12152.727192708477,347.27280729152335,Later installed-model case
+Concept 1,Pack specific energy,Wh/kg,300,300.0,0,544.453679144443,0.0,,12124.0717359114,375.92826408859946,Later installed-model case
+Concept 1,Pack specific energy,Wh/kg,300,315.0,5,518.527313470898,-25.92636567354498,,12098.145370237855,401.8546297621451,Later installed-model case
+Concept 1,Pack specific energy,Wh/kg,300,330.0,10,494.95789013131173,-49.49578901313123,,12074.575946898269,425.42405310173126,Later installed-model case
+Concept 2,Pack specific energy,Wh/kg,200,180.0,-10,4858.9882585574005,485.89882585574014,,19342.06820986189,-6842.068209861889,Pack mass in the saved 415 ft² trial weight buildup
+Concept 2,Pack specific energy,Wh/kg,200,190.0,-5,4603.2520344228005,230.16260172114016,,19086.331985727287,-6586.331985727287,Pack mass in the saved 415 ft² trial weight buildup
+Concept 2,Pack specific energy,Wh/kg,200,200.0,0,4373.08943270166,0.0,,18856.16938400615,-6356.169384006149,Pack mass in the saved 415 ft² trial weight buildup
+Concept 2,Pack specific energy,Wh/kg,200,210.0,5,4164.847078763486,-208.24235393817435,,18647.927030067975,-6147.927030067975,Pack mass in the saved 415 ft² trial weight buildup
+Concept 2,Pack specific energy,Wh/kg,200,220.00000000000003,10,3975.5358479106,-397.55358479106053,,18458.615799215087,-5958.6157992150875,Pack mass in the saved 415 ft² trial weight buildup
+Concept 3,Pack specific energy,Wh/kg,250.0,225.0,-10,1469.748413333333,146.9748413333332,1053.30151013858,,,Debug model only
+Concept 3,Pack specific energy,Wh/kg,250.0,237.5,-5,1392.3932336842104,69.61966168421054,1053.30151013858,,,Debug model only
+Concept 3,Pack specific energy,Wh/kg,250.0,250.0,0,1322.7735719999998,0.0,1053.30151013858,,,Debug model only
+Concept 3,Pack specific energy,Wh/kg,250.0,262.5,5,1259.784354285714,-62.989217714285815,1053.30151013858,,,Debug model only
+Concept 3,Pack specific energy,Wh/kg,250.0,275.0,10,1202.521429090909,-120.25214290909094,1053.30151013858,,,Debug model only
+Concept 4,Pack specific power,kW/kg,2.0,1.8,-10,1043.8493466269756,104.38493387434971,896.04088458463,12547.186581581314,-47.186581581314385,Coupled 325 ft² candidate
+Concept 4,Pack specific power,kW/kg,2.0,1.9,-5,988.9099073308191,49.445494578193234,896.04088458463,12492.247142285158,7.752857714842321,Coupled 325 ft² candidate
+Concept 4,Pack specific power,kW/kg,2.0,2.0,0,939.4644127526259,0.0,896.04088458463,12442.801647706965,57.198352293034986,Coupled 325 ft² candidate
+Concept 4,Pack specific power,kW/kg,2.0,2.1,5,896.04088458463,-43.42352816799587,896.04088458463,12399.37811953897,100.62188046103074,Coupled 325 ft² candidate
+Concept 4,Pack specific power,kW/kg,2.0,2.2,10,896.04088458463,-43.42352816799587,896.04088458463,12399.37811953897,100.62188046103074,Coupled 325 ft² candidate

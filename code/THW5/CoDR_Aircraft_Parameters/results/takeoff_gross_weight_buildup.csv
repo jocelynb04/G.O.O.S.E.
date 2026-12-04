@@ -1,0 +1,5 @@
+Concept,Report_table10_weight_lb,Source_trial_or_reference_lb,Modeled_empty_excluding_pack_lb,Battery_mass_in_buildup_lb,Occupants_and_baggage_lb,Loaded_fuel_lb,Modeled_buildup_lb,Margin_to_12500_lb,Buildup_status
+Concept 1,12490,12490.0,6524.808282834438,544.453679144443,2430,2624.80977393252,12124.0717359114,375.92826408859946,Later installed mission buildup
+Concept 2,18856,12000.0,9316.39676819184,4373.08943270166,2430.0,2736.68318311269,18856.16938400615,-6356.169384006149,Unclosed trial budget
+Concept 3,12490,12490,,,,,,,Report evaluation without passengers; full-payload closure open
+Concept 4,12490,12490,7499.311383562115,939.4644127526259,2430,1574.0258513922236,12442.801647706965,57.198352293034986,Converged 325 ft² candidate

@@ -1,0 +1,5 @@
+Concept,Model_nameplate_kWh,Model_pack_mass_lb,Report_pack_mass_lb,Mass_basis,Specific_energy_Wh_kg,Duty_basis,Energy_based_mass_lb,Power_based_mass_lb,Peak_battery_bus_demand_kW,Installed_battery_bus_limit_kW,Source
+Concept 1,74.0880104656337,544.453679144443,355,Later installed-model case,300,Peak discharge at 8C and 80% retained capacity,,544.453679144443,474.163266980056,474.163266980056,Concept_1/Jason_Edits/results/OpenVSP_mission_summary.csv
+Concept 2,396.71999999999997,4373.08943270166,4272,Pack mass in the saved 415 ft² trial weight buildup,200,Mission and source-power checks with rounded cell groups,,,,,Concept_2/Results/Current/concept2_study.json
+Concept 3,150.0,1322.7735719999998,,Debug model only,250.0,Energy exceeds the debug model's power-based mass,1322.7735719999998,1053.30151013858,,500.0,Concept_3/Concept3_Debug_Copy/concept3.json and TtpaProp.m
+Concept 4,121.931192638942,939.4644127526259,,Coupled 325 ft² candidate,300.0,Peak power governs installed battery mass,896.04088458463,939.4644119642782,736.0494455188016,809.6543900706818,Concept_4/results/fixedwing_325/summary.json
