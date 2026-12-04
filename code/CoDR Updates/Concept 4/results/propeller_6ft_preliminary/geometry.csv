@@ -1,0 +1,2 @@
+span_ft,diameter_ft,rpm,inner_hub_ft,middle_hub_ft,outer_hub_ft,disk_gap_ft,projected_fuselage_gap_ft,projected_wingtip_gap_ft,projected_8750_overlap_ft,projected_13000_overlap_ft,rotational_tip_fps,static_tip_mach,required_shaft_CP,torque_lbft_per_prop,total_disk_area_ft2
+52.083333,6,1900,6.85,14.44583325,22.0416665,1.59583325,1,1,1.5,1.875,596.902604182061,0.53464333827944,0.1405662683676,414.640509634148,169.646003293849
