@@ -20,7 +20,10 @@ classdef TtpaGeom < GeometryBase
         incidence_deg           
         dihedral_deg
 
-        % Declare variables - v_tail
+        horizontal_tail = struct([]) % PSC/OpenVSP geometry with separate surfaces
+        vertical_tail = struct([])
+
+        % Declare variables - legacy V-tail
         V_v_tail_horizontal             % horizontal-equivalent volume coefficient [-]
         V_v_tail_vertical               % vertical-equivalent volume coefficient [-]
         L_v_tail                        % common pitch and yaw moment arm [ft]
@@ -87,6 +90,7 @@ classdef TtpaGeom < GeometryBase
         % --- wetted areas ---
         S_wet_wing
         S_wet_v_tail
+        S_wet_tail              % clean wetted area of all tail surfaces [ft^2]
         S_wet_wingtip_float
         S_wet_float_struts      % combined float-support wetted area [ft^2]
         S_float_struts          % combined float-support planform area [ft^2]
@@ -122,26 +126,31 @@ classdef TtpaGeom < GeometryBase
             obj.incidence_deg = G.incidence_deg;
             obj.dihedral_deg  = G.dihedral_deg;
 
-            % Pull values from json file - v tail
-            VT = G.v_tail;
-            if isfield(VT, 'volume_coefficient') && ...
-                    ~isfield(VT, 'horizontal_volume_coefficient') && ...
-                    ~isfield(VT, 'vertical_volume_coefficient')
-                % The original Concept 3 JSON carried only the IHW3 pitch coefficient.
-                obj.V_v_tail_horizontal = VT.volume_coefficient;
-                obj.V_v_tail_vertical   = 0.065; % IHW3 yaw coefficient
+            if isfield(G, 'horizontal_tail')
+                obj.horizontal_tail = G.horizontal_tail;
+                obj.vertical_tail = G.vertical_tail;
             else
-                obj.V_v_tail_horizontal = VT.horizontal_volume_coefficient;
-                obj.V_v_tail_vertical   = VT.vertical_volume_coefficient;
+                % Only legacy configurations define a V-tail.
+                VT = G.v_tail;
+                if isfield(VT, 'volume_coefficient') && ...
+                        ~isfield(VT, 'horizontal_volume_coefficient') && ...
+                        ~isfield(VT, 'vertical_volume_coefficient')
+                    % The original Concept 3 JSON carried only the IHW3 pitch coefficient.
+                    obj.V_v_tail_horizontal = VT.volume_coefficient;
+                    obj.V_v_tail_vertical   = 0.065; % IHW3 yaw coefficient
+                else
+                    obj.V_v_tail_horizontal = VT.horizontal_volume_coefficient;
+                    obj.V_v_tail_vertical   = VT.vertical_volume_coefficient;
+                end
+                validateattributes(obj.V_v_tail_horizontal, {'numeric'}, {'real','scalar','finite','positive'});
+                validateattributes(obj.V_v_tail_vertical, {'numeric'}, {'real','scalar','finite','positive'});
+                validateattributes(VT.arm_ft, {'numeric'}, {'real','scalar','finite','positive'});
+                obj.L_v_tail             = VT.arm_ft;
+                obj.AR_v_tail            = VT.AR;
+                obj.taper_v_tail         = VT.taper_ratio;
+                obj.tc_v_tail            = VT.thickness_ratio;
+                obj.sweep_qc_v_tail_deg  = VT.sweep_quarter_chord_deg;
             end
-            validateattributes(obj.V_v_tail_horizontal, {'numeric'}, {'real','scalar','finite','positive'});
-            validateattributes(obj.V_v_tail_vertical, {'numeric'}, {'real','scalar','finite','positive'});
-            validateattributes(VT.arm_ft, {'numeric'}, {'real','scalar','finite','positive'});
-            obj.L_v_tail             = VT.arm_ft;
-            obj.AR_v_tail            = VT.AR;
-            obj.taper_v_tail         = VT.taper_ratio;
-            obj.tc_v_tail            = VT.thickness_ratio;
-            obj.sweep_qc_v_tail_deg  = VT.sweep_quarter_chord_deg;
 
             % Pull values from json file - fuselage
             F = G.fuselage;
@@ -190,6 +199,11 @@ classdef TtpaGeom < GeometryBase
         end
 
         function val = get.c_root(obj)
+            if isfield(obj.openvsp_reference, 'wing_root_chord_ft')
+                r = obj.openvsp_reference;
+                val = r.wing_root_chord_ft * sqrt(obj.S_ref / r.wing_area_ft2);
+                return
+            end
             val = GeometryBase.compute_root_chord(obj.S_ref, obj.b, obj.taper);
         end
 
@@ -198,6 +212,11 @@ classdef TtpaGeom < GeometryBase
         end
 
         function val = get.MAC(obj)
+            if isfield(obj.openvsp_reference, 'wing_root_chord_ft')
+                r = obj.openvsp_reference;
+                val = r.wing_mac_ft * sqrt(obj.S_ref / r.wing_area_ft2);
+                return
+            end
             val = GeometryBase.compute_mac(obj.c_root, obj.taper);
         end
 
@@ -388,9 +407,18 @@ classdef TtpaGeom < GeometryBase
             end
         end
 
+        function val = get.S_wet_tail(obj)
+            if isempty(obj.horizontal_tail)
+                val = obj.S_wet_v_tail;
+                return
+            end
+            r = obj.openvsp_reference;
+            val = r.horizontal_tail_wet_ft2 + r.vertical_tail_wet_ft2;
+        end
+
         function val = get.S_wet(obj)
         %GET.S_WET  Total wetted area [ft^2].
-        val = obj.S_wet_wing + obj.S_wet_v_tail + ...
+        val = obj.S_wet_wing + obj.S_wet_tail + ...
             obj.S_wet_fuselage + 2*obj.S_wet_wingtip_float + obj.S_wet_nacelle + obj.S_wet_float_struts;
         end
 
