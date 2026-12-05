@@ -1,0 +1,17 @@
+Parameter,Value
+route_nm,590
+load_factor,0.75
+fare_usd,400
+fuel_price_per_gal,8.65
+fuel_density_lb_per_gal,6.8
+pilot_hourly_cost_usd,78.65
+maintenance_usd_per_hr,150
+insurance_usd_per_hr,15
+depreciation_usd_per_hr,85
+financing_usd_per_hr,30
+oil_and_other_direct_usd_per_hr,10
+landing_navigation_dock_fees_usd,150
+weight_lb,12490
+cruise_ktas,[]
+write_results,true
+seats,9
