@@ -1,0 +1,126 @@
+{
+  "_comment": "Public-data reference engines for Concept 2. Shaft hp only: thermodynamic hp and equivalent shaft hp are not used as propeller shaft output. Retrieved 2026-11-06. These are reference hardware choices, not a certification of the proposed hybrid installation.",
+  "sources": {
+    "GE_brochure": "https://www.geaerospace.com/sites/default/files/HSeries_datasheet.pdf",
+    "EASA_E070_issue09": "https://www.easa.europa.eu/en/downloads/7685/en",
+    "PT6A114A_Caravan_TCDS": "https://www.easa.europa.eu/en/downloads/7230/en",
+    "PT6A34_ANAC_EM8005_13": "https://sistemas.anac.gov.br/certificacao/Produtos/Espec/EM-8005-13i.pdf"
+  },
+  "data_notes": {
+    "ratings": "GE brochure nominal 750/800 shp; EASA E.070 issue 09 p8 lists 560/597 kW for H75-100/H80-100 takeoff and maximum continuous, respectively. Nominal shp values are used to avoid spurious precision from rounded kW conversions. Do not substitute H80-200: its normal continuous rating is 522 kW, not 597 kW.",
+    "dimensions_mass": "EASA E.070 issue 09 p7: H75-100 and H80-100 dry mass 200 kg; overall length 1675 mm. Use these variant-specific TC values instead of the GE brochure basic dry mass 177 kg and approximate length 1670 mm. Installation equipment boundaries differ; installed-engine factor remains a separate preliminary assumption.",
+    "chart_reading": "GE brochure p2: sea-level and 10000-ft shaft-power curves against OAT. Anchor points below are manually read and rounded from plotted lines, not a tabulated engine deck. Approximate chart-reading allowance +/-15 shp is a study assumption, not a manufacturer tolerance.",
+    "interpolation": "Linear in OAT on each published altitude curve, then linear in pressure altitude between 0 and 10000 ft at the same ISA temperature deviation. Endpoint OATs follow their local ISA temperature plus that deviation. This avoids an artificial power dip along an ISA climb. Intermediate-altitude behavior is an engineering interpolation assumption. No altitude or temperature extrapolation.",
+    "continuous_curve": "Brochure does not give a separate maximum-continuous thermal map. Apply the brochure power ceiling capped by each variant's continuous rating as a preliminary assumption. ITT/RPM-specific continuous and cruise maps remain unresolved.",
+    "installation": "Public brochure reference output; no custom inlet, bleed, cooling, accessory or hybrid gearbox losses are established. The model returns turbine output before separately accounted custom installation loads. No ram-rise, restart, duration tracking or motor power is included.",
+    "fuel": "No fuel-flow map obtained from these sources. Retain requirements BSFC=0.6 lb/(shaft-hp hr) as an explicitly estimated constant; fuel-flow calculations are estimates, not GE data.",
+    "PT6A34": "PT6A_34 bypasses GE chart interpolation entirely. 750 shp is engine TC maximum continuous, not a claimed approval for this installation; some applications impose lower ratings. 340 lb is a mass allowance, not the 318 lb TC basic mass. Density lapse is an engineering assumption with no non-ISA or ram-rise model. Need supplier engine deck, accessories, inlet/exhaust, fuel and thermal data."
+  },
+  "engines": {
+    "GE_H75_100": {
+      "name": "GE H75-100",
+      "takeoff_hp_each": 750,
+      "continuous_hp_each": 750,
+      "takeoff_duration_min": 5,
+      "dry_mass_kg_each": 200,
+      "length_mm_each": 1675,
+      "sea_level_curve": {
+        "oat_C": [
+          -40,
+          46,
+          50
+        ],
+        "shaft_hp_each": [
+          750,
+          750,
+          720
+        ]
+      },
+      "altitude_10000_curve": {
+        "oat_C": [
+          -40,
+          0,
+          40
+        ],
+        "shaft_hp_each": [
+          750,
+          750,
+          550
+        ]
+      },
+      "power_basis": "GE H75 750-shp family brochure curve applied to H75-100; continuous thermal ceiling is provisional"
+    },
+    "GE_H80_100": {
+      "name": "GE H80-100",
+      "takeoff_hp_each": 800,
+      "continuous_hp_each": 800,
+      "takeoff_duration_min": 5,
+      "dry_mass_kg_each": 200,
+      "length_mm_each": 1675,
+      "sea_level_curve": {
+        "oat_C": [
+          -40,
+          38,
+          50
+        ],
+        "shaft_hp_each": [
+          800,
+          800,
+          725
+        ]
+      },
+      "altitude_10000_curve": {
+        "oat_C": [
+          -40,
+          -5,
+          40
+        ],
+        "shaft_hp_each": [
+          800,
+          800,
+          550
+        ]
+      },
+      "power_basis": "GE H80 family brochure curve applied to H80-100; continuous thermal ceiling is provisional"
+    },
+    "PT6A_34": {
+      "name": "Pratt & Whitney Canada PT6A-34",
+      "takeoff_hp_each": 750,
+      "continuous_hp_each": 750,
+      "takeoff_duration_min": 5,
+      "dry_mass_kg_each": 154.22140579991435,
+      "length_mm_each": 1572,
+      "type_certificate_basic_dry_mass_kg_each": 144.24,
+      "mass_basis": "340 lb per engine team screening allowance (THW5 Concept 1); exceeds TC basic 318 lb by 22 lb. Accessory/installation boundaries still need reconciliation. Existing 1.4 installed factor retained separately.",
+      "reference_output_rpm": 2200,
+      "performance_model": "assumed_ISA_density_lapse",
+      "assumed_flat_rating_altitude_ft": 0,
+      "assumed_density_lapse_exponent": 1,
+      "assumed_map_max_altitude_ft": 10000,
+      "performance_validated": false,
+      "power_basis": "UNVALIDATED ISA screening assumption: 750 shaft hp each times min(1,rho(h)/rho(0)). Certified sea-level rating does not validate altitude power. No GE curves or equivalent-shaft hp used. Not established as a conservative bound; non-ISA input rejected.",
+      "fuel_basis": "Requirements constant BSFC 0.60 remains a study estimate, not PT6A-34 manufacturer fuel-flow data.",
+      "source": "ANAC EM-8005-13 sheets 1-3; THW5 Concept 1 mass comparison. Actual installed ratings may be lower than engine TC limits."
+    }
+  },
+  "other_candidate": {
+    "name": "Pratt & Whitney PT6A-114A",
+    "takeoff_hp_each": 675,
+    "continuous_hp_each": 675,
+    "source": "EASA IM.A.226 issue 15 p5/p15",
+    "status": "Researched alternative, not an executable altitude model: published rating limits alone do not define altitude power. No GE curve is borrowed for this engine."
+  },
+  "researched_lighter_alternative": {
+    "name": "Pratt & Whitney Canada PT6A-34",
+    "sea_level_takeoff_shaft_hp_each": 750,
+    "sea_level_max_continuous_shaft_hp_each": 750,
+    "type_certificate_basic_dry_mass_lb_each": 318,
+    "comparison_mass_lb_each": 340,
+    "comparison_mass_basis": "Current THW5 Concept 1 input; retain its allowance above TC basic mass for screening only, not an established matched installation boundary.",
+    "installed_pair_saving_lb_at_1p4_factor": 282.58866823600005,
+    "concept1_assumed_BSFC_lb_shp_hr": 0.62118,
+    "source": "https://sistemas.anac.gov.br/certificacao/Produtos/Espec/EM-8005-13i.pdf",
+    "source_details": "Sheets 1-3: PT6A-34 shaft rating 750 hp (not 783 equivalent hp), dry mass 144.24 kg/318 lb with stated accessory exclusions. Concept 1 340 lb is a separate team assumption.",
+    "status": "Implemented and selected as engines.PT6A_34 with fixed hardware data and a clearly uncalibrated ISA lapse model; not supplier-validated installed performance."
+  }
+}

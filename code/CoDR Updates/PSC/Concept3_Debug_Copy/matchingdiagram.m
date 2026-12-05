@@ -12,6 +12,12 @@ function analysis = matchingdiagram()
     concept3 = struct('wing_loading_psf', W_TO / obj.geom.S_ref, ...
         'power_loading_lb_per_hp', W_TO / obj.prop.P_SL);
 
+    [WP_psc, ~, driving_psc] = matching_envelope(concept3.wing_loading_psf, obj);
+    concept3.required_power_hp = W_TO / WP_psc;
+    concept3.driving_power_constraint = driving_psc;
+    concept3.feasible = concept3.wing_loading_psf <= WS_wall && ...
+        concept3.power_loading_lb_per_hp <= WP_psc;
+
     % Build a plotting x-vector that reaches WS_wall if it lies beyond sweep(2)
     xmax_plot = sweep(2);
     if isfinite(WS_wall) && WS_wall > xmax_plot
@@ -23,7 +29,7 @@ function analysis = matchingdiagram()
     end
     [WP_limits_plot, ~, names_plot] = run_constraints(WS_plot, obj);
 
-    figure('Name', 'Concept 3 Matching Diagram', 'Color', 'w');
+    figure('Name', 'PSC Matching Diagram', 'Color', 'w');
     hold on;
     grid on;
 
@@ -62,11 +68,12 @@ function analysis = matchingdiagram()
         plot(WS_best, WP_best, 'kp', 'MarkerFaceColor', 'y', ...
             'MarkerSize', 10, 'DisplayName', 'Minimum installed power point');
     end
-    plot(WS_best,WP_best*0.9,'d','MarkerFaceColor','b','MarkerEdgeColor','b','LineWidth',1,'DisplayName','Design point');
+    plot(concept3.wing_loading_psf, concept3.power_loading_lb_per_hp, 'bd', ...
+        'MarkerFaceColor', 'b', 'DisplayName', 'PSC with configured propulsion');
 
     xlabel('Wing loading W/S [lbf/ft^2]');
     ylabel('Power loading W/P [lbf/hp]');
-    title('Concept 3 Seaplane Matching Diagram');
+    title('PSC Seaplane Matching Diagram');
     xmax = max([sweep(2), caravan.wing_loading_psf, concept3.wing_loading_psf, ...
         WS_wall(isfinite(WS_wall))]);
     xlim([20, xmax * 1.05]);

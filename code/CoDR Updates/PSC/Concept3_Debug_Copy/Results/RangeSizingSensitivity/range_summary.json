@@ -2,25 +2,25 @@
   "status": "PRELIMINARY_RANGE_ON_DECLARED_GRID",
   "payload_lb": 2430,
   "target_statute_mi": 1000,
-  "maximum_range_statute_mi": 650,
-  "maximum_range_nmi": 564.83455724697649,
+  "maximum_range_statute_mi": 1150,
+  "maximum_range_nmi": 999.32267820618915,
   "range_resolution_mi": 50,
   "maximum_range_searched_mi": 1800,
   "weight_step_lb": 500,
   "weight_ceiling_lb": 12490,
   "best": {
-    "range_statute_mi": 650,
-    "range_nmi": 564.83455724697649,
+    "range_statute_mi": 1150,
+    "range_nmi": 999.32267820618915,
     "evaluation_weight_lb": 12490,
     "payload_lb": 2430,
-    "OEW_lb": 8434.6409867737038,
-    "fuel_capacity_by_weight_lb": 1625.3590132262962,
-    "required_loaded_fuel_lb": 1542.8325341632069,
-    "mass_margin_lb": 82.526479063089255,
+    "OEW_lb": 7981.8784867737049,
+    "fuel_capacity_by_weight_lb": 2078.1215132262951,
+    "required_loaded_fuel_lb": 2057.4296495217054,
+    "mass_margin_lb": 20.69186370458965,
     "energy_feasible": true,
     "range_feasible": true,
-    "minimum_SOC": 0.62853418110601167,
-    "final_SOC": 0.79794481053410193,
+    "minimum_SOC": 0.638922241648975,
+    "final_SOC": 0.80014850114932479,
     "reason": ""
   },
   "target_case": {
@@ -28,14 +28,14 @@
     "range_nmi": 868.97624191842533,
     "evaluation_weight_lb": 12490,
     "payload_lb": 2430,
-    "OEW_lb": 8434.6409867737038,
-    "fuel_capacity_by_weight_lb": 1625.3590132262962,
-    "required_loaded_fuel_lb": 2158.4706449034279,
-    "mass_margin_lb": -533.11163167713175,
+    "OEW_lb": 7981.8784867737049,
+    "fuel_capacity_by_weight_lb": 2078.1215132262951,
+    "required_loaded_fuel_lb": 1837.1411159021989,
+    "mass_margin_lb": 240.9803973240962,
     "energy_feasible": true,
-    "range_feasible": false,
-    "minimum_SOC": 0.6403911941284719,
-    "final_SOC": 0.800549261193023,
+    "range_feasible": true,
+    "minimum_SOC": 0.63473269072159522,
+    "final_SOC": 0.79923842929423938,
     "reason": ""
   },
   "rfp_compliance_established": false,
@@ -51,25 +51,25 @@
   "repeat_route": [
     {
       "leg": 1,
-      "final_SOC": 0.79972321104593946,
+      "final_SOC": 0.79842973471013257,
       "feasible": true,
       "reason": ""
     },
     {
       "leg": 2,
-      "final_SOC": 0.79976477423886594,
+      "final_SOC": 0.79847014031398256,
       "feasible": true,
       "reason": ""
     },
     {
       "leg": 3,
-      "final_SOC": 0.79976476044707445,
+      "final_SOC": 0.79847012741696444,
       "feasible": true,
       "reason": ""
     },
     {
       "leg": 4,
-      "final_SOC": 0.79976476045165112,
+      "final_SOC": 0.79847012742108092,
       "feasible": true,
       "reason": ""
     }

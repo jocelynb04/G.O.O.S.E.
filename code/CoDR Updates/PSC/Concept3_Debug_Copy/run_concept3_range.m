@@ -13,7 +13,7 @@ arguments
  options.BatteryDischargeKW (1,1) double {mustBeNonnegative} = 0
 end
 here=fileparts(mfilename('fullpath'));addpath(here,fullfile(here,'framework'),'-begin');
-obj=ttpa_disciplines();J=jsondecode(fileread(fullfile(here,'concept3.json')));
+obj=ttpa_disciplines();J=jsondecode(fileread(fullfile(here,'anser.json')));
 if options.MotorRatingHp>0,obj.prop.P_SL=options.MotorRatingHp;end
 if options.GeneratorEachHp>0,obj.prop.generator_engine_shaft_power_sl_hp_each=options.GeneratorEachHp;end
 if options.BatteryDischargeKW>0,obj.prop.battery_max_discharge_bus_kw=options.BatteryDischargeKW;end
@@ -52,7 +52,7 @@ if ~isempty(best)
  result.maximum_range_nmi=best.range_nmi;
 end
 % Explicitly evaluate repeated normal trips without resetting SOC or charging.
-obj.miss=MissionProfileReader.read_profile(fullfile(here,'concept3.json'),'normal_mission');
+obj.miss=MissionProfileReader.read_profile(fullfile(here,'anser.json'),'normal_mission');
 soc=obj.prop.battery_initial_soc;cycle=struct([]);
 for leg=1:J.range_analysis.repeated_legs
  soc=soc-J.mission_assumptions.accessory_kw*J.range_analysis.turnaround_min/60 ...

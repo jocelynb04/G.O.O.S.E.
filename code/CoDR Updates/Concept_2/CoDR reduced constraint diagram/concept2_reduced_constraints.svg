@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="264.583mm" height="172.156mm"
+ viewBox="0 0 750 488"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<title>Qt SVG Document</title>
+<desc>MATLAB, The MathWorks, Inc. Version 26.2.0.3433840 R2026b Update 1</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0,0 L1251,0 L1251,814 L0,814 L0,0 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.5e+06,1.38e+06 L1.5e+06,5.85e+06 L1.188e+07,5.85e+06 L1.188e+07,1.38e+06 L1.5e+06,1.38e+06 Z "/>
+</g>
+
+<g fill="#deede3" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M2.32074e+06,5.85e+06 L2.38737e+06,5.85e+06 L2.45401e+06,5.85e+06 L2.52064e+06,5.85e+06 L2.58728e+06,5.85e+06 L2.62757e+06,5.85e+06 L2.65391e+06,5.85e+06 L2.72055e+06,5.85e+06 L2.73834e+06,5.85e+06 L2.78718e+06,5.85e+06 L2.85382e+06,5.85e+06 L2.88107e+06,5.85e+06 L2.92045e+06,5.85e+06 L2.98709e+06,5.85e+06 L3.05372e+06,5.85e+06 L3.12036e+06,5.85e+06 L3.1533e+06,5.85e+06 L3.18699e+06,5.85e+06 L3.25363e+06,5.85e+06 L3.32026e+06,5.85e+06 L3.3869e+06,5.85e+06 L3.45353e+06,5.85e+06 L3.52016e+06,5.85e+06 L3.5868e+06,5.85e+06 L3.62843e+06,5.85e+06 L3.65343e+06,5.85e+06 L3.72007e+06,5.85e+06 L3.7867e+06,5.85e+06 L3.82583e+06,5.85e+06 L3.85334e+06,5.85e+06 L3.91997e+06,5.85e+06 L3.98661e+06,5.85e+06 L4.03002e+06,5.85e+06 L4.05324e+06,5.85e+06 L4.07598e+06,5.85e+06 L4.11988e+06,5.85e+06 L4.18651e+06,5.85e+06 L4.25315e+06,5.85e+06 L4.31978e+06,5.85e+06 L4.38642e+06,5.85e+06 L4.45305e+06,5.85e+06 L4.51627e+06,5.85e+06 L4.51969e+06,5.85e+06 L4.58632e+06,5.85e+06 L4.58705e+06,5.85e+06 L4.65296e+06,5.85e+06 L4.71959e+06,5.85e+06 L4.78623e+06,5.85e+06 L4.85286e+06,5.85e+06 L4.9195e+06,5.85e+06 L4.97503e+06,5.85e+06 L4.98613e+06,5.85e+06 L5.05277e+06,5.85e+06 L5.1194e+06,5.85e+06 L5.18604e+06,5.85e+06 L5.25267e+06,5.85e+06 L5.31931e+06,5.85e+06 L5.38594e+06,5.85e+06 L5.45258e+06,5.85e+06 L5.51921e+06,5.85e+06 L5.58585e+06,5.85e+06 L5.6275e+06,5.85e+06 L5.65248e+06,5.85e+06 L5.71912e+06,5.85e+06 L5.78575e+06,5.85e+06 L5.85238e+06,5.85e+06 L5.89934e+06,5.85e+06 L5.91902e+06,5.85e+06 L5.98565e+06,5.85e+06 L6.05229e+06,5.85e+06 L6.11892e+06,5.85e+06 L6.18556e+06,5.85e+06 L6.25219e+06,5.85e+06 L6.31883e+06,5.85e+06 L6.38546e+06,5.85e+06 L6.42141e+06,5.85e+06 L6.44418e+06,5.85e+06 L6.4521e+06,5.85e+06 L6.51873e+06,5.85e+06 L6.58537e+06,5.85e+06 L6.652e+06,5.85e+06 L6.71864e+06,5.85e+06 L6.78527e+06,5.85e+06 L6.85191e+06,5.85e+06 L6.91854e+06,5.85e+06 L6.98518e+06,5.85e+06 L7.05181e+06,5.85e+06 L7.11845e+06,5.85e+06 L7.18508e+06,5.85e+06 L7.2328e+06,5.85e+06 L7.25172e+06,5.85e+06 L7.31835e+06,5.85e+06 L7.38499e+06,5.85e+06 L7.45162e+06,5.85e+06 L7.51826e+06,5.85e+06 L7.56038e+06,5.85e+06 L7.58489e+06,5.85e+06 L7.65153e+06,5.85e+06 L7.71816e+06,5.85e+06 L7.7848e+06,5.85e+06 L7.85143e+06,5.85e+06 L7.91807e+06,5.85e+06 L7.9847e+06,5.85e+06 L8.05134e+06,5.85e+06 L8.11797e+06,5.85e+06 L8.18461e+06,5.85e+06 L8.25124e+06,5.85e+06 L8.25266e+06,5.85e+06 L8.31788e+06,5.85e+06 L8.38451e+06,5.85e+06 L8.45114e+06,5.85e+06 L8.51778e+06,5.85e+06 L8.58441e+06,5.85e+06 L8.65105e+06,5.85e+06 L8.66109e+06,5.85e+06 L8.71768e+06,5.85e+06 L8.78432e+06,5.85e+06 L8.85095e+06,5.85e+06 L8.91759e+06,5.85e+06 L8.98422e+06,5.85e+06 L9.05086e+06,5.85e+06 L9.10148e+06,5.85e+06 L9.11749e+06,5.85e+06 L9.13578e+06,5.85e+06 L9.18413e+06,5.85e+06 L9.24767e+06,5.85e+06 L9.25076e+06,5.85e+06 L9.3174e+06,5.85e+06 L9.38403e+06,5.85e+06 L9.45067e+06,5.85e+06 L9.5173e+06,5.85e+06 L9.58394e+06,5.85e+06 L9.65057e+06,5.85e+06 L9.71721e+06,5.85e+06 L9.78384e+06,5.85e+06 L9.82626e+06,5.85e+06 L9.85048e+06,5.85e+06 L9.91711e+06,5.85e+06 L9.98375e+06,5.85e+06 L1.00504e+07,5.85e+06 L1.0117e+07,5.85e+06 L1.01837e+07,5.85e+06 L1.02503e+07,5.85e+06 L1.03169e+07,5.85e+06 L1.03836e+07,5.85e+06 L1.04502e+07,5.85e+06 L1.05168e+07,5.85e+06 L1.05835e+07,5.85e+06 L1.064e+07,5.85e+06 L1.06501e+07,5.85e+06 L1.07167e+07,5.85e+06 L1.07834e+07,5.85e+06 L1.085e+07,5.85e+06 L1.09166e+07,5.85e+06 L1.09833e+07,5.85e+06 L1.10499e+07,5.85e+06 L1.11165e+07,5.85e+06 L1.11259e+07,5.85e+06 L1.11259e+07,5.85e+06 L1.11259e+07,2.36096e+06 L1.11259e+07,2.36096e+06 L1.11165e+07,2.35902e+06 L1.10499e+07,2.34517e+06 L1.09833e+07,2.33121e+06 L1.09166e+07,2.31713e+06 L1.085e+07,2.30295e+06 L1.07834e+07,2.28864e+06 L1.07167e+07,2.27422e+06 L1.06501e+07,2.25969e+06 L1.064e+07,2.25747e+06 L1.05835e+07,2.25514e+06 L1.05168e+07,2.25242e+06 L1.04502e+07,2.2497e+06 L1.03836e+07,2.24701e+06 L1.03169e+07,2.24433e+06 L1.02503e+07,2.24166e+06 L1.01837e+07,2.23902e+06 L1.0117e+07,2.23639e+06 L1.00504e+07,2.23378e+06 L9.98375e+06,2.23118e+06 L9.91711e+06,2.22861e+06 L9.85048e+06,2.22605e+06 L9.82626e+06,2.22513e+06 L9.78384e+06,2.22351e+06 L9.71721e+06,2.22099e+06 L9.65057e+06,2.2185e+06 L9.58394e+06,2.21602e+06 L9.5173e+06,2.21356e+06 L9.45067e+06,2.21113e+06 L9.38403e+06,2.20871e+06 L9.3174e+06,2.20632e+06 L9.25076e+06,2.20395e+06 L9.24767e+06,2.20384e+06 L9.18413e+06,2.2016e+06 L9.13578e+06,2.19992e+06 L9.11749e+06,2.19928e+06 L9.10148e+06,2.19873e+06 L9.05086e+06,2.19698e+06 L8.98422e+06,2.1947e+06 L8.91759e+06,2.19245e+06 L8.85095e+06,2.19023e+06 L8.78432e+06,2.18803e+06 L8.71768e+06,2.18585e+06 L8.66109e+06,2.18403e+06 L8.65105e+06,2.18371e+06 L8.58441e+06,2.18159e+06 L8.51778e+06,2.1795e+06 L8.45114e+06,2.17743e+06 L8.38451e+06,2.1754e+06 L8.31788e+06,2.17339e+06 L8.25266e+06,2.17146e+06 L8.25124e+06,2.17142e+06 L8.18461e+06,2.16948e+06 L8.11797e+06,2.16756e+06 L8.05134e+06,2.16568e+06 L7.9847e+06,2.16383e+06 L7.91807e+06,2.16202e+06 L7.85143e+06,2.16024e+06 L7.7848e+06,2.15849e+06 L7.71816e+06,2.15678e+06 L7.65153e+06,2.1551e+06 L7.58489e+06,2.15346e+06 L7.56038e+06,2.15287e+06 L7.51826e+06,2.15186e+06 L7.45162e+06,2.15029e+06 L7.38499e+06,2.14877e+06 L7.31835e+06,2.14728e+06 L7.25172e+06,2.14583e+06 L7.2328e+06,2.14543e+06 L7.18508e+06,2.14443e+06 L7.11845e+06,2.14306e+06 L7.05181e+06,2.14174e+06 L6.98518e+06,2.14046e+06 L6.91854e+06,2.13922e+06 L6.85191e+06,2.13803e+06 L6.78527e+06,2.13689e+06 L6.71864e+06,2.13579e+06 L6.652e+06,2.13474e+06 L6.58537e+06,2.13373e+06 L6.51873e+06,2.13278e+06 L6.4521e+06,2.13187e+06 L6.44418e+06,2.13177e+06 L6.42141e+06,2.13148e+06 L6.38546e+06,2.13102e+06 L6.31883e+06,2.13022e+06 L6.25219e+06,2.12947e+06 L6.18556e+06,2.12878e+06 L6.11892e+06,2.12814e+06 L6.05229e+06,2.12755e+06 L5.98565e+06,2.12703e+06 L5.91902e+06,2.12656e+06 L5.89934e+06,2.12644e+06 L5.85238e+06,2.12615e+06 L5.78575e+06,2.1258e+06 L5.71912e+06,2.12551e+06 L5.65248e+06,2.12529e+06 L5.6275e+06,2.12523e+06 L5.58585e+06,2.12513e+06 L5.51921e+06,2.12503e+06 L5.45258e+06,2.125e+06 L5.38594e+06,2.12504e+06 L5.31931e+06,2.12514e+06 L5.25267e+06,2.12532e+06 L5.18604e+06,2.12557e+06 L5.1194e+06,2.12589e+06 L5.05277e+06,2.12628e+06 L4.98613e+06,2.12675e+06 L4.97503e+06,2.12684e+06 L4.9195e+06,2.12729e+06 L4.85286e+06,2.12792e+06 L4.78623e+06,2.12862e+06 L4.71959e+06,2.12941e+06 L4.65296e+06,2.13027e+06 L4.58705e+06,2.13122e+06 L4.58632e+06,2.13123e+06 L4.51969e+06,2.13226e+06 L4.51627e+06,2.13232e+06 L4.45305e+06,2.13339e+06 L4.38642e+06,2.1346e+06 L4.31978e+06,2.13591e+06 L4.25315e+06,2.13731e+06 L4.18651e+06,2.1388e+06 L4.11988e+06,2.14039e+06 L4.07598e+06,2.1415e+06 L4.05324e+06,2.14207e+06 L4.03002e+06,2.14269e+06 L3.98661e+06,2.14386e+06 L3.91997e+06,2.14575e+06 L3.85334e+06,2.14774e+06 L3.82583e+06,2.1486e+06 L3.7867e+06,2.14983e+06 L3.72007e+06,2.15204e+06 L3.65343e+06,2.15435e+06 L3.62843e+06,2.15526e+06 L3.5868e+06,2.15678e+06 L3.52016e+06,2.15932e+06 L3.45353e+06,2.16197e+06 L3.3869e+06,2.16475e+06 L3.32026e+06,2.16764e+06 L3.25363e+06,2.17066e+06 L3.18699e+06,2.1738e+06 L3.1533e+06,2.17546e+06 L3.12036e+06,2.17707e+06 L3.05372e+06,2.18047e+06 L2.98709e+06,2.18401e+06 L2.92045e+06,2.18767e+06 L2.88107e+06,2.18992e+06 L2.85382e+06,2.19148e+06 L2.78718e+06,2.19543e+06 L2.73834e+06,2.19842e+06 L2.72055e+06,2.19952e+06 L2.65391e+06,2.20375e+06 L2.62757e+06,2.20548e+06 L2.58728e+06,2.20813e+06 L2.52064e+06,2.21267e+06 L2.45401e+06,2.21736e+06 L2.38737e+06,2.22221e+06 L2.32074e+06,2.22722e+06 L2.2541e+06,2.23239e+06 L2.2541e+06,5.85e+06 L2.32074e+06,5.85e+06 Z "/>
+</g>
+
+<g fill="#b5471f" fill-opacity="1" stroke="#b5471f" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="225.41,223.239 232.074,222.722 " />
+<polyline fill="none" vector-effect="none" points="232.074,222.722 238.737,222.221 " />
+<polyline fill="none" vector-effect="none" points="238.737,222.221 245.401,221.736 " />
+<polyline fill="none" vector-effect="none" points="245.401,221.736 252.064,221.267 " />
+<polyline fill="none" vector-effect="none" points="252.064,221.267 258.728,220.813 " />
+<polyline fill="none" vector-effect="none" points="258.728,220.813 262.757,220.548 " />
+<polyline fill="none" vector-effect="none" points="262.757,220.548 265.391,220.375 " />
+<polyline fill="none" vector-effect="none" points="265.391,220.375 272.055,219.951 " />
+<polyline fill="none" vector-effect="none" points="272.055,219.951 273.834,219.842 " />
+<polyline fill="none" vector-effect="none" points="273.834,219.842 278.718,219.543 " />
+<polyline fill="none" vector-effect="none" points="278.718,219.543 285.382,219.148 " />
+<polyline fill="none" vector-effect="none" points="285.382,219.148 288.107,218.992 " />
+<polyline fill="none" vector-effect="none" points="288.107,218.992 292.045,218.767 " />
+<polyline fill="none" vector-effect="none" points="292.045,218.767 298.709,218.401 " />
+<polyline fill="none" vector-effect="none" points="298.709,218.401 305.372,218.047 " />
+<polyline fill="none" vector-effect="none" points="305.372,218.047 312.036,217.707 " />
+<polyline fill="none" vector-effect="none" points="312.036,217.707 315.33,217.546 " />
+<polyline fill="none" vector-effect="none" points="315.33,217.546 318.699,217.38 " />
+<polyline fill="none" vector-effect="none" points="318.699,217.38 325.363,217.066 " />
+<polyline fill="none" vector-effect="none" points="325.363,217.066 332.026,216.764 " />
+<polyline fill="none" vector-effect="none" points="332.026,216.764 338.69,216.475 " />
+<polyline fill="none" vector-effect="none" points="338.69,216.475 345.353,216.197 " />
+<polyline fill="none" vector-effect="none" points="345.353,216.197 352.016,215.932 " />
+<polyline fill="none" vector-effect="none" points="352.016,215.932 358.68,215.678 " />
+<polyline fill="none" vector-effect="none" points="358.68,215.678 362.843,215.526 " />
+<polyline fill="none" vector-effect="none" points="362.843,215.526 365.343,215.435 " />
+<polyline fill="none" vector-effect="none" points="365.343,215.435 372.007,215.204 " />
+<polyline fill="none" vector-effect="none" points="372.007,215.204 378.67,214.983 " />
+<polyline fill="none" vector-effect="none" points="378.67,214.983 382.583,214.86 " />
+<polyline fill="none" vector-effect="none" points="382.583,214.86 385.334,214.774 " />
+<polyline fill="none" vector-effect="none" points="385.334,214.774 391.997,214.575 " />
+<polyline fill="none" vector-effect="none" points="391.997,214.575 398.661,214.386 " />
+<polyline fill="none" vector-effect="none" points="398.661,214.386 403.002,214.269 " />
+<polyline fill="none" vector-effect="none" points="403.002,214.269 405.324,214.207 " />
+<polyline fill="none" vector-effect="none" points="405.324,214.207 407.598,214.15 " />
+<polyline fill="none" vector-effect="none" points="407.598,214.15 411.988,214.039 " />
+<polyline fill="none" vector-effect="none" points="411.988,214.039 418.651,213.88 " />
+<polyline fill="none" vector-effect="none" points="418.651,213.88 425.315,213.731 " />
+<polyline fill="none" vector-effect="none" points="425.315,213.731 431.978,213.591 " />
+<polyline fill="none" vector-effect="none" points="431.978,213.591 438.642,213.46 " />
+<polyline fill="none" vector-effect="none" points="438.642,213.46 445.305,213.339 " />
+<polyline fill="none" vector-effect="none" points="445.305,213.339 451.627,213.232 " />
+<polyline fill="none" vector-effect="none" points="451.627,213.232 451.969,213.226 " />
+<polyline fill="none" vector-effect="none" points="451.969,213.226 458.632,213.123 " />
+<polyline fill="none" vector-effect="none" points="458.632,213.123 458.705,213.122 " />
+<polyline fill="none" vector-effect="none" points="458.705,213.122 465.296,213.027 " />
+<polyline fill="none" vector-effect="none" points="465.296,213.027 471.959,212.941 " />
+<polyline fill="none" vector-effect="none" points="471.959,212.941 478.623,212.862 " />
+<polyline fill="none" vector-effect="none" points="478.623,212.862 485.286,212.792 " />
+<polyline fill="none" vector-effect="none" points="485.286,212.792 491.95,212.729 " />
+<polyline fill="none" vector-effect="none" points="491.95,212.729 497.503,212.684 " />
+<polyline fill="none" vector-effect="none" points="497.503,212.684 498.613,212.675 " />
+<polyline fill="none" vector-effect="none" points="498.613,212.675 505.277,212.628 " />
+<polyline fill="none" vector-effect="none" points="505.277,212.628 511.94,212.589 " />
+<polyline fill="none" vector-effect="none" points="511.94,212.589 518.604,212.557 " />
+<polyline fill="none" vector-effect="none" points="518.604,212.557 525.267,212.532 " />
+<polyline fill="none" vector-effect="none" points="525.267,212.532 531.931,212.514 " />
+<polyline fill="none" vector-effect="none" points="531.931,212.514 538.594,212.504 " />
+<polyline fill="none" vector-effect="none" points="538.594,212.504 545.258,212.5 " />
+<polyline fill="none" vector-effect="none" points="545.258,212.5 551.921,212.503 " />
+<polyline fill="none" vector-effect="none" points="551.921,212.503 558.585,212.513 " />
+<polyline fill="none" vector-effect="none" points="558.585,212.513 562.75,212.523 " />
+<polyline fill="none" vector-effect="none" points="562.75,212.523 565.248,212.529 " />
+<polyline fill="none" vector-effect="none" points="565.248,212.529 571.911,212.551 " />
+<polyline fill="none" vector-effect="none" points="571.911,212.551 578.575,212.58 " />
+<polyline fill="none" vector-effect="none" points="578.575,212.58 585.238,212.615 " />
+<polyline fill="none" vector-effect="none" points="585.238,212.615 589.934,212.644 " />
+<polyline fill="none" vector-effect="none" points="589.934,212.644 591.902,212.656 " />
+<polyline fill="none" vector-effect="none" points="591.902,212.656 598.565,212.703 " />
+<polyline fill="none" vector-effect="none" points="598.565,212.703 605.229,212.755 " />
+<polyline fill="none" vector-effect="none" points="605.229,212.755 611.892,212.814 " />
+<polyline fill="none" vector-effect="none" points="611.892,212.814 618.556,212.878 " />
+<polyline fill="none" vector-effect="none" points="618.556,212.878 625.219,212.947 " />
+<polyline fill="none" vector-effect="none" points="625.219,212.947 631.883,213.022 " />
+<polyline fill="none" vector-effect="none" points="631.883,213.022 638.546,213.102 " />
+<polyline fill="none" vector-effect="none" points="638.546,213.102 642.141,213.148 " />
+<polyline fill="none" vector-effect="none" points="642.141,213.148 644.418,213.177 " />
+<polyline fill="none" vector-effect="none" points="644.418,213.177 645.21,213.187 " />
+<polyline fill="none" vector-effect="none" points="645.21,213.187 651.873,213.278 " />
+<polyline fill="none" vector-effect="none" points="651.873,213.278 658.537,213.373 " />
+<polyline fill="none" vector-effect="none" points="658.537,213.373 665.2,213.474 " />
+<polyline fill="none" vector-effect="none" points="665.2,213.474 671.864,213.579 " />
+<polyline fill="none" vector-effect="none" points="671.864,213.579 678.527,213.689 " />
+<polyline fill="none" vector-effect="none" points="678.527,213.689 685.191,213.803 " />
+<polyline fill="none" vector-effect="none" points="685.191,213.803 691.854,213.922 " />
+<polyline fill="none" vector-effect="none" points="691.854,213.922 698.518,214.046 " />
+<polyline fill="none" vector-effect="none" points="698.518,214.046 705.181,214.174 " />
+<polyline fill="none" vector-effect="none" points="705.181,214.174 711.845,214.306 " />
+<polyline fill="none" vector-effect="none" points="711.845,214.306 718.508,214.443 " />
+<polyline fill="none" vector-effect="none" points="718.508,214.443 723.28,214.543 " />
+<polyline fill="none" vector-effect="none" points="723.28,214.543 725.172,214.583 " />
+<polyline fill="none" vector-effect="none" points="725.172,214.583 731.835,214.728 " />
+<polyline fill="none" vector-effect="none" points="731.835,214.728 738.499,214.877 " />
+<polyline fill="none" vector-effect="none" points="738.499,214.877 745.162,215.029 " />
+<polyline fill="none" vector-effect="none" points="745.162,215.029 751.826,215.186 " />
+<polyline fill="none" vector-effect="none" points="751.826,215.186 756.038,215.287 " />
+<polyline fill="none" vector-effect="none" points="756.038,215.287 758.489,215.346 " />
+<polyline fill="none" vector-effect="none" points="758.489,215.346 765.153,215.51 " />
+<polyline fill="none" vector-effect="none" points="765.153,215.51 771.816,215.678 " />
+<polyline fill="none" vector-effect="none" points="771.816,215.678 778.48,215.849 " />
+<polyline fill="none" vector-effect="none" points="778.48,215.849 785.143,216.024 " />
+<polyline fill="none" vector-effect="none" points="785.143,216.024 791.807,216.202 " />
+<polyline fill="none" vector-effect="none" points="791.807,216.202 798.47,216.383 " />
+<polyline fill="none" vector-effect="none" points="798.47,216.383 805.133,216.568 " />
+<polyline fill="none" vector-effect="none" points="805.133,216.568 811.797,216.756 " />
+<polyline fill="none" vector-effect="none" points="811.797,216.756 818.461,216.948 " />
+<polyline fill="none" vector-effect="none" points="818.461,216.948 825.124,217.142 " />
+<polyline fill="none" vector-effect="none" points="825.124,217.142 825.266,217.146 " />
+<polyline fill="none" vector-effect="none" points="825.266,217.146 831.787,217.339 " />
+<polyline fill="none" vector-effect="none" points="831.787,217.339 838.451,217.54 " />
+<polyline fill="none" vector-effect="none" points="838.451,217.54 845.114,217.743 " />
+<polyline fill="none" vector-effect="none" points="845.114,217.743 851.778,217.95 " />
+<polyline fill="none" vector-effect="none" points="851.778,217.95 858.441,218.159 " />
+<polyline fill="none" vector-effect="none" points="858.441,218.159 865.105,218.371 " />
+<polyline fill="none" vector-effect="none" points="865.105,218.371 866.109,218.403 " />
+<polyline fill="none" vector-effect="none" points="866.109,218.403 871.768,218.585 " />
+<polyline fill="none" vector-effect="none" points="871.768,218.585 878.432,218.803 " />
+<polyline fill="none" vector-effect="none" points="878.432,218.803 885.095,219.023 " />
+<polyline fill="none" vector-effect="none" points="885.095,219.023 891.759,219.245 " />
+<polyline fill="none" vector-effect="none" points="891.759,219.245 898.422,219.47 " />
+<polyline fill="none" vector-effect="none" points="898.422,219.47 905.086,219.698 " />
+<polyline fill="none" vector-effect="none" points="905.086,219.698 910.148,219.873 " />
+<polyline fill="none" vector-effect="none" points="910.148,219.873 911.749,219.928 " />
+<polyline fill="none" vector-effect="none" points="911.749,219.928 913.578,219.992 " />
+<polyline fill="none" vector-effect="none" points="913.578,219.992 918.413,220.16 " />
+<polyline fill="none" vector-effect="none" points="918.413,220.16 924.767,220.384 " />
+<polyline fill="none" vector-effect="none" points="924.767,220.384 925.076,220.395 " />
+<polyline fill="none" vector-effect="none" points="925.076,220.395 931.74,220.632 " />
+<polyline fill="none" vector-effect="none" points="931.74,220.632 938.403,220.871 " />
+<polyline fill="none" vector-effect="none" points="938.403,220.871 945.067,221.113 " />
+<polyline fill="none" vector-effect="none" points="945.067,221.113 951.73,221.356 " />
+<polyline fill="none" vector-effect="none" points="951.73,221.356 958.394,221.602 " />
+<polyline fill="none" vector-effect="none" points="958.394,221.602 965.057,221.85 " />
+<polyline fill="none" vector-effect="none" points="965.057,221.85 971.721,222.099 " />
+<polyline fill="none" vector-effect="none" points="971.721,222.099 978.384,222.351 " />
+<polyline fill="none" vector-effect="none" points="978.384,222.351 982.626,222.513 " />
+<polyline fill="none" vector-effect="none" points="982.626,222.513 985.048,222.605 " />
+<polyline fill="none" vector-effect="none" points="985.048,222.605 991.711,222.861 " />
+<polyline fill="none" vector-effect="none" points="991.711,222.861 998.375,223.118 " />
+<polyline fill="none" vector-effect="none" points="998.375,223.118 1005.04,223.378 " />
+<polyline fill="none" vector-effect="none" points="1005.04,223.378 1011.7,223.639 " />
+<polyline fill="none" vector-effect="none" points="1011.7,223.639 1018.37,223.902 " />
+<polyline fill="none" vector-effect="none" points="1018.37,223.902 1025.03,224.166 " />
+<polyline fill="none" vector-effect="none" points="1025.03,224.166 1031.69,224.433 " />
+<polyline fill="none" vector-effect="none" points="1031.69,224.433 1038.36,224.701 " />
+<polyline fill="none" vector-effect="none" points="1038.36,224.701 1045.02,224.97 " />
+<polyline fill="none" vector-effect="none" points="1045.02,224.97 1051.68,225.242 " />
+<polyline fill="none" vector-effect="none" points="1051.68,225.242 1058.35,225.514 " />
+<polyline fill="none" vector-effect="none" points="1058.35,225.514 1064,225.747 " />
+</g>
+
+<g fill="#2163a8" fill-opacity="1" stroke="#2163a8" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1064,225.747 1065.01,225.969 " />
+<polyline fill="none" vector-effect="none" points="1065.01,225.969 1071.67,227.422 " />
+<polyline fill="none" vector-effect="none" points="1071.67,227.422 1078.34,228.864 " />
+<polyline fill="none" vector-effect="none" points="1078.34,228.864 1085,230.294 " />
+<polyline fill="none" vector-effect="none" points="1085,230.294 1091.66,231.713 " />
+<polyline fill="none" vector-effect="none" points="1091.66,231.713 1098.33,233.121 " />
+<polyline fill="none" vector-effect="none" points="1098.33,233.121 1104.99,234.517 " />
+<polyline fill="none" vector-effect="none" points="1104.99,234.517 1111.65,235.902 " />
+<polyline fill="none" vector-effect="none" points="1111.65,235.902 1112.59,236.096 " />
+<polyline fill="none" vector-effect="none" points="1112.59,236.096 1112.59,236.096 " />
+</g>
+
+<g fill="#475261" fill-opacity="1" stroke="#475261" stroke-opacity="1" stroke-dasharray="12,12" stroke-dashoffset="0" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="1112.59,585 1112.59,236.096 " />
+</g>
+
+<g fill="#332687" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1.10259e+07,2.36096e+06 L1.11259e+07,2.49396e+06 L1.12259e+07,2.36096e+06 L1.11259e+07,2.22796e+06 L1.10259e+07,2.36096e+06 Z "/>
+</g>
+
+<g fill="none" stroke="#ffffff" stroke-opacity="1" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="5" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1102.59,236.096 L1112.59,249.396 L1122.59,236.096 L1112.59,222.796 L1102.59,236.096 Z "/>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,341.7,53.25)"
+font-family="Arial" font-size="41" font-weight="700" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.109375" font-family="Arial" font-size="41" font-weight="700" font-style="normal" 
+ >Concept 2</text>
+</g>
+
+<g fill="#404d59" fill-opacity="1" stroke="#404d59" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,194.1,76.8)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#404d59" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >150-KTAS cruise case  |  Turbine takeoff + peak motor power</text>
+</g>
+
+<g fill="#29333d" fill-opacity="0.160784" stroke="#29333d" stroke-opacity="0.160784" stroke-width="1.91667" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="172.102,138 172.102,585 " />
+<polyline fill="none" vector-effect="none" points="278.718,138 278.718,585 " />
+<polyline fill="none" vector-effect="none" points="385.334,138 385.334,585 " />
+<polyline fill="none" vector-effect="none" points="491.95,138 491.95,585 " />
+<polyline fill="none" vector-effect="none" points="598.565,138 598.565,585 " />
+<polyline fill="none" vector-effect="none" points="705.181,138 705.181,585 " />
+<polyline fill="none" vector-effect="none" points="811.797,138 811.797,585 " />
+<polyline fill="none" vector-effect="none" points="918.413,138 918.413,585 " />
+<polyline fill="none" vector-effect="none" points="1025.03,138 1025.03,585 " />
+<polyline fill="none" vector-effect="none" points="1131.64,138 1131.64,585 " />
+<polyline fill="none" vector-effect="none" points="150,585 1188,585 " />
+<polyline fill="none" vector-effect="none" points="150,503.556 1188,503.556 " />
+<polyline fill="none" vector-effect="none" points="150,422.112 1188,422.112 " />
+<polyline fill="none" vector-effect="none" points="150,340.667 1188,340.667 " />
+<polyline fill="none" vector-effect="none" points="150,259.223 1188,259.223 " />
+<polyline fill="none" vector-effect="none" points="150,177.779 1188,177.779 " />
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,297.6,405.6)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >Wing loading, W/S (lbf/ft</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,490.8,396.6)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.28125" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >2</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,498.6,405.6)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >)</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1.91667" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="150,585 1188,585 " />
+<polyline fill="none" vector-effect="none" points="150,138 1188,138 " />
+<polyline fill="none" vector-effect="none" points="172.102,595.38 172.102,585 " />
+<polyline fill="none" vector-effect="none" points="172.102,138 172.102,127.62 " />
+<polyline fill="none" vector-effect="none" points="278.718,595.38 278.718,585 " />
+<polyline fill="none" vector-effect="none" points="278.718,138 278.718,127.62 " />
+<polyline fill="none" vector-effect="none" points="385.334,595.38 385.334,585 " />
+<polyline fill="none" vector-effect="none" points="385.334,138 385.334,127.62 " />
+<polyline fill="none" vector-effect="none" points="491.95,595.38 491.95,585 " />
+<polyline fill="none" vector-effect="none" points="491.95,138 491.95,127.62 " />
+<polyline fill="none" vector-effect="none" points="598.565,595.38 598.565,585 " />
+<polyline fill="none" vector-effect="none" points="598.565,138 598.565,127.62 " />
+<polyline fill="none" vector-effect="none" points="705.181,595.38 705.181,585 " />
+<polyline fill="none" vector-effect="none" points="705.181,138 705.181,127.62 " />
+<polyline fill="none" vector-effect="none" points="811.797,595.38 811.797,585 " />
+<polyline fill="none" vector-effect="none" points="811.797,138 811.797,127.62 " />
+<polyline fill="none" vector-effect="none" points="918.413,595.38 918.413,585 " />
+<polyline fill="none" vector-effect="none" points="918.413,138 918.413,127.62 " />
+<polyline fill="none" vector-effect="none" points="1025.03,595.38 1025.03,585 " />
+<polyline fill="none" vector-effect="none" points="1025.03,138 1025.03,127.62 " />
+<polyline fill="none" vector-effect="none" points="1131.64,595.38 1131.64,585 " />
+<polyline fill="none" vector-effect="none" points="1131.64,138 1131.64,127.62 " />
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,93.0614,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >14</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,157.031,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >16</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,221,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >18</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,284.97,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >20</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,348.939,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >22</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,412.909,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >24</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,476.878,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >26</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,540.848,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >28</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,604.817,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >30</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,668.787,379.028)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >32</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0,-0.6,0.6,0,60.772,329.7)"
+font-family="Arial" font-size="31" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.0625" font-family="Arial" font-size="31" font-weight="400" font-style="normal" 
+ >Power loading, W/P (lbf/hp)</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1.91667" stroke-linecap="square" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="31" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="150,585 150,138 " />
+<polyline fill="none" vector-effect="none" points="1188,585 1188,138 " />
+<polyline fill="none" vector-effect="none" points="139.62,585 150,585 " />
+<polyline fill="none" vector-effect="none" points="1188,585 1198.38,585 " />
+<polyline fill="none" vector-effect="none" points="139.62,503.556 150,503.556 " />
+<polyline fill="none" vector-effect="none" points="1188,503.556 1198.38,503.556 " />
+<polyline fill="none" vector-effect="none" points="139.62,422.112 150,422.112 " />
+<polyline fill="none" vector-effect="none" points="1188,422.112 1198.38,422.112 " />
+<polyline fill="none" vector-effect="none" points="139.62,340.667 150,340.667 " />
+<polyline fill="none" vector-effect="none" points="1188,340.667 1198.38,340.667 " />
+<polyline fill="none" vector-effect="none" points="139.62,259.223 150,259.223 " />
+<polyline fill="none" vector-effect="none" points="1188,259.223 1198.38,259.223 " />
+<polyline fill="none" vector-effect="none" points="139.62,177.779 150,177.779 " />
+<polyline fill="none" vector-effect="none" points="1188,177.779 1198.38,177.779 " />
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,357.3)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >0</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,308.433)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >1</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,259.567)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >2</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,210.7)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >3</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,161.834)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >4</text>
+</g>
+
+<g fill="#29333d" fill-opacity="1" stroke="#29333d" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,67.972,112.967)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#29333d" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="0.15625" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >5</text>
+</g>
+
+<g fill="#deede3" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M3.57996e+06,6.84234e+06 L3.57996e+06,7.06675e+06 L4.07957e+06,7.06675e+06 L4.07957e+06,6.84234e+06 L3.57996e+06,6.84234e+06 Z "/>
+</g>
+
+<g fill="#b5471f" fill-opacity="1" stroke="#b5471f" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="357.996,726 407.957,726 " />
+</g>
+
+<g fill="#2163a8" fill-opacity="1" stroke="#2163a8" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="357.996,756.545 407.957,756.545 " />
+</g>
+
+<g fill="#475261" fill-opacity="1" stroke="#475261" stroke-opacity="1" stroke-dasharray="12,12" stroke-dashoffset="0" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="707.47,695.455 757.43,695.455 " />
+</g>
+
+<g fill="#332687" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M7.2245e+06,7.26e+06 L7.3245e+06,7.393e+06 L7.4245e+06,7.26e+06 L7.3245e+06,7.127e+06 L7.2245e+06,7.26e+06 Z "/>
+</g>
+
+<g fill="none" stroke="#ffffff" stroke-opacity="1" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="5" transform="matrix(0.6,0,0,0.6,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M722.45,726 L732.45,739.3 L742.45,726 L732.45,712.7 L722.45,726 Z "/>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,422.673)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >Static reference region</text>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,441)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >Electric scheduled climb</text>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,459.327)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >Water takeoff</text>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,456.706,422.673)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >Water landing limit</text>
+</g>
+
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,456.706,441)"
+font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+>
+<text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
+ >Design point</text>
+</g>
+</g>
+</svg>

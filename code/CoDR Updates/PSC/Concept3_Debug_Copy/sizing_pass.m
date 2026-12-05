@@ -20,8 +20,8 @@ function row = sizing_pass(obj, W0, P0, S0, WS_sweep)
 %        two writes resize the entire airplane.
 %     1  Constraint analysis on THAT airplane. matching_envelope returns the
 %        least-engine corner (W/S, W/P) and the wing-loading wall.
-%     2  Size the wing and the engine from the CURRENT weight:
-%            S_new = W0 / (W/S)        P_new = W0 / (W/P)
+%     2  Size the wing and power from the current weight. With fix_wing_area
+%        enabled, keep the JSON wing area and evaluate power at its W/S.
 %     3  Mission fuel at W0, flown by the airplane written in step 0.
 %     4  Empty weight at W0, built up from that same airplane.
 %     5  Close the takeoff weight:
@@ -32,20 +32,35 @@ function row = sizing_pass(obj, W0, P0, S0, WS_sweep)
 %   pass's answer; sizing_mainloop decides what the next pass starts from.
 
     % ---- STEP 0: write the current airplane ------------------------------
+    fixed_wing = isfield(obj.sizing, 'fix_wing_area') && obj.sizing.fix_wing_area;
+    if fixed_wing
+        S0 = obj.sizing.S_ref_guess_ft2;
+    end
     obj.prop.P_SL  = P0;
     obj.geom.S_ref = S0;
 
     % ---- STEP 1: constraint analysis on the current airplane -------------
-    [~, WS_wall, ~, WS, WP] = matching_envelope(WS_sweep, obj);
-    if isnan(WS)
-        error('sizing_pass:NoFeasiblePoint', ...
-            ['No wing loading on [%.1f, %.1f] lbf/ft^2 is feasible: the ', ...
-             'whole sweep lies beyond the wing-loading wall at %.2f.'], ...
-            WS_sweep(1), WS_sweep(end), WS_wall);
+    if fixed_wing
+        WS = W0 / S0;
+        [WP, WS_wall] = matching_envelope(WS, obj);
+        if WS > WS_wall
+            error('sizing_pass:FixedWingLoading', ...
+                'The fixed wing gives %.2f lbf/ft^2 at %.1f lbf, above the %.2f lbf/ft^2 limit.', ...
+                WS, W0, WS_wall);
+        end
+        S_new = S0;
+    else
+        [~, WS_wall, ~, WS, WP] = matching_envelope(WS_sweep, obj);
+        if isnan(WS)
+            error('sizing_pass:NoFeasiblePoint', ...
+                ['No wing loading on [%.1f, %.1f] lbf/ft^2 is feasible: the ', ...
+                 'whole sweep lies beyond the wing-loading wall at %.2f.'], ...
+                WS_sweep(1), WS_sweep(end), WS_wall);
+        end
+        S_new = W0 / WS;
     end
 
-    % ---- STEP 2: size the wing and the engine from W0 --------------------
-    S_new = W0 / WS;
+    % ---- STEP 2: size power from W0 -------------------------------------
     P_new = W0 / WP;
 
     % ---- STEP 3: mission fuel --------------------------------------------

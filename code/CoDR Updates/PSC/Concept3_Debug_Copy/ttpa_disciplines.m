@@ -1,7 +1,7 @@
 function obj = ttpa_disciplines(json_path)
 %TTPA_DISCIPLINES Initialize the Concept 3 models from the supplied JSON.
     if nargin == 0
-        json_path = fullfile(fileparts(mfilename('fullpath')), 'concept3.json');
+        json_path = fullfile(fileparts(mfilename('fullpath')), 'anser.json');
     end
     addpath(fullfile(fileparts(mfilename('fullpath')), 'framework'));
     J = jsondecode(fileread(json_path));
