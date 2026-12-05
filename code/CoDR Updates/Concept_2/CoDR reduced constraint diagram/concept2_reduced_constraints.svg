@@ -437,68 +437,68 @@ font-family="Arial" font-size="30" font-weight="400" font-style="normal"
 <g fill="#deede3" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<path vector-effect="none" fill-rule="evenodd" d="M3.57996e+06,6.84234e+06 L3.57996e+06,7.06675e+06 L4.07957e+06,7.06675e+06 L4.07957e+06,6.84234e+06 L3.57996e+06,6.84234e+06 Z "/>
+<path vector-effect="none" fill-rule="evenodd" d="M4.08995e+06,6.84234e+06 L4.08995e+06,7.06675e+06 L4.58948e+06,7.06675e+06 L4.58948e+06,6.84234e+06 L4.08995e+06,6.84234e+06 Z "/>
 </g>
 
 <g fill="#b5471f" fill-opacity="1" stroke="#b5471f" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<polyline fill="none" vector-effect="none" points="357.996,726 407.957,726 " />
+<polyline fill="none" vector-effect="none" points="408.995,726 458.948,726 " />
 </g>
 
 <g fill="#2163a8" fill-opacity="1" stroke="#2163a8" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<polyline fill="none" vector-effect="none" points="357.996,756.545 407.957,756.545 " />
+<polyline fill="none" vector-effect="none" points="408.995,756.545 458.948,756.545 " />
 </g>
 
 <g fill="#475261" fill-opacity="1" stroke="#475261" stroke-opacity="1" stroke-dasharray="12,12" stroke-dashoffset="0" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="round" transform="matrix(0.6,0,0,0.6,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<polyline fill="none" vector-effect="none" points="707.47,695.455 757.43,695.455 " />
+<polyline fill="none" vector-effect="none" points="656.512,695.455 706.465,695.455 " />
 </g>
 
 <g fill="#332687" fill-opacity="1" stroke="none" transform="matrix(6e-05,0,0,6e-05,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<path vector-effect="none" fill-rule="evenodd" d="M7.2245e+06,7.26e+06 L7.3245e+06,7.393e+06 L7.4245e+06,7.26e+06 L7.3245e+06,7.127e+06 L7.2245e+06,7.26e+06 Z "/>
+<path vector-effect="none" fill-rule="evenodd" d="M6.71488e+06,7.26e+06 L6.81488e+06,7.393e+06 L6.91488e+06,7.26e+06 L6.81488e+06,7.127e+06 L6.71488e+06,7.26e+06 Z "/>
 </g>
 
 <g fill="none" stroke="#ffffff" stroke-opacity="1" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="5" transform="matrix(0.6,0,0,0.6,0,0)"
 font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
 >
-<path vector-effect="none" fill-rule="evenodd" d="M722.45,726 L732.45,739.3 L742.45,726 L732.45,712.7 L722.45,726 Z "/>
+<path vector-effect="none" fill-rule="evenodd" d="M671.488,726 L681.488,739.3 L691.488,726 L681.488,712.7 L671.488,726 Z "/>
 </g>
 
-<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,422.673)"
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,277.617,422.673)"
 font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
 >
 <text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
- >Static reference region</text>
+ >Modeled region</text>
 </g>
 
-<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,441)"
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,277.617,441)"
 font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
 >
 <text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
- >Electric scheduled climb</text>
+ >Electric climb</text>
 </g>
 
-<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,247.022,459.327)"
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,277.617,459.327)"
 font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
 >
 <text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
  >Water takeoff</text>
 </g>
 
-<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,456.706,422.673)"
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,426.127,422.673)"
 font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
 >
 <text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
  >Water landing limit</text>
 </g>
 
-<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,456.706,441)"
+<g fill="#212121" fill-opacity="1" stroke="#212121" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(0.6,0,0,0.6,426.127,441)"
 font-family="Arial" font-size="26" font-weight="400" font-style="normal" 
 >
 <text fill="#212121" fill-opacity="1" stroke="none" xml:space="preserve" x="0" y="-0.46875" font-family="Arial" font-size="26" font-weight="400" font-style="normal" 

@@ -81,6 +81,7 @@ function [files,data]=run_concept2_matching_diagram(varargin)
 
     names=data.names;
     names(cruise)="150-KTAS cruise";
+    names(names=="Electric scheduled climb")="Electric climb";
     names=replace(names,["ROC AEO SL","ROC AEO 10k","ROC OEI SL","Takeoff", ...
         "Assisted go-around rate"],["2,000-fpm climb (SL)","500-fpm climb (10,000 ft)", ...
         "OEI climb (SL)","Water takeoff","Assisted go-around"]);
@@ -91,7 +92,7 @@ function [files,data]=run_concept2_matching_diagram(varargin)
     data.design_point=[trialWS actualWP];
     [fig,data.active_constraints,data.active_bounds]=plot_codr_envelope(sweep, ...
         limits(power,:),names(power),wall,"Water landing limit", ...
-        allowed,data.design_point,'Concept 2','Turbine takeoff + peak motor power','Static reference region',visible);
+        allowed,data.design_point,'Concept 2','Turbine takeoff + peak motor power','Modeled region',visible);
     data.figure=fig;
     data.cruise_ktas=demand.speed_ktas;
     files=export_codr_envelope(fig,A.output_dir,"concept2_reduced_constraints");

@@ -1,6 +1,6 @@
 function out = run_concept4_matching_diagram_208b(reference, output_dir)
 %RUN_CONCEPT4_MATCHING_DIAGRAM_208B Slide version of the fixed-wing power envelope.
-% The provisional landing-stall screen is separate from the power-only region.
+% The reduced diagram shows the modeled power region up to the team weight limit.
 here = fileparts(mfilename('fullpath'));
 root = fileparts(here);
 addpath(root,'-begin');
@@ -86,13 +86,12 @@ curves = interp1(x,[y_sl y_10k y_balked y_cruise],x_plot).';
 mid = (x_plot(1:end-1)+x_plot(2:end))/2;
 margin = interp1(x,generator_margin_kw,mid);
 allowed = isfinite(margin) & margin >= -1e-7 & mid <= team_ws;
-names = ["2,000-fpm climb (SL)" "500-fpm climb (10,000 ft)" ...
+names = ["Electric climb" "Electric climb (500 ft/min at 10,000 ft)" ...
     "Balked landing (AEO demo)" "150-KTAS cruise"];
-labels = ["12,500-lb team limit" repmat("Cruise generator limit",1,numel(x_cross))];
 continuousMotorHp = reference.motor_shaft_rating_hp*p.motor_continuous_fraction;
 designPoint = [reference.weight_lb/S reference.weight_lb/continuousMotorHp];
-[fig,active,bounds] = plot_codr_envelope(x_plot,curves,names,[team_ws; x_cross], ...
-    labels,reshape(allowed,1,[]),designPoint,'Concept 4','Continuous motor shaft power','Power-only region','on');
+[fig,active,bounds] = plot_codr_envelope(x_plot,curves,names,team_ws, ...
+    "12,500-lb team limit",reshape(allowed,1,[]),designPoint,'Concept 4','Continuous motor shaft power','Modeled region','on');
 out = struct('figure',fig,'active_constraints',active,'active_bounds',bounds, ...
     'design_point',designPoint,'WS_sweep',x_plot,'WP_envelope',min(curves,[],1),'cruise_ktas',cruise_ktas);
 if ~isempty(output_dir)
