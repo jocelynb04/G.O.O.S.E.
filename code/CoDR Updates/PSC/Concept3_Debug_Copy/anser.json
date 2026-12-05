@@ -33,7 +33,7 @@
       "l_m_over_l_d": 0.15
     },
     "openvsp_reference": {
-      "source_file": "PSC.vsp3",
+      "source_file": "PSCUpdate.vsp3",
       "source_sha256": "d427c2aa94a0201fc91dcf5ea914140f0aba2279db45f5d897e73ce73c448396",
       "length_unit": "ft",
       "wing_area_ft2": 420.0,
