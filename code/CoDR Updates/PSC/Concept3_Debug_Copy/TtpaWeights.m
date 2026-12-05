@@ -4,7 +4,7 @@ classdef TtpaWeights < WeightsBase
 %   ------------------------------------------------------------------
 %   THE COMPONENT BUILD-UP.  [Raymer Table 15.2, General Aviation column]
 %       W_wing           = rho_wing * S_exposed_wing          lb/ft^2 x EXPOSED area
-%       W_v_tail         = rho_v_tail * S_v_tail              lb/ft^2 x area
+%       W_tail           = unit weight * planform area for each tail surface
 %       W_fuselage       = rho_fuselage * S_wet_fuselage      lb/ft^2 x WETTED area
 %       W_wingtip_floats = 2 * rho_wingtip_floats * S_wet     lb/ft^2 x WETTED area
 %       W_gear           = f_gear * W_TO                      fraction of TOGW
@@ -28,6 +28,8 @@ classdef TtpaWeights < WeightsBase
         % Declare Variables
         rho_wing
         rho_v_tail
+        rho_horizontal_tail
+        rho_vertical_tail
         rho_fuselage
         rho_wingtip_float
         f_landing_gear
@@ -57,7 +59,12 @@ classdef TtpaWeights < WeightsBase
             obj.W_payload_fixed      = W.W_payload_fixed;
             obj.W_payload_expendable = W.W_payload_expendable;
             obj.rho_wing             = W.unit_weight_wing_psf;
-            obj.rho_v_tail           = W.unit_weight_v_tail_psf;
+            if isempty(geom.horizontal_tail)
+                obj.rho_v_tail = W.unit_weight_v_tail_psf;
+            else
+                obj.rho_horizontal_tail = W.unit_weight_horizontal_tail_psf;
+                obj.rho_vertical_tail = W.unit_weight_vertical_tail_psf;
+            end
             obj.rho_fuselage         = W.unit_weight_fuselage_psf;
             obj.rho_wingtip_float    = W.unit_weight_wingtip_float_psf;
             obj.f_landing_gear       = W.landing_gear_fraction;
@@ -98,7 +105,14 @@ classdef TtpaWeights < WeightsBase
 
             % wing, tail, fuselage, and floats
             bd.wing             = obj.rho_wing * obj.geom.S_exposed_wing;
-            bd.v_tail           = obj.rho_v_tail * obj.geom.S_v_tail;
+            if isempty(obj.geom.horizontal_tail)
+                bd.v_tail = obj.rho_v_tail * obj.geom.S_v_tail;
+                tail_weight = bd.v_tail;
+            else
+                bd.horizontal_tail = obj.rho_horizontal_tail * obj.geom.horizontal_tail.area_ft2;
+                bd.vertical_tail = obj.rho_vertical_tail * obj.geom.vertical_tail.area_ft2;
+                tail_weight = bd.horizontal_tail + bd.vertical_tail;
+            end
             bd.fuselage         = obj.rho_fuselage * obj.geom.S_wet_fuselage;
             % Float supports use the existing wing structural areal density.
             bd.float_struts = obj.rho_wing * obj.geom.S_float_struts;
@@ -110,7 +124,7 @@ classdef TtpaWeights < WeightsBase
             bd.all_else_empty   = obj.f_all_else_empty * W_TO;
 
             % total
-            bd.total = bd.wing + bd.v_tail + bd.fuselage + bd.wingtip_floats + bd.float_struts + ...
+            bd.total = bd.wing + tail_weight + bd.fuselage + bd.wingtip_floats + bd.float_struts + ...
                        bd.landing_gear + bd.all_else_empty + ...
                        bd.battery + bd.motors + bd.motor_inverters + ...
                        bd.installed_engine + bd.propellers;

@@ -1,42 +1,31 @@
 {
   "geometry": {
-    "AR": 9.12534818941504,
-    "taper_ratio": 0.8717413972888426,
-    "sweep_quarter_chord_deg": -0.5795345840341233,
+    "AR": 9.678300662307148,
+    "taper_ratio": 0.4,
+    "sweep_quarter_chord_deg": 0.47523483622226015,
     "thickness_ratio_root": 0.1,
     "thickness_ratio_tip": 0.1,
-    "twist_deg": 0,
-    "incidence_deg": 0,
-    "dihedral_deg": 0,
-    "v_tail": {
-      "_comment": "Measured OpenVSP tail. Volume coefficients are derived geometry outputs, not stability targets.",
-      "horizontal_volume_coefficient": 0.279430803454856,
-      "vertical_volume_coefficient": 0.030669312873687776,
-      "arm_ft": 29.006622,
-      "AR": 3.6,
-      "taper_ratio": 0.25,
-      "thickness_ratio": 0.1,
-      "sweep_quarter_chord_deg": 20.0,
-      "dihedral_deg": 45.0
-    },
+    "twist_deg": -3.0,
+    "incidence_deg": 0.0,
+    "dihedral_deg": 5.0,
     "fuselage": {
       "width_ft": 8.0,
-      "height_ft": 10.0,
-      "nose_length_ft": 12.5,
-      "constant_length_ft": 25,
-      "tailcone_length_ft": 12.5,
+      "height_ft": 8.5,
+      "nose_length_ft": 13.75,
+      "constant_length_ft": 15.950000000000003,
+      "tailcone_length_ft": 25.299999999999997,
       "tailcone_end_width_ft": 0,
       "tailcone_end_height_ft": 0,
       "total_length_ft": 55.0
     },
     "wingtip_float": {
-      "width_ft": 1,
-      "height_ft": 1,
-      "length_ft": 10,
-      "fuselage_offset_ft": 24
+      "width_ft": 3.0,
+      "height_ft": 3.0,
+      "length_ft": 9.0,
+      "fuselage_offset_ft": 27.0
     },
     "nacelle": {
-      "diameter_ft": 1.1757575765030306,
+      "diameter_ft": 0.9549452202692834,
       "length_over_engine_length": 1.0
     },
     "landing_gear": {
@@ -44,87 +33,132 @@
       "l_m_over_l_d": 0.15
     },
     "openvsp_reference": {
-      "source_file": "concept3v4codr.vsp3",
-      "source_sha256": "fe0ee0618d38d5560a2b8f1bb67864261f56ddabb21ee5340bf831664ee71e21",
+      "source_file": "PSC.vsp3",
+      "source_sha256": "d427c2aa94a0201fc91dcf5ea914140f0aba2279db45f5d897e73ce73c448396",
       "length_unit": "ft",
-      "wing_area_ft2": 462.9960317460318,
-      "wing_span_ft": 65.0,
-      "wing_mac_ft": 7.134164566476545,
+      "wing_area_ft2": 420.0,
+      "wing_span_ft": 64.0,
+      "wing_projected_span_ft": 63.756460677871715,
+      "wing_mac_ft": 6.963188847357309,
+      "wing_root_chord_ft": 9.375,
+      "wing_tip_chord_ft": 3.75,
       "wing_offset_y_ft": 0.0,
-      "tail_area_ft2": 45.0,
-      "tail_dihedral_deg": 45.0,
-      "wing_wet_ft2": 829.950238,
-      "tail_wet_ft2": 87.776778,
-      "fuselage_wet_ft2": 1399.874603,
-      "nacelle_wet_ft2": 131.315002,
-      "float_wet_each_ft2": 44.173764,
-      "float_strut_wet_ft2": 24.467492,
-      "float_strut_area_ft2": 33.53817,
-      "nacelle_length_ft": 8.818181823772727,
-      "propeller_diameter_ft": 3.0,
+      "wing_ac_x_ft": 20.457071682658672,
+      "wing_wet_ft2": 833.750194,
+      "horizontal_tail_wet_ft2": 166.670728,
+      "vertical_tail_wet_ft2": 107.880636,
+      "fuselage_wet_ft2": 1049.681172,
+      "nacelle_wet_ft2": 72.650498,
+      "float_wet_each_ft2": 62.478149,
+      "float_strut_wet_ft2": 43.333314,
+      "float_strut_area_ft2": 19.599999999999998,
+      "nacelle_length_ft": 6.347694411635482,
+      "nacelle_lengths_by_pair_ft": [
+        7.356198355383883,
+        6.426502638926774,
+        6.048159288162057,
+        5.559917364069214
+      ],
+      "nacelle_diameters_by_pair_ft": [
+        0.9808264473845177,
+        0.9151006993941037,
+        0.9607184428849478,
+        0.9631352914135647
+      ],
+      "propeller_diameter_ft": 5.0,
       "propeller_blades": 3,
       "propeller_positions_ft": [
         [
-          15.25,
-          -8.0,
-          4.5
+          15.76926223426433,
+          -6.0,
+          5.399909308207392
         ],
         [
-          15.25,
-          8.0,
-          4.5
+          15.76926223426433,
+          6.0,
+          5.399909308207392
         ],
         [
-          15.0,
-          -13.0,
-          4.5
+          16.031301130679537,
+          -12.666,
+          5.8373526258370125
         ],
         [
-          15.0,
-          13.0,
-          4.5
+          16.031301130679537,
+          12.666,
+          5.8373526258370125
         ],
         [
-          15.0,
-          -18.0,
-          4.5
+          16.293340027094743,
+          -19.333,
+          6.274795943466632
         ],
         [
-          15.0,
-          18.0,
-          4.5
+          16.293340027094743,
+          19.333,
+          6.274795943466632
         ],
         [
-          15.0,
-          -23.0,
-          4.5
+          16.55537892350995,
+          -26.0,
+          7.147
         ],
         [
-          15.0,
-          23.0,
-          4.5
+          16.55537892350995,
+          26.0,
+          7.147
         ]
       ],
-      "tail_arm_ft": 29.006622,
-      "wing_ac_x_ft": 19.693377207192906,
-      "tail_ac_x_ft": 48.7,
-      "assumptions": "Wetted areas from supplied CompGeom export for concept3v4codr.vsp3. CompGeom component rows are summed as exported, including repeated surface and symmetry entries. Wing/tail planform geometry and positions are read from the VSP3 model. Fuselage segment breakdown (nose/constant/tailcone) retained from baseline because only total length was directly verified here. Tail arm is based on quarter-MAC x-location estimates, not a CG-based stability analysis. Model units interpreted as feet from OpenVSP CAD length settings.",
-      "nacelle_diameter_ft": 1.1757575765030306,
-      "compgeom_total_wet_ft2": 2577.016474,
-      "compgeom_component_wet_areas_ft2": {
-        "fuselage": 1399.874603,
-        "wing_total_upper_and_lower_surfaces": 829.950238,
-        "pods_total": 131.315002,
-        "propeller_surfaces_total": 15.284832,
-        "hulls_total": 88.347528,
-        "hull_attachments_total": 24.467492,
-        "tail_total": 87.776778
-      },
-      "compgeom_note": "Wetted areas are sums of the repeated component/surface rows in the supplied CompGeom CSV; duplicates were retained where they represent separate surfaces or symmetric instances. Verify component interpretation against the OpenVSP model before using for final drag buildup. Propeller surface area is reported separately and is not included in the prior Cfe airframe drag assumption.",
-      "pods_wet_total_ft2": 131.315002,
-      "hulls_wet_total_ft2": 88.347528,
-      "hull_attachments_wet_total_ft2": 24.467492,
-      "propeller_wet_total_ft2": 15.284832
+      "main_gear_x_ft": 26.5,
+      "nose_gear_x_ft": 9.0,
+      "compgeom_total_wet_ft2": 2497.489495,
+      "gear_wet_ft2": 56.108784,
+      "propeller_wet_total_ft2": 42.457872,
+      "assumptions": "OpenVSP 3.56.0 CompGeom full-model trimmed wetted areas, grouped by component. Gear and propeller wetted areas are recorded separately from the clean airframe Cfe buildup. Float support structural area uses the combined length-times-diameter envelopes. Tail volume coefficients use quarter-MAC x separations. Fuselage segment boundaries use the first and last full-width sections. The sizing span uses the projected span, while wing_span_ft records the nominal OpenVSP total span."
+    },
+    "horizontal_tail": {
+      "area_ft2": 83.7,
+      "span_ft": 18.0,
+      "projected_span_ft": 18.0,
+      "AR": 3.8709677419354835,
+      "root_chord_ft": 6.2,
+      "tip_chord_ft": 3.1,
+      "mac_ft": 4.822222222222223,
+      "taper_ratio": 0.5,
+      "sweep_quarter_chord_deg": 10.305950137330745,
+      "thickness_ratio_root": 0.1,
+      "thickness_ratio_tip": 0.1,
+      "dihedral_deg": 0.0,
+      "twist_deg": 0.0,
+      "quarter_mac_x_ft": 48.59735232528004,
+      "arm_ft": 28.14028064262137,
+      "volume_coefficient": 0.805371798898375,
+      "root_le_station_ft": 46.32,
+      "root_z_ft": 7.751181102362205
+    },
+    "vertical_tail": {
+      "area_ft2": 66.0253704507409,
+      "span_ft": 11.50236220472441,
+      "projected_span_ft": 11.50236220472441,
+      "AR": 2.003840877914952,
+      "root_chord_ft": 8.20125,
+      "tip_chord_ft": 3.27906496062992,
+      "mac_ft": 6.091888619586614,
+      "taper_ratio": 0.3998250218722658,
+      "sweep_quarter_chord_deg": 25.190802399416828,
+      "thickness_ratio_root": 0.1,
+      "thickness_ratio_tip": 0.1,
+      "dihedral_deg": 0.0,
+      "twist_deg": 0.0,
+      "quarter_mac_x_ft": 47.36887104439574,
+      "arm_ft": 26.911799361737067,
+      "volume_coefficient": 0.06635598380606852,
+      "root_le_station_ft": 43,
+      "root_z_ft": 2
+    },
+    "cruciform_tail": {
+      "mount_height_above_fin_root_ft": 5.751181102362205,
+      "height_fraction_of_fin": 0.5
     }
   },
   "aerodynamics": {
@@ -189,7 +223,6 @@
     "W_payload_fixed": 2430,
     "W_payload_expendable": 0,
     "unit_weight_wing_psf": 2.5,
-    "unit_weight_v_tail_psf": 2.0,
     "unit_weight_fuselage_psf": 1.4,
     "unit_weight_wingtip_float_psf": 1.4,
     "landing_gear_fraction": 0.055,
@@ -198,15 +231,18 @@
     "statistical_OEW_coefficient": 0.911,
     "statistical_OEW_exponent": 0.947,
     "fuel_density_lb_per_ft3": 50.15297537934329,
-    "landing_gear_note": "Provisional 0.057 x 1.25 amphibious allowance, replacing omitted gear. Not a measured installation."
+    "landing_gear_note": "Provisional 0.057 x 1.25 amphibious allowance, replacing omitted gear. Not a measured installation.",
+    "unit_weight_horizontal_tail_psf": 2.0,
+    "unit_weight_vertical_tail_psf": 2.0
   },
   "design_range_nmi": 868.9762419184253,
   "sizing": {
     "W_TO_guess_lbf": 12490,
-    "S_ref_guess_ft2": 462.9960317460318,
+    "S_ref_guess_ft2": 420.0,
     "tol_rel": 1e-05,
     "max_iter": 150,
-    "relaxation": 0.3
+    "relaxation": 0.3,
+    "fix_wing_area": true
   },
   "constraints": {
     "wing_loading_range_psf": [
@@ -415,7 +451,7 @@
   },
   "model_assumptions": {
     "range_fix_note": "Distances are statute miles converted to nautical internally. A target input is not achieved range. run_concept3_range reports explicit grid feasibility. Full RFP performance, water resistance, failure endurance, restart and thermal qualification remain open.",
-    "openvsp_update_note": "Geometry references updated from concept3v4codr.vsp3 and ATT39364.csv. Mission performance, drag polar assumptions (CD0_clean/Cfe), propulsion, weight coefficients, and constraints were retained from the prior configuration and have not been re-sized or revalidated. The sizing reference wing area was updated to the new OpenVSP wing area; design-point constraint results and mission range results remain prior analysis values pending rerun."
+    "openvsp_update_note": "PSC geometry and CompGeom areas drive the weight, drag and constraint models. Fixed-wing sizing evaluates power at the OpenVSP wing area. The existing mission and independent electrical ratings supply the feasibility checks."
   },
   "payload_definition": {
     "passengers": 9,
