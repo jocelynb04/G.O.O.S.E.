@@ -1,0 +1,33 @@
+Profile,Pilots,CostComponent,USDPerFlight
+normal_mission,2,Fuel,1412.75364876166
+normal_mission,2,Crew,724.65675595238
+normal_mission,2,Maintenance,691.026785714285
+normal_mission,2,Insurance,69.1026785714285
+normal_mission,2,Depreciation,391.581845238095
+normal_mission,2,Financing,138.205357142857
+normal_mission,2,Landing/navigation/dock fees,150
+normal_mission,2,Oil/other direct,46.0684523809523
+normal_mission,1,Fuel,1412.75364876166
+normal_mission,1,Crew,362.32837797619
+normal_mission,1,Maintenance,691.026785714285
+normal_mission,1,Insurance,69.1026785714285
+normal_mission,1,Depreciation,391.581845238095
+normal_mission,1,Financing,138.205357142857
+normal_mission,1,Landing/navigation/dock fees,150
+normal_mission,1,Oil/other direct,46.0684523809523
+std_mission,2,Fuel,1648.67358485429
+std_mission,2,Crew,873.295892857142
+std_mission,2,Maintenance,832.767857142857
+std_mission,2,Insurance,83.2767857142857
+std_mission,2,Depreciation,471.901785714285
+std_mission,2,Financing,166.553571428571
+std_mission,2,Landing/navigation/dock fees,150
+std_mission,2,Oil/other direct,55.5178571428571
+std_mission,1,Fuel,1648.67358485429
+std_mission,1,Crew,436.647946428571
+std_mission,1,Maintenance,832.767857142857
+std_mission,1,Insurance,83.2767857142857
+std_mission,1,Depreciation,471.901785714285
+std_mission,1,Financing,166.553571428571
+std_mission,1,Landing/navigation/dock fees,150
+std_mission,1,Oil/other direct,55.5178571428571
