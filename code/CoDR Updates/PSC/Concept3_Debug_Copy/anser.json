@@ -196,7 +196,7 @@
     "battery_max_soc": 1.0,
     "battery_charge_power_limit_kw": 200.0,
     "battery_discharge_power_limit_kw": 800.0,
-    "_src_battery_discharge_power_limit": "Increased to 800 to decrease restrictions on takeoff, 800 kW may not be enough to pass the balked landing requirement, but we may be able to justify using turbogenerator power to assist in the event of a balked landing."
+    "_src_battery_discharge_power_limit": "Increased to 800 to decrease restrictions on takeoff, 800 kW may not be enough to pass the balked landing requirement, but we may be able to justify using turbogenerator power to assist in the event of a balked landing.",
     "battery_specific_energy_kwh_per_kg": 0.25,
     "battery_specific_power_kw_per_kg": 1.5,
     "motor_specific_power_kw_per_kg": 5.0,
