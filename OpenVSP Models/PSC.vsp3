@@ -31,14 +31,14 @@
         <CORX Value="2.750000000000000000e+01" ID="XBOOMEKJQBU"/>
         <CORY Value="0.000000000000000000e+00" ID="TKJSFLRWXQW"/>
         <CORZ Value="3.126181125640869141e+00" ID="PCWPHTYEKRJ"/>
-        <PanX Value="-2.102312088012695312e+00" ID="AHZZXYHUHBT"/>
-        <PanY Value="7.752279758453369141e+00" ID="LWNQYVVZHEX"/>
-        <RotationX Value="1.181696492455242087e+01" ID="MXMEBYNMJVA"/>
-        <RotationY Value="-8.949792212877970599e+01" ID="FKJMECWRQTJ"/>
-        <RotationZ Value="-9.291331724210955656e+01" ID="TPWTVNAISIW"/>
+        <PanX Value="0.000000000000000000e+00" ID="AHZZXYHUHBT"/>
+        <PanY Value="0.000000000000000000e+00" ID="LWNQYVVZHEX"/>
+        <RotationX Value="5.493060111672279788e+01" ID="MXMEBYNMJVA"/>
+        <RotationY Value="-2.165134620665087084e+01" ID="FKJMECWRQTJ"/>
+        <RotationZ Value="-4.308680379401598515e+01" ID="TPWTVNAISIW"/>
         <ViewportX Value="1.236000000000000000e+03" ID="CQTIWQWDUIG"/>
         <ViewportY Value="1.422000000000000000e+03" ID="JGDGUFPTLFM"/>
-        <Zoom Value="2.638414688408374786e-02" ID="UNFEVNZXFVD"/>
+        <Zoom Value="7.018233835697174072e-02" ID="UNFEVNZXFVD"/>
       </AdjustView>
       <AdvLinkSettings>
         <AdvLinkDefNameAlias Value="0.000000000000000000e+00" ID="PHMGIBNCSKZ"/>
@@ -2889,25 +2889,25 @@
               </ParasiteDragProps>
               <SS_Control>
                 <Abs_Rel_Flag Value="1.000000000000000000e+00" ID="XFDOXLEZWZC"/>
-                <EndAngle Value="8.297441471549083758e+01" ID="NVYHOMQLNRU"/>
+                <EndAngle Value="8.296842419342833352e+01" ID="NVYHOMQLNRU"/>
                 <EndAngleFlag Value="0.000000000000000000e+00" ID="OZSWRSTWEWX"/>
-                <EtaEnd Value="8.529411764705883137e-01" ID="OIJYXUMEXST"/>
+                <EtaEnd Value="6.800000000000001599e-01" ID="OIJYXUMEXST"/>
                 <EtaFlag Value="0.000000000000000000e+00" ID="HUSYUDKUZMT"/>
-                <EtaStart Value="1.617647058823530326e-01" ID="MLNEEAUJYUB"/>
+                <EtaStart Value="0.000000000000000000e+00" ID="MLNEEAUJYUB"/>
                 <LE_Flag Value="0.000000000000000000e+00" ID="DNWEQJUWYGQ"/>
                 <Length_C_End Value="2.500000000000000000e-01" ID="CZGPGBQVJZY"/>
                 <Length_C_Start Value="2.500000000000000000e-01" ID="DRNMSBCLUWZ"/>
-                <Length_End Value="1.143971342139611602e+00" ID="OYFSFTURUVP"/>
-                <Length_Start Value="2.116075430319933393e+00" ID="HKNAICGJSLG"/>
+                <Length_End Value="1.387027664687716433e+00" ID="OYFSFTURUVP"/>
+                <Length_Start Value="2.343750000000000000e+00" ID="HKNAICGJSLG"/>
                 <SE_Const_Flag Value="1.000000000000000000e+00" ID="RWEHTNMVYOQ"/>
                 <SameAngleFlag Value="1.000000000000000000e+00" ID="CTVAUNPEGJV"/>
-                <StartAngle Value="8.296107571849233864e+01" ID="DHZKXKJNHJY"/>
+                <StartAngle Value="0.000000000000000000e+00" ID="DHZKXKJNHJY"/>
                 <StartAngleFlag Value="0.000000000000000000e+00" ID="XRWLQEUZBZI"/>
                 <Surf_Type Value="2.000000000000000000e+00" ID="OJXCXQGGNHS"/>
                 <Tess_Num Value="1.500000000000000000e+01" ID="KCOWRTAQVZM"/>
                 <Test_Type Value="0.000000000000000000e+00" ID="SHDKTAXTTDE"/>
-                <UEnd Value="6.176470588235294379e-01" ID="YXSQHZUVBAT"/>
-                <UStart Value="3.872549019607843257e-01" ID="ZEIYBQDQLQF"/>
+                <UEnd Value="5.600000000000000533e-01" ID="YXSQHZUVBAT"/>
+                <UStart Value="5.000000000000000278e-02" ID="ZEIYBQDQLQF"/>
               </SS_Control>
               <SubSurface>
                 <CreateBeamElements Value="0.000000000000000000e+00" ID="EOBZBWKQPTZ"/>
@@ -2915,6 +2915,62 @@
                 <IncludedElements Value="-1.000000000000000000e+00" ID="NTXKOTBCDWD"/>
                 <KeepDelShellElements Value="0.000000000000000000e+00" ID="DRYEONYCXAX"/>
                 <MainSurfIndx Value="-1.000000000000000000e+00" ID="FPTIEUMHCWE"/>
+              </SubSurface>
+            </ParmContainer>
+            <SubSurfaceInfo>
+              <Type>3</Type>
+            </SubSurfaceInfo>
+            <FeaPropertyID>YNYOVHRREM</FeaPropertyID>
+            <CapFeaPropertyID/>
+          </SubSurface>
+          <SubSurface>
+            <ParmContainer>
+              <ID>AXOGSCITDB</ID>
+              <Name>SS_CONT_1</Name>
+              <FeaSubSurface>
+                <CapFeaPropertyIndex Value="-1.000000000000000000e+00" ID="WRCHMCIKZKF"/>
+                <DrawFeaPartFlag Value="1.000000000000000000e+00" ID="MBGAHWBUNOS"/>
+                <FeaPropertyIndex Value="-1.000000000000000000e+00" ID="HJOVENNXAOA"/>
+                <Orientation Value="6.000000000000000000e+00" ID="UMKPMJKTCOT"/>
+              </FeaSubSurface>
+              <ParasiteDragProps>
+                <FFBodyEqnType Value="3.000000000000000000e+00" ID="BNWHMTECAER"/>
+                <FFUser Value="1.000000000000000000e+00" ID="DQIUPYRYSWX"/>
+                <FFWingEqnType Value="3.000000000000000000e+00" ID="BSPPBGXCSZE"/>
+                <PercLam Value="0.000000000000000000e+00" ID="CJGDHQFWAPL"/>
+                <Q Value="1.000000000000000000e+00" ID="RFJTTGWZNQK"/>
+                <Roughness Value="-1.000000000000000000e+00" ID="WPDMZPVHYHS"/>
+                <TawTwRatio Value="-1.000000000000000000e+00" ID="IHMVZVDEQSE"/>
+                <TeTwRatio Value="-1.000000000000000000e+00" ID="CDKHLQGQWNB"/>
+              </ParasiteDragProps>
+              <SS_Control>
+                <Abs_Rel_Flag Value="1.000000000000000000e+00" ID="VQNOZPYEJBW"/>
+                <EndAngle Value="0.000000000000000000e+00" ID="PUKVWTBXLKA"/>
+                <EndAngleFlag Value="0.000000000000000000e+00" ID="WGXZDBCEYQI"/>
+                <EtaEnd Value="0.000000000000000000e+00" ID="VDPVGRPCPXN"/>
+                <EtaFlag Value="0.000000000000000000e+00" ID="AUQAOUZSFIY"/>
+                <EtaStart Value="6.800000000000001599e-01" ID="IOFBWXTAZLI"/>
+                <LE_Flag Value="0.000000000000000000e+00" ID="DZPDXIVOYFT"/>
+                <Length_C_End Value="2.500000000000000000e-01" ID="FJNHBMXUMSY"/>
+                <Length_C_Start Value="2.500000000000000000e-01" ID="WILBXOAXPLZ"/>
+                <Length_End Value="9.374999999999998890e-01" ID="KCCPUFUZCNC"/>
+                <Length_Start Value="1.387027664687716433e+00" ID="JFHNLZXVNVF"/>
+                <SE_Const_Flag Value="1.000000000000000000e+00" ID="XTARGDGGOXK"/>
+                <SameAngleFlag Value="1.000000000000000000e+00" ID="CHTZUNHSDWE"/>
+                <StartAngle Value="8.296842419342833352e+01" ID="BODVIUUPSCM"/>
+                <StartAngleFlag Value="0.000000000000000000e+00" ID="GDVGEVIEWPY"/>
+                <Surf_Type Value="2.000000000000000000e+00" ID="HEITSBSUMMP"/>
+                <Tess_Num Value="1.500000000000000000e+01" ID="BGIEDGKJLVG"/>
+                <Test_Type Value="0.000000000000000000e+00" ID="QORCCZBGFYX"/>
+                <UEnd Value="1.000000000000000000e+00" ID="PYSJWUHESWU"/>
+                <UStart Value="5.600000000000000533e-01" ID="HOHZKDQBAEB"/>
+              </SS_Control>
+              <SubSurface>
+                <CreateBeamElements Value="0.000000000000000000e+00" ID="HIKDGZPOXUV"/>
+                <IncludeFlag Value="0.000000000000000000e+00" ID="PBDHNTYQIBE"/>
+                <IncludedElements Value="-1.000000000000000000e+00" ID="SUOKQLYAHPJ"/>
+                <KeepDelShellElements Value="0.000000000000000000e+00" ID="KECSJTTXXLR"/>
+                <MainSurfIndx Value="-1.000000000000000000e+00" ID="XKWNWROTQVW"/>
               </SubSurface>
             </ParmContainer>
             <SubSurfaceInfo>
@@ -3304,7 +3360,7 @@
         </Attach>
         <BBox>
           <X_Len Value="9.000000000000000000e+00" ID="CBSMDSAMNVP"/>
-          <X_Min Value="2.100000000000000000e+01" ID="FOBQAFIWNSD"/>
+          <X_Min Value="1.969565217391304301e+01" ID="FOBQAFIWNSD"/>
           <Y_Len Value="5.700000000000000000e+01" ID="LUMVFALNOSH"/>
           <Y_Min Value="-2.850000000000000000e+01" ID="WUNHVRFNMSV"/>
           <Z_Len Value="3.000000000000000000e+00" ID="DXDGVBADRSD"/>
@@ -3380,8 +3436,8 @@
           <Last_Scale Value="1.000000000000000000e+00" ID="OPFMQFFENOZ"/>
           <Origin Value="0.000000000000000000e+00" ID="YEKGUAXQTIK"/>
           <Scale Value="1.000000000000000000e+00" ID="RFMFXHMOFTT"/>
-          <X_Location Value="2.100000000000000000e+01" ID="YQDLNJVUFYS"/>
-          <X_Rel_Location Value="2.100000000000000000e+01" ID="JWGLENUPHXF"/>
+          <X_Location Value="1.969565217391304301e+01" ID="YQDLNJVUFYS"/>
+          <X_Rel_Location Value="1.969565217391304301e+01" ID="JWGLENUPHXF"/>
           <X_Rel_Rotation Value="0.000000000000000000e+00" ID="ZWHZSORURTH"/>
           <X_Rotation Value="0.000000000000000000e+00" ID="AIBFBKZEJFA"/>
           <Y_Location Value="2.700000000000000000e+01" ID="THATAPLTDMS"/>
@@ -3451,7 +3507,7 @@
         </Attach>
         <BBox>
           <X_Len Value="1.399999999999998579e+00" ID="BSBQUGMTBJY"/>
-          <X_Min Value="2.230000000000000071e+01" ID="TRXKTAZPZDX"/>
+          <X_Min Value="2.121304347826086811e+01" ID="TRXKTAZPZDX"/>
           <Y_Len Value="5.539999999999999858e+01" ID="TEGQANUQJBZ"/>
           <Y_Min Value="-2.769999999999999929e+01" ID="DZCASSIHDUW"/>
           <Z_Len Value="7.000000000000000000e+00" ID="XHIPWWGZMVH"/>
@@ -3527,8 +3583,8 @@
           <Last_Scale Value="1.000000000000000000e+00" ID="PYJQZDQOGGA"/>
           <Origin Value="0.000000000000000000e+00" ID="NXCKMUGPIXO"/>
           <Scale Value="1.000000000000000000e+00" ID="AUAERLNKOON"/>
-          <X_Location Value="2.300000000000000000e+01" ID="KVVVLYARRVY"/>
-          <X_Rel_Location Value="2.300000000000000000e+01" ID="RFJZSAHXINS"/>
+          <X_Location Value="2.191304347826086740e+01" ID="KVVVLYARRVY"/>
+          <X_Rel_Location Value="2.191304347826086740e+01" ID="RFJZSAHXINS"/>
           <X_Rel_Rotation Value="0.000000000000000000e+00" ID="CAUEERGVRVM"/>
           <X_Rotation Value="0.000000000000000000e+00" ID="GRGPABGRONQ"/>
           <Y_Location Value="2.700000000000000000e+01" ID="PECFDOSXEZH"/>
@@ -5793,16 +5849,16 @@
           <V_Attach_Location Value="0.000000000000000000e+00" ID="F193EBA0378"/>
         </Attach>
         <BBox>
-          <X_Len Value="8.818181823772725636e+00" ID="FD575BE806A"/>
+          <X_Len Value="8.126033065947311229e+00" ID="FD575BE806A"/>
           <X_Min Value="1.618130113067953602e+01" ID="0E2ECE35A0F"/>
-          <Y_Len Value="2.650775757650303177e+01" ID="F6B766F093D"/>
-          <Y_Min Value="-1.325387878825151589e+01" ID="91B0EBE0CE8"/>
-          <Z_Len Value="1.175757576503031032e+00" ID="77D7BD12A3B"/>
-          <Z_Min Value="5.249473837585497016e+00" ID="E0D5EA70A9A"/>
+          <Y_Len Value="2.648910503204427869e+01" ID="F6B766F093D"/>
+          <Y_Min Value="-1.324455251602213934e+01" ID="91B0EBE0CE8"/>
+          <Z_Len Value="1.157105032044277948e+00" ID="77D7BD12A3B"/>
+          <Z_Min Value="5.258800109814873558e+00" ID="E0D5EA70A9A"/>
         </BBox>
         <Design>
-          <FineRatio Value="1.500000000000000000e+01" ID="CC84CFEF0A9"/>
-          <Length Value="8.818181823772727412e+00" ID="C4178672F58"/>
+          <FineRatio Value="1.404545454545454675e+01" ID="CC84CFEF0A9"/>
+          <Length Value="8.126033065947313005e+00" ID="C4178672F58"/>
         </Design>
         <EndCap>
           <CapUMaxLength Value="1.000000000000000000e+00" ID="29219050E23"/>
@@ -6827,16 +6883,16 @@
           <V_Attach_Location Value="0.000000000000000000e+00" ID="3AC23A5D83B"/>
         </Attach>
         <BBox>
-          <X_Len Value="8.818181823772725636e+00" ID="6DBA24337C2"/>
+          <X_Len Value="6.842975215008262779e+00" ID="6DBA24337C2"/>
           <X_Min Value="1.644334002709474163e+01" ID="3DBB6DFD7CC"/>
-          <Y_Len Value="3.984235757650303356e+01" ID="C3AC409CFFF"/>
-          <Y_Min Value="-1.992117878825151678e+01" ID="E577B729186"/>
-          <Z_Len Value="1.175757576503031032e+00" ID="A14C8A47ED4"/>
-          <Z_Min Value="5.686917155215116537e+00" ID="6578FC2E6DE"/>
+          <Y_Len Value="3.975357079227568136e+01" ID="C3AC409CFFF"/>
+          <Y_Min Value="-1.987678539613784068e+01" ID="E577B729186"/>
+          <Z_Len Value="1.086970792275680608e+00" ID="A14C8A47ED4"/>
+          <Z_Min Value="5.731310547328791749e+00" ID="6578FC2E6DE"/>
         </BBox>
         <Design>
-          <FineRatio Value="1.500000000000000000e+01" ID="1EF130B94CF"/>
-          <Length Value="8.818181823772727412e+00" ID="EF77B681B19"/>
+          <FineRatio Value="1.259090909090908994e+01" ID="1EF130B94CF"/>
+          <Length Value="6.842975215008263667e+00" ID="EF77B681B19"/>
         </Design>
         <EndCap>
           <CapUMaxLength Value="1.000000000000000000e+00" ID="3C45EFA9671"/>
@@ -7861,16 +7917,16 @@
           <V_Attach_Location Value="0.000000000000000000e+00" ID="8854D0BEE8B"/>
         </Attach>
         <BBox>
-          <X_Len Value="8.818181823772725636e+00" ID="2DD7452864E"/>
+          <X_Len Value="5.559917364069214329e+00" ID="2DD7452864E"/>
           <X_Min Value="1.670537892350994724e+01" ID="033C6109DC5"/>
-          <Y_Len Value="5.317575757650303103e+01" ID="ACD2D526AAE"/>
-          <Y_Min Value="-2.658787878825151552e+01" ID="DBE56DAD4EE"/>
-          <Z_Len Value="1.175757576503031032e+00" ID="8B6C8733985"/>
-          <Z_Min Value="6.559143081540389275e+00" ID="3FB1092FC97"/>
+          <Y_Len Value="5.296313529141356469e+01" ID="ACD2D526AAE"/>
+          <Y_Min Value="-2.648156764570678234e+01" ID="DBE56DAD4EE"/>
+          <Z_Len Value="9.631352914135646870e-01" ID="8B6C8733985"/>
+          <Z_Min Value="6.665454224085122448e+00" ID="3FB1092FC97"/>
         </BBox>
         <Design>
-          <FineRatio Value="1.500000000000000000e+01" ID="6E9B000CBD7"/>
-          <Length Value="8.818181823772727412e+00" ID="8C9E09D7755"/>
+          <FineRatio Value="1.154545454545454497e+01" ID="6E9B000CBD7"/>
+          <Length Value="5.559917364069214329e+00" ID="8C9E09D7755"/>
         </Design>
         <EndCap>
           <CapUMaxLength Value="1.000000000000000000e+00" ID="035C1E31851"/>
@@ -10326,7 +10382,7 @@
           <Z_Location Value="-2.065217391304347672e+00" ID="KBHJLUOEQHN"/>
           <Z_Rel_Location Value="-2.065217391304347672e+00" ID="RFVRYHQLGJF"/>
           <Z_Rel_Rotation Value="1.086956521739121939e-01" ID="GJKJOQWOGJJ"/>
-          <Z_Rotation Value="-0.000000000000000000e+00" ID="STBINWWJDVZ"/>
+          <Z_Rotation Value="0.000000000000000000e+00" ID="STBINWWJDVZ"/>
         </XForm>
       </ParmContainer>
       <GeomBase>
