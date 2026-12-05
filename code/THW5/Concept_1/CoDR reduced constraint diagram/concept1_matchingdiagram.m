@@ -30,15 +30,16 @@ end
 obj.geom.S_ref = S;
 
 names = detail.names(curveIds);
+names(names=="ROC 2000 ft/min at MSL")="Turboprop climb (2,000 ft/min)";
 names(cruise(curveIds)) = "150-KTAS cruise";
 names = replace(names,["Best ROC ","ROC "," at MSL"," at 10,000 ft DA", ...
-    "Water takeoff, 50 ft obstacle in 2000 ft"],["","Climb "," (sea level)"," (10,000 ft)","Water takeoff"]);
-[~,landingIdx] = min(detail.wall_each);
-landingName = extractBefore(detail.names(landingIdx)+",",",");
+    "Water takeoff, 50 ft obstacle in 2000 ft"],["","Turboprop climb "," (sea level)"," (10,000 ft)","Water takeoff"]);
+assert(any(abs(detail.wall_each(strcmp(string({obj.cons.type}),"water_landing"))-landingWall)<1e-8), ...
+    "The water landing condition must set the landing limit.");
 mid = (sweep(1:end-1)+sweep(2:end))/2;
 allowed = mid <= landingWall;
 [fig,active,bounds] = plot_codr_envelope(sweep,curves,names,landingWall, ...
-    landingName+" limit",allowed,designPoint,'Concept 1', ...
+    "Water landing limit",allowed,designPoint,'Concept 1', ...
     'Rated turbine power','Modeled region','on');
 analysis = struct('figure',fig,'active_constraints',active,'active_bounds',bounds, ...
     'design_point',designPoint,'WS_sweep',sweep,'WP_envelope',env,'cruise_ktas',obj.cons(cruise).ktas);
