@@ -42,13 +42,22 @@ function [WP_max, result] = constraint_water_takeoff(WS, obj, con_no)
         upper(fits) = mid(fits);
         lower(~fits) = mid(~fits);
     end
-    WP_max = W ./ upper;
+    % Need the W/P_SL comparison to use the same power bases. The curve and
+    % detailed water run will use the same battery limited shaft output.
+    % Otherwise, a chart could imply 100% of motor hp is available for
+    % electric takeoff
+    prop = obj.prop;
+    accessoryKW = obj.mission_assumptions.accessory_kw;
+
+    batteryBusKW = prop.battery_discharge_bus_limit_kw();
+    availableHP = prop.available_shaft_hp(batteryBusKW, accessoryKW);
+
+    %Express the physical power requirement on the diagram's P_SL basis.
+
+    availabilityFraction = availableHP / prop.P_SL;
+    WP_max = (W./upper).*availabilityFraction;
 
     if nargout > 1
-        prop = obj.prop;
-        accessoryKW = obj.mission_assumptions.accessory_kw;
-        availableHP = min(prop.motor_rating_hp(true), ...
-            max(0, prop.battery_max_discharge_bus_kw-accessoryKW) / prop.motor_bus_kw(1));
         [distance, seconds, netForce] = run_at_power(availableHP, speedFraction, ...
             speed, liftOffSpeed, resistance, mass, momentumFactor, powerFactor);
         result = struct('distance_ft',distance,'time_sec',seconds, ...

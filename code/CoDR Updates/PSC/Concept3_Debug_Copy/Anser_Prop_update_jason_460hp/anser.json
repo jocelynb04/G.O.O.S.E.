@@ -179,10 +179,12 @@
     "architecture": "series_hybrid",
     "n_motors": 8,
     "n_generators": 2,
-    "P_SL_hp": 900,
-    "BSFC_lb_per_hp_hr": 0.4,
+    "P_SL_hp": 1062.09,
+    "_note_P_SL_hp": "The published motor continuous capacity is 1,180 hp total with eight 110 kW motors. Assuming a 10% installation derating, the credited installed motor continuous capacity becomes 1062.09 hp. This is based off of the E800 manufacturer's specifications.",
+    "BSFC_lb_per_hp_hr": 0.5,
     "generator_continuous_fraction": 1.0,
-    "motor_continuous_fraction": 0.85,
+    "motor_continuous_fraction": 1,
+    "_note_motor_continuous_fraction": "The credited E800 rating from the manufacturer is already continuous, so this doesn't need to be incorporated.",
     "generator_lapse_exponent": 0.7,
     "generator_efficiency": 0.95,
     "rectifier_efficiency": 0.98,
@@ -224,8 +226,9 @@
       "dry_mass_kg_each": 28.3,
       "published_continuous_shaft_power_kw_each": 110,
       "published_continuous_speed_rpm": 2000,
+      "installation_power_factor": 0.90,
       "source_url": "https://evolito.aero/products/e800/",
-      "notes": "Complete dry unit includes inverter and propeller bearing. Propellers are carried separately. P_SL_hp and motor_continuous_fraction define the preliminary aircraft power caps."
+      "notes": "Published continuous shaft rating at 2000 rpm. A provisional 0.90 installation factor is applied. No additional transient motor power is credited. Actual aircraft shaft power is limited separately by electrical supply. Dry unit includes the inverter and the propeller bearing."
     }
   },
   "weights": {
@@ -387,10 +390,11 @@
           "alt_ft": 4000
         },
         {
-          "type": "loiter",
+          "type": "reserve_cruise",
           "name": "45-minute IFR reserve",
           "alt_ft": 4000,
-          "ktas": 110,
+          "ktas": 150,
+          "_note_ktas": "Part 91 for aircraft operation specifies the reserve segment has to be at NORMAL CRUISE SPEED",
           "time_min": 45
         },
         {
@@ -499,7 +503,7 @@
     "taxi_min": 5,
     "taxi_hp": 85,
     "takeoff_min": 2,
-    "takeoff_hp": 850,
+    "takeoff_power_fraction_of_available": 1.0,
     "landing_min": 0.5,
     "landing_hp": 85,
     "climb_ktas": 110,

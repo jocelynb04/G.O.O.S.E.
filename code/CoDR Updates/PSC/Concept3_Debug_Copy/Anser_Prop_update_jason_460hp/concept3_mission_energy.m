@@ -48,7 +48,11 @@ for k=1:numel(profile.segments)
  roc=0;v=A.climb_ktas;
  switch kind
   case 'taxi',duration=A.taxi_min;hp=A.taxi_hp;v=0;
-  case 'takeoff',duration=A.takeoff_min;hp=A.takeoff_hp;v=0;
+  case 'takeoff'
+      duration=A.takeoff_min;
+      v = 0;
+      availableHP = p.available_shaft_hp(p.battery_discharge_bus_limit_kw(), A.accessory_kw);
+      hp= A.takeoff_power_fraction_of_available * availableHP;
   case 'landing',duration=A.landing_min;hp=A.landing_hp;v=0;
   case 'climb'
    h0=0;if k>1,h0=profile.segments(k-1).alt_ft;end
@@ -148,8 +152,8 @@ for k=1:numel(profile.segments)
     % is counted by the subsequent generator fuel-flow calculation.
     gen = gen + charge;
   end
-  batteryMass=p.battery_mass_lb()/2.20462262;
-  busLimit=min(p.battery_max_discharge_bus_kw,batteryMass*p.battery_specific_power_kw_per_kg*p.eta_battery_discharge);
+  busLimit = p.battery_discharge_bus_limit_kw();
+  % Above keeps the mission and performance screens consistent
   if discharge>busLimit+1e-7,reasons(end+1)=kind+": battery power";end %#ok<AGROW>
   if gen>0 && soc<=p.battery_min_soc+1e-10 && discharge>0
    reasons(end+1)=kind+": generator sustained-power shortfall"; %#ok<AGROW>

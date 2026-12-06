@@ -40,4 +40,13 @@ function [WP_max, TOP23] = constraint_takeoff(WS, obj, con_no)
 
     WP_max = TOP23 * state.sigma * CLmax_TO ./ WS;
 
+    % Makes the runway screen refer to actual electric departure capability
+    % while retaining P_SL as the diagram's ref power. Electric departure
+    batteryBusKW = obj.prop.battery_discharge_bus_limit_kw();
+
+    availableHP = obj.prop.available_shaft_hp(batteryBusKW, obj.mission_assumptions.accessory_kw);
+
+    WP_max = WP_max.*(availableHP / obj.prop.P_SL);
+
+
 end

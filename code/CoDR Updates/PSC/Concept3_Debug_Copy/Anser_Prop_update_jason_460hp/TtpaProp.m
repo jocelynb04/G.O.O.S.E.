@@ -146,9 +146,24 @@ classdef TtpaProp < PropulsionBase2
             obj.turboshaft_specific_power_kw_per_kg = P.turboshaft_specific_power_kw_per_kg;
             obj.propeller_mass_kg_each              = P.propeller_mass_kg_each;
             if isfield(P,'motor_drive')
-                unitMass = P.motor_drive.dry_mass_kg_each;
+                drive = P.motor_drive;
+                unitMass = drive.dry_mass_kg_each;
                 validateattributes(unitMass,{'numeric'},{'scalar','real','finite','positive'});
                 obj.motor_drive_dry_mass_kg_each = unitMass;
+
+                unitKW = drive.published_continuous_shaft_power_kw_each;
+                factor = drive.installation_power_factor;
+                validateattributes(unitKW, {'numeric'}, {'scalar', 'real', 'finite', 'positive'});
+                validateattributes(factor, {'numeric'}, {'scalar', 'real', 'finite', '>', 0, '<=', 1});
+
+                obj.motor_continuous_hp_total = obj.n_motors * unitKW * factor / 0.74569987;
+                % Use credited continuous rating as the aircraft motor
+                % ceiling. No additional transient motor output is assumed.
+                obj.P_SL = obj.motor_continuous_hp_total;
+                obj.motor_continuous_fraction = 1.0;
+                obj.motor_peak_duration_min = 0;
+                % Setting this to zero just avoids implying that another
+                % transient rating has been established
             end
             
             obj.eta_p_cruise                 = P.eta_p_cruise;
@@ -221,6 +236,27 @@ classdef TtpaProp < PropulsionBase2
             hp_to_kw = 0.74569987;
             bus_kw = shaft_power_hp * hp_to_kw / (obj.eta_motor * obj.eta_inverter);
         end
+
+        function busKW = battery_discharge_bus_limit_kw(obj)
+            batteryMassKG = obj.battery_mass_lb() / 2.20462262;
+
+            powerBasedLimitKW = batteryMassKG * obj.battery_specific_power_kw_per_kg * obj.eta_battery_discharge;
+
+            busKW = min(obj.battery_max_discharge_bus_kw, powerBasedLimitKW);
+        end
+
+        function hp = available_shaft_hp(obj, sourceBusKW, accessoryKW)
+            propulsionBusKW = max(0, sourceBusKW - accessoryKW);
+
+            supplyLimitedHP = propulsionBusKW / obj.motor_bus_kw(1);
+
+            hp = min(obj.motor_rating_hp(false), supplyLimitedHP);
+        end
+        % The two functions above separate motor mechanical capacity,
+        % electrical supply at the DC bus, and the propulsion output after
+        % accessories and motor losses. The current model treats the 800 kw
+        % rating as bus output and accounts for battery discharge losses
+        % when it updates the stored energy.
         
         %% Installed Mass Breakdown (Series Hybrid Components)
         function masses = installed_mass_breakdown(obj)
@@ -335,31 +371,16 @@ classdef TtpaProp < PropulsionBase2
         end
 
         function hp = motor_rating_hp(obj, peak)
-            % Centralize motor ratings so the mission and constraint models
-            % use the same distinction between short-duration and sustained
-            % power
-            if peak
-                % P_SL is the total installed motor peak shaft power
-                % rating. Peak power is intended for demanding mission
-                % phases like takeoff and go-around. 
+            if isfinite(obj.motor_continuous_hp_total)
+                % Hardware-specific continuous ceiling.
+                % This study credits no additional transient output.
+                hp = min(obj.P_SL, obj.motor_continuous_hp_total);
+            elseif peak
+                % Legacy behavior for configurations without a hardware
+                % rating.
                 hp = obj.P_SL;
-
             else
-                % Preserving the existing continuous power assumption as a
-                % fallback, this isn't the most high-fidelity model but it
-                % will do for a rudimentary model. This will work until we
-                % select our final components and get component-specific
-                % continuous rating.
                 hp = obj.P_SL * obj.motor_continuous_fraction;
-
-                if isfinite(obj.motor_continuous_hp_total)
-                    % Apply an absolute continuous power limit from the
-                    % selected motor installation. This will prevent
-                    % increasing P_SL from silently increasing a fixed
-                    % installation's sustained output. 
-                    % Taking the smaller value will enforce both liimits.
-                    hp = min(hp, obj.motor_continuous_hp_total);
-                end
             end
         end
 

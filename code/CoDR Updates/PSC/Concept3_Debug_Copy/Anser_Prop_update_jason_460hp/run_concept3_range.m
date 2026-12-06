@@ -12,7 +12,7 @@ arguments
  options.GeneratorEachHp (1,1) double {mustBeNonnegative} = 0
  options.BatteryDischargeKW (1,1) double {mustBeNonnegative} = 0
 
- options.BSFC (1,1) double {mustBePositive} = 0.4
+ options.BSFC (1,1) double {mustBePositive} = NaN
  options.PackSpecificEnergy (1,1) double {mustBePositive} = 0.25
  options.CD0 (1,1) double {mustBePositive} = 0.0314145
  options.ChargeTargetSOC (1,1) double = NaN
@@ -27,7 +27,10 @@ obj=ttpa_disciplines();J=jsondecode(fileread(fullfile(here,'anser.json')));
 if options.MotorRatingHp>0,obj.prop.P_SL=options.MotorRatingHp;end
 if options.GeneratorEachHp>0,obj.prop.generator_engine_shaft_power_sl_hp_each=options.GeneratorEachHp;end
 if options.BatteryDischargeKW>0,obj.prop.battery_max_discharge_bus_kw=options.BatteryDischargeKW;end
-obj.prop.BSFC = options.BSFC;
+if ~isnan(options.BSFC)
+    validateattributes(options.BSFC, {'numeric'}, {'scalar', 'real', 'finite', 'positive'});
+    obj.prop.BSFC = options.BSFC;
+end
 obj.prop.battery_specific_energy_kwh_per_kg = options.PackSpecificEnergy;
 if ~isnan(options.AlternateNM)
     obj.miss = psc_reserve_profile(obj.miss, options.AlternateNM, 150);

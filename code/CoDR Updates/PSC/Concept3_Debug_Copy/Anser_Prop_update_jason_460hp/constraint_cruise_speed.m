@@ -64,17 +64,24 @@ function [WP_max, extra] = constraint_cruise_speed(WS, obj, con_no)
     con   = get_con(con_no, obj.cons);
     state = get_state(con.alt);
 
+    prop = obj.prop;
+
+    generatorKW = prop.generator_available_bus_kw(con.alt, double(con.oei));
+
+    batteryKW = 0;
     if con.battery_boost
-        prop = obj.prop;
-        generatorKW = prop.generator_available_bus_kw(con.alt, double(con.oei));
-        batteryKW = prop.battery_max_discharge_bus_kw;
-        propulsionKW = max(0, generatorKW + batteryKW - obj.mission_assumptions.accessory_kw);
-        peakHP = prop.motor_rating_hp(true);
-        availableHP = min(peakHP, propulsionKW / prop.motor_bus_kw(1));
-        kP = con.power_setting * availableHP / prop.P_SL;
-    else
-        kP = obj.prop.power_ratio(state, con);
+        batteryKW = prop.battery_discharge_bus_limit_kw();
     end
+
+    %Here power_setting means a fraction of available source bus output
+    sourceBusKW = con.power_setting* (generatorKW + batteryKW);
+
+    availableHP = prop.available_shaft_hp(sourceBusKW, obj.mission_assumptions.accessory_kw);
+
+    kP = availableHP / prop.P_SL;
+    % Preserve the distinction between generator-only and battery assisted
+    % conditions, subtracts accessories before converting bus power to
+    % shaft output, and caps both cases at the E800 continuous rating.
 
     % get_con returns "" when the condition carries no method key. Test with
     % strlength, not isempty: an empty STRING SCALAR is not empty to isempty.
