@@ -1,0 +1,515 @@
+{
+  "geometry": {
+    "AR": 9.678300662307148,
+    "taper_ratio": 0.4,
+    "sweep_quarter_chord_deg": 0.47523483622226015,
+    "thickness_ratio_root": 0.1,
+    "thickness_ratio_tip": 0.1,
+    "twist_deg": -3.0,
+    "incidence_deg": 0.0,
+    "dihedral_deg": 5.0,
+    "fuselage": {
+      "width_ft": 8.0,
+      "height_ft": 8.5,
+      "nose_length_ft": 13.75,
+      "constant_length_ft": 15.950000000000003,
+      "tailcone_length_ft": 25.299999999999997,
+      "tailcone_end_width_ft": 0,
+      "tailcone_end_height_ft": 0,
+      "total_length_ft": 55.0
+    },
+    "wingtip_float": {
+      "width_ft": 3.0,
+      "height_ft": 3.0,
+      "length_ft": 9.0,
+      "fuselage_offset_ft": 27.0
+    },
+    "nacelle": {
+      "diameter_ft": 0.9549452202692834,
+      "length_over_engine_length": 1.0
+    },
+    "landing_gear": {
+      "l_n_over_l_d": 0.9,
+      "l_m_over_l_d": 0.15
+    },
+    "openvsp_reference": {
+      "source_file": "PSCUpdate.vsp3",
+      "source_sha256": "d427c2aa94a0201fc91dcf5ea914140f0aba2279db45f5d897e73ce73c448396",
+      "length_unit": "ft",
+      "wing_area_ft2": 420.0,
+      "wing_span_ft": 64.0,
+      "wing_projected_span_ft": 63.756460677871715,
+      "wing_mac_ft": 6.963188847357309,
+      "wing_root_chord_ft": 9.375,
+      "wing_tip_chord_ft": 3.75,
+      "wing_offset_y_ft": 0.0,
+      "wing_ac_x_ft": 20.457071682658672,
+      "wing_wet_ft2": 833.750194,
+      "horizontal_tail_wet_ft2": 166.670728,
+      "vertical_tail_wet_ft2": 107.880636,
+      "fuselage_wet_ft2": 1049.681172,
+      "nacelle_wet_ft2": 72.650498,
+      "float_wet_each_ft2": 62.478149,
+      "float_strut_wet_ft2": 43.333314,
+      "float_strut_area_ft2": 19.599999999999998,
+      "nacelle_length_ft": 6.347694411635482,
+      "nacelle_lengths_by_pair_ft": [
+        7.356198355383883,
+        6.426502638926774,
+        6.048159288162057,
+        5.559917364069214
+      ],
+      "nacelle_diameters_by_pair_ft": [
+        0.9808264473845177,
+        0.9151006993941037,
+        0.9607184428849478,
+        0.9631352914135647
+      ],
+      "propeller_diameter_ft": 5.0,
+      "propeller_blades": 3,
+      "propeller_positions_ft": [
+        [
+          15.76926223426433,
+          -6.0,
+          5.399909308207392
+        ],
+        [
+          15.76926223426433,
+          6.0,
+          5.399909308207392
+        ],
+        [
+          16.031301130679537,
+          -12.666,
+          5.8373526258370125
+        ],
+        [
+          16.031301130679537,
+          12.666,
+          5.8373526258370125
+        ],
+        [
+          16.293340027094743,
+          -19.333,
+          6.274795943466632
+        ],
+        [
+          16.293340027094743,
+          19.333,
+          6.274795943466632
+        ],
+        [
+          16.55537892350995,
+          -26.0,
+          7.147
+        ],
+        [
+          16.55537892350995,
+          26.0,
+          7.147
+        ]
+      ],
+      "main_gear_x_ft": 26.5,
+      "nose_gear_x_ft": 9.0,
+      "compgeom_total_wet_ft2": 2497.489495,
+      "gear_wet_ft2": 56.108784,
+      "propeller_wet_total_ft2": 42.457872,
+      "assumptions": "OpenVSP 3.56.0 CompGeom full-model trimmed wetted areas, grouped by component. Gear and propeller wetted areas are recorded separately from the clean airframe Cfe buildup. Float support structural area uses the combined length-times-diameter envelopes. Tail volume coefficients use quarter-MAC x separations. Fuselage segment boundaries use the first and last full-width sections. The sizing span uses the projected span, while wing_span_ft records the nominal OpenVSP total span."
+    },
+    "horizontal_tail": {
+      "area_ft2": 83.7,
+      "span_ft": 18.0,
+      "projected_span_ft": 18.0,
+      "AR": 3.8709677419354835,
+      "root_chord_ft": 6.2,
+      "tip_chord_ft": 3.1,
+      "mac_ft": 4.822222222222223,
+      "taper_ratio": 0.5,
+      "sweep_quarter_chord_deg": 10.305950137330745,
+      "thickness_ratio_root": 0.1,
+      "thickness_ratio_tip": 0.1,
+      "dihedral_deg": 0.0,
+      "twist_deg": 0.0,
+      "quarter_mac_x_ft": 48.59735232528004,
+      "arm_ft": 28.14028064262137,
+      "volume_coefficient": 0.805371798898375,
+      "root_le_station_ft": 46.32,
+      "root_z_ft": 7.751181102362205
+    },
+    "vertical_tail": {
+      "area_ft2": 66.0253704507409,
+      "span_ft": 11.50236220472441,
+      "projected_span_ft": 11.50236220472441,
+      "AR": 2.003840877914952,
+      "root_chord_ft": 8.20125,
+      "tip_chord_ft": 3.27906496062992,
+      "mac_ft": 6.091888619586614,
+      "taper_ratio": 0.3998250218722658,
+      "sweep_quarter_chord_deg": 25.190802399416828,
+      "thickness_ratio_root": 0.1,
+      "thickness_ratio_tip": 0.1,
+      "dihedral_deg": 0.0,
+      "twist_deg": 0.0,
+      "quarter_mac_x_ft": 47.36887104439574,
+      "arm_ft": 26.911799361737067,
+      "volume_coefficient": 0.06635598380606852,
+      "root_le_station_ft": 43,
+      "root_z_ft": 2
+    },
+    "cruciform_tail": {
+      "mount_height_above_fin_root_ft": 5.751181102362205,
+      "height_fraction_of_fin": 0.5
+    }
+  },
+  "aerodynamics": {
+    "CD0_clean": 0.038,
+    "Cfe": 0.0055,
+    "CLmax_clean": 1.6,
+    "CLmax_takeoff": 2.0,
+    "CLmax_landing": 2.3,
+    "CL_stall_margin": 0.2,
+    "delta_CD0_flaps_takeoff": 0.015,
+    "delta_CD0_flaps_landing": 0.065,
+    "delta_CD0_gear_down": 0.02,
+    "delta_CD0_propeller_stopped": 0.005,
+    "delta_e_flaps_takeoff": -0.05,
+    "delta_e_flaps_landing": -0.1
+  },
+  "propulsion": {
+    "architecture": "series_hybrid",
+    "n_motors": 8,
+    "n_generators": 2,
+    "P_SL_hp": 900,
+    "BSFC_lb_per_hp_hr": 0.4,
+    "generator_continuous_fraction": 1.0,
+    "motor_continuous_fraction": 0.85,
+    "generator_lapse_exponent": 0.7,
+    "generator_efficiency": 0.95,
+    "rectifier_efficiency": 0.98,
+    "inverter_efficiency": 0.98,
+    "motor_efficiency": 0.95,
+    "battery_discharge_efficiency": 0.95,
+    "battery_charge_efficiency": 0.93,
+    "battery_capacity_kwh": 150.0,
+    "battery_initial_soc": 0.9,
+    "battery_min_soc": 0.2,
+    "battery_max_soc": 1.0,
+    "battery_charge_power_limit_kw": 200.0,
+    "battery_discharge_power_limit_kw": 800.0,
+    "_src_battery_discharge_power_limit": "Preliminary 800 kW bus rating. Requires battery, contactor, wiring, protection, and thermal verification.",
+    "battery_specific_energy_kwh_per_kg": 0.25,
+    "battery_specific_power_kw_per_kg": 1.5,
+    "motor_specific_power_kw_per_kg": 5.0,
+    "inverter_specific_power_kw_per_kg": 12.0,
+    "generator_specific_power_kw_per_kg": 4.0,
+    "turboshaft_specific_power_kw_per_kg": 3.5,
+    "propeller_mass_kg_each": 15.0,
+    "eta_p_cruise": 0.85,
+    "eta_p_loiter": 0.72,
+    "eta_p_climb": 0.75,
+    "P_TO_over_P_max_continuous": 1.0,
+    "engine_scaling_class": "turboshaft_provisional",
+    "engine_weight_coefficient": 425,
+    "engine_weight_exponent": 0.8,
+    "engine_length_coefficient": 5.25,
+    "engine_length_exponent": 0.4,
+    "bhp_range_of_validity": [
+      500,
+      1100
+    ],
+    "generator_engine_shaft_power_sl_hp_each": 460,
+    "generator_rating_note": "Two turboshafts are sized at 460 shp each at sea level. See README.md for hardware references and model assumptions.",
+    "motor_drive": {
+      "reference_model": "Evolito E800",
+      "dry_mass_kg_each": 28.3,
+      "published_continuous_shaft_power_kw_each": 110,
+      "published_continuous_speed_rpm": 2000,
+      "source_url": "https://evolito.aero/products/e800/",
+      "notes": "Complete dry unit includes inverter and propeller bearing. Propellers are carried separately. P_SL_hp and motor_continuous_fraction define the preliminary aircraft power caps."
+    }
+  },
+  "weights": {
+    "W_payload_fixed": 2430,
+    "W_payload_expendable": 0,
+    "unit_weight_wing_psf": 2.5,
+    "unit_weight_fuselage_psf": 1.4,
+    "unit_weight_wingtip_float_psf": 1.4,
+    "landing_gear_fraction": 0.055,
+    "installed_engine_factor": 1.4,
+    "all_else_empty_fraction": 0.08,
+    "statistical_OEW_coefficient": 0.911,
+    "statistical_OEW_exponent": 0.947,
+    "fuel_density_lb_per_ft3": 50.15297537934329,
+    "landing_gear_note": "Provisional 0.057 x 1.25 amphibious allowance, replacing omitted gear. Not a measured installation.",
+    "unit_weight_horizontal_tail_psf": 2.0,
+    "unit_weight_vertical_tail_psf": 2.0
+  },
+  "design_range_nmi": 868.9762419184253,
+  "sizing": {
+    "W_TO_guess_lbf": 11834,
+    "S_ref_guess_ft2": 420.0,
+    "tol_rel": 1e-05,
+    "max_iter": 150,
+    "relaxation": 0.3,
+    "fix_wing_area": true
+  },
+  "constraints": {
+    "wing_loading_range_psf": [
+      20,
+      55
+    ],
+    "wing_loading_points": 500,
+    "design_point": {
+      "wing_loading_psf": 32.48028673835125,
+      "power_loading_lb_per_hp": 10.452133794694348
+    },
+    "water_takeoff": {
+      "hump_speed_fraction": 0.40,
+      "hump_resistance_weight_fraction": 0.25,
+      "liftoff_stall_speed_factor": 1.10,
+      "disk_power_fraction": 0.75
+    },
+    "conditions": [
+      {
+        "name": "Water takeoff (preliminary hull profile)",
+        "type": "water_takeoff",
+        "altitude_ft": 0,
+        "distance_ft": 2000,
+        "config": "takeoff_flaps_gear_up",
+        "beta": 1.0
+      },
+      {
+        "name": "Runway takeoff ground roll",
+        "type": "takeoff",
+        "altitude_ft": 0,
+        "distance_ft": 2000,
+        "config": "takeoff_flaps_gear_down",
+        "beta": 1.0
+      },
+      {
+        "name": "Water landing",
+        "type": "landing",
+        "altitude_ft": 0,
+        "distance_ft": 2000,
+        "config": "landing_flaps_gear_down",
+        "beta": 0.975
+      },
+      {
+        "name": "Initial climb AEO demonstration",
+        "type": "climb_gradient",
+        "altitude_ft": 0,
+        "G": 0.0524078,
+        "config": "takeoff_flaps_gear_up",
+        "oei": false,
+        "max_continuous": true,
+        "power_setting": 1.0,
+        "beta": 1.0
+      },
+      {
+        "name": "5000-ft climb AEO demo (REPLACES OEI)",
+        "type": "climb_gradient",
+        "altitude_ft": 5000,
+        "G": 0.015,
+        "config": "clean",
+        "oei": false,
+        "propeller_stopped": false,
+        "max_continuous": true,
+        "power_setting": 1.0,
+        "beta": 0.975
+      },
+      {
+        "name": "Balked landing AEO demonstration",
+        "type": "climb_gradient",
+        "altitude_ft": 0,
+        "G": 0.03,
+        "config": "landing_flaps_gear_down",
+        "oei": false,
+        "max_continuous": false,
+        "power_setting": 1.0,
+        "beta": 0.975
+      },
+      {
+        "name": "RFP 180-KTAS capability screen",
+        "type": "cruise_speed",
+        "altitude_ft": 10000,
+        "ktas": 180,
+        "power_index": 1.4,
+        "power_setting": 1.0,
+        "battery_boost": true,
+        "method": "drag_based"
+      }
+    ]
+  },
+  "missions": {
+    "std_mission": {
+      "reserve_fuel_fraction": 0.0,
+      "segments": [
+        {
+          "type": "taxi",
+          "name": "Electric departure taxi",
+          "alt_ft": 0
+        },
+        {
+          "type": "takeoff",
+          "name": "Electric water takeoff",
+          "alt_ft": 0
+        },
+        {
+          "type": "climb",
+          "name": "En-route climb",
+          "alt_ft": 10000
+        },
+        {
+          "type": "cruise",
+          "name": "Full payload range cruise",
+          "alt_ft": 10000,
+          "ktas": 150,
+          "distance_nm": 868.9762419184253
+        },
+        {
+          "type": "descent",
+          "name": "Descent to electric approach",
+          "alt_ft": 1500
+        },
+        {
+          "type": "approach",
+          "name": "Electric approach",
+          "alt_ft": 0
+        },
+        {
+          "type": "balked_landing",
+          "name": "Electric balked landing at reserve entry",
+          "alt_ft": 1500
+        },
+        {
+          "type": "climb",
+          "name": "Reserve climb",
+          "alt_ft": 4000
+        },
+        {
+          "type": "loiter",
+          "name": "45-minute IFR reserve",
+          "alt_ft": 4000,
+          "ktas": 110,
+          "time_min": 45
+        },
+        {
+          "type": "descent",
+          "name": "Reserve descent",
+          "alt_ft": 1500
+        },
+        {
+          "type": "approach",
+          "name": "Electric final approach",
+          "alt_ft": 0
+        },
+        {
+          "type": "landing",
+          "name": "Electric water landing",
+          "alt_ft": 0
+        },
+        {
+          "type": "taxi",
+          "name": "Electric arrival taxi",
+          "alt_ft": 0
+        }
+      ],
+      "method": "L2",
+      "cruise_segments": 12,
+      "climb_segments": 4,
+      "ground_segment_method": "explicit_series_energy",
+      "credit_climb_distance": false
+    },
+    "normal_mission": {
+      "reserve_fuel_fraction": 0.0,
+      "segments": [
+        {
+          "type": "taxi",
+          "name": "Electric departure taxi",
+          "alt_ft": 0
+        },
+        {
+          "type": "takeoff",
+          "name": "Electric water takeoff",
+          "alt_ft": 0
+        },
+        {
+          "type": "climb",
+          "name": "En-route climb",
+          "alt_ft": 10000
+        },
+        {
+          "type": "cruise",
+          "name": "Full payload range cruise",
+          "alt_ft": 10000,
+          "ktas": 150,
+          "distance_nm": 868.9762419184253
+        },
+        {
+          "type": "descent",
+          "name": "Descent to electric approach",
+          "alt_ft": 1500
+        },
+        {
+          "type": "approach",
+          "name": "Electric approach",
+          "alt_ft": 0
+        },
+        {
+          "type": "landing",
+          "name": "Electric water landing",
+          "alt_ft": 0
+        },
+        {
+          "type": "taxi",
+          "name": "Electric arrival taxi",
+          "alt_ft": 0
+        }
+      ],
+      "method": "L2",
+      "cruise_segments": 12,
+      "climb_segments": 4,
+      "ground_segment_method": "explicit_series_energy",
+      "credit_climb_distance": false
+    }
+  },
+  "model_assumptions": {
+    "range_fix_note": "Distances are statute miles converted to nautical internally. A target input is not achieved range. run_concept3_range reports explicit grid feasibility. Full RFP performance, water resistance, failure endurance, restart and thermal qualification remain open.",
+    "openvsp_update_note": "PSC geometry and CompGeom areas drive the weight, drag and constraint models. Fixed-wing sizing evaluates power at the OpenVSP wing area. The existing mission and independent electrical ratings supply the feasibility checks."
+  },
+  "payload_definition": {
+    "passengers": 9,
+    "passenger_lb": 180,
+    "baggage_lb_per_passenger": 50,
+    "pilots": 2,
+    "pilot_lb": 180,
+    "total_lb": 2430
+  },
+  "design_range_statute_mi": 1000,
+  "range_analysis": {
+    "evaluation_weight_lb": 12490,
+    "maximum_certificated_weight_exclusive_lb": 12500,
+    "unusable_fuel_fraction": 0.02,
+    "repeated_legs": 4,
+    "turnaround_min": 30,
+    "periodic_soc_tolerance": 0.002
+  },
+  "mission_assumptions": {
+    "status": "PRELIMINARY schedules and accessory/aging assumptions, not validated performance",
+    "taxi_min": 5,
+    "taxi_hp": 85,
+    "takeoff_min": 2,
+    "takeoff_hp": 850,
+    "landing_min": 0.5,
+    "landing_hp": 85,
+    "climb_ktas": 110,
+    "climb_fpm": 700,
+    "approach_ktas": 90,
+    "approach_fpm": 500,
+    "balked_climb_fpm": 750,
+    "descent_fpm": 800,
+    "accessory_kw": 6,
+    "step_min": 1,
+    "capacity_retention": 0.8
+  }
+}
