@@ -1,22 +1,22 @@
 {
   "geometry": {
-    "AR": 9.473684210526315,
-    "taper_ratio": 0.4,
-    "sweep_quarter_chord_deg": 0.47523483622226015,
+    "AR": 9.473684210531305,
+    "taper_ratio": 1.0,
+    "sweep_quarter_chord_deg": 3.0000000000000004,
     "thickness_ratio_root": 0.1,
     "thickness_ratio_tip": 0.1,
     "twist_deg": -3.0,
     "incidence_deg": 0.0,
-    "dihedral_deg": 5.0,
+    "dihedral_deg": 0.0,
     "fuselage": {
       "width_ft": 8.0,
       "height_ft": 8.5,
-      "nose_length_ft": 13.75,
-      "constant_length_ft": 15.950000000000003,
-      "tailcone_length_ft": 25.299999999999997,
+      "nose_length_ft": 13.125,
+      "constant_length_ft": 15.225000000000001,
+      "tailcone_length_ft": 24.15,
       "tailcone_end_width_ft": 0,
       "tailcone_end_height_ft": 0,
-      "total_length_ft": 55.0
+      "total_length_ft": 52.5
     },
     "wingtip_float": {
       "width_ft": 3.0,
@@ -25,7 +25,7 @@
       "fuselage_offset_ft": 27.0
     },
     "nacelle": {
-      "diameter_ft": 0.9549452202692834,
+      "diameter_ft": 0.9280059515847998,
       "length_over_engine_length": 1.0
     },
     "landing_gear": {
@@ -33,34 +33,34 @@
       "l_m_over_l_d": 0.15
     },
     "openvsp_reference": {
-      "source_file": "PSCUpdate.vsp3",
-      "source_sha256": "d427c2aa94a0201fc91dcf5ea914140f0aba2279db45f5d897e73ce73c448396",
+      "source_file": "PSCUpdate3.vsp3",
+      "source_sha256": "a14c6acaaceaf98c604ac19e101abaf89774db0565c50ed156c70550a27ee345",
       "length_unit": "ft",
-      "wing_area_ft2": 420.0,
-      "wing_span_ft": 64.0,
-      "wing_projected_span_ft": 63.756460677871715,
-      "wing_mac_ft": 6.963188847357309,
-      "wing_root_chord_ft": 9.375,
-      "wing_tip_chord_ft": 3.75,
+      "wing_area_ft2": 379.9999999997999,
+      "wing_span_ft": 60.0,
+      "wing_projected_span_ft": 60.0,
+      "wing_mac_ft": 6.33188659893834,
+      "wing_root_chord_ft": 6.333333333329999,
+      "wing_tip_chord_ft": 6.333333333329999,
       "wing_offset_y_ft": 0.0,
-      "wing_ac_x_ft": 20.457071682658672,
-      "wing_wet_ft2": 833.750194,
-      "horizontal_tail_wet_ft2": 166.670728,
-      "vertical_tail_wet_ft2": 107.880636,
-      "fuselage_wet_ft2": 1049.681172,
-      "nacelle_wet_ft2": 72.650498,
-      "float_wet_each_ft2": 62.478149,
-      "float_strut_wet_ft2": 43.333314,
-      "float_strut_area_ft2": 19.599999999999998,
-      "nacelle_length_ft": 6.347694411635482,
+      "wing_ac_x_ft": 20.3690883389802,
+      "wing_wet_ft2": 732.926324,
+      "horizontal_tail_wet_ft2": 173.107976,
+      "vertical_tail_wet_ft2": 140.51679,
+      "fuselage_wet_ft2": 976.421669,
+      "nacelle_wet_ft2": 72.343388,
+      "float_wet_each_ft2": 61.735959,
+      "float_strut_wet_ft2": 16.187636,
+      "float_strut_area_ft2": 13.079041352672395,
+      "nacelle_length_ft": 6.145649896501855,
       "nacelle_lengths_by_pair_ft": [
-        7.356198355383883,
+        6.548020294849373,
         6.426502638926774,
         6.048159288162057,
         5.559917364069214
       ],
       "nacelle_diameters_by_pair_ft": [
-        0.9808264473845177,
+        0.873069372646583,
         0.9151006993941037,
         0.9607184428849478,
         0.9631352914135647
@@ -71,94 +71,94 @@
         [
           15.76926223426433,
           -6.0,
-          5.399909308207392
+          3.962
         ],
         [
           15.76926223426433,
           6.0,
-          5.399909308207392
+          3.962
         ],
         [
           16.031301130679537,
           -12.666,
-          5.8373526258370125
+          3.962
         ],
         [
           16.031301130679537,
           12.666,
-          5.8373526258370125
+          3.962
         ],
         [
           16.293340027094743,
           -19.333,
-          6.274795943466632
+          3.962
         ],
         [
           16.293340027094743,
           19.333,
-          6.274795943466632
+          3.962
         ],
         [
           16.55537892350995,
           -26.0,
-          7.147
+          3.962
         ],
         [
           16.55537892350995,
           26.0,
-          7.147
+          3.962
         ]
       ],
       "main_gear_x_ft": 26.5,
       "nose_gear_x_ft": 9.0,
-      "compgeom_total_wet_ft2": 2497.489495,
-      "gear_wet_ft2": 56.108784,
+      "compgeom_total_wet_ft2": 2329.731715,
+      "gear_wet_ft2": 52.298139,
       "propeller_wet_total_ft2": 42.457872,
-      "assumptions": "OpenVSP 3.56.0 CompGeom full-model trimmed wetted areas, grouped by component. Gear and propeller wetted areas are recorded separately from the clean airframe Cfe buildup. Float support structural area uses the combined length-times-diameter envelopes. Tail volume coefficients use quarter-MAC x separations. Fuselage segment boundaries use the first and last full-width sections. The sizing span uses the projected span, while wing_span_ft records the nominal OpenVSP total span."
+      "assumptions": "PSCUpdate3 OpenVSP native planform and transforms, with hash-matched CompGeom trimmed wetted areas and supplied float-strut envelope. Wing and tail quarter-MAC stations are calculated from the trapezoidal panel geometry. Fuselage segment boundaries use the first and last full-width stations. Gear and propeller wetted areas are separate from the clean drag buildup."
     },
     "horizontal_tail": {
-      "area_ft2": 83.7,
-      "span_ft": 18.0,
-      "projected_span_ft": 18.0,
-      "AR": 3.8709677419354835,
+      "area_ft2": 87.72755905511812,
+      "span_ft": 18.866141732283467,
+      "projected_span_ft": 18.866141732283467,
+      "AR": 4.05723478113623,
       "root_chord_ft": 6.2,
       "tip_chord_ft": 3.1,
       "mac_ft": 4.822222222222223,
       "taper_ratio": 0.5,
-      "sweep_quarter_chord_deg": 10.305950137330745,
+      "sweep_quarter_chord_deg": 10.525056904794987,
       "thickness_ratio_root": 0.1,
       "thickness_ratio_tip": 0.1,
       "dihedral_deg": 0.0,
       "twist_deg": 0.0,
-      "quarter_mac_x_ft": 48.59735232528004,
-      "arm_ft": 28.14028064262137,
-      "volume_coefficient": 0.805371798898375,
-      "root_le_station_ft": 46.32,
-      "root_z_ft": 7.751181102362205
+      "quarter_mac_x_ft": 45.32925396695389,
+      "arm_ft": 24.96016562797369,
+      "volume_coefficient": 0.910053205329077,
+      "root_le_station_ft": 43.00032786885246,
+      "root_z_ft": 6.029869626952364
     },
     "vertical_tail": {
-      "area_ft2": 66.0253704507409,
-      "span_ft": 11.50236220472441,
-      "projected_span_ft": 11.50236220472441,
-      "AR": 2.003840877914952,
-      "root_chord_ft": 8.20125,
-      "tip_chord_ft": 3.27906496062992,
-      "mac_ft": 6.091888619586614,
-      "taper_ratio": 0.3998250218722658,
-      "sweep_quarter_chord_deg": 25.190802399416828,
+      "area_ft2": 82.72536298143461,
+      "span_ft": 11.45598011658711,
+      "projected_span_ft": 11.45598011658711,
+      "AR": 1.586447924817111,
+      "root_chord_ft": 10.31721957936989,
+      "tip_chord_ft": 4.125082543982539,
+      "mac_ft": 7.663630853996603,
+      "taper_ratio": 0.39982502187226615,
+      "sweep_quarter_chord_deg": 23.856037272530408,
       "thickness_ratio_root": 0.1,
       "thickness_ratio_tip": 0.1,
       "dihedral_deg": 0.0,
       "twist_deg": 0.0,
-      "quarter_mac_x_ft": 47.36887104439574,
-      "arm_ft": 26.911799361737067,
-      "volume_coefficient": 0.06635598380606852,
-      "root_le_station_ft": 43,
-      "root_z_ft": 2
+      "quarter_mac_x_ft": 45.08639638329491,
+      "arm_ft": 24.71730804431471,
+      "volume_coefficient": 0.08968194210048003,
+      "root_le_station_ft": 40.3360655737705,
+      "root_z_ft": 2.0
     },
     "cruciform_tail": {
-      "mount_height_above_fin_root_ft": 5.751181102362205,
-      "height_fraction_of_fin": 0.5
+      "mount_height_above_fin_root_ft": 4.029869626952364,
+      "height_fraction_of_fin": 0.3517699564716874
     }
   },
   "aerodynamics": {
@@ -249,7 +249,7 @@
       "dry_mass_kg_each": 28.3,
       "published_continuous_shaft_power_kw_each": 110,
       "published_continuous_speed_rpm": 2000,
-      "installation_power_factor": 0.90,
+      "installation_power_factor": 0.9,
       "source_url": "https://evolito.aero/products/e800/",
       "notes": "Published continuous shaft rating at 2000 rpm. A provisional 0.90 installation factor is applied. No additional transient motor power is credited. Actual aircraft shaft power is limited separately by electrical supply. Dry unit includes the inverter and the propeller bearing."
     }
@@ -273,7 +273,7 @@
   "design_range_nmi": 868.9762419184253,
   "sizing": {
     "W_TO_guess_lbf": 12378.17,
-    "S_ref_guess_ft2": 380.0,
+    "S_ref_guess_ft2": 379.9999999997999,
     "tol_rel": 1e-05,
     "max_iter": 150,
     "relaxation": 0.3,
@@ -290,9 +290,9 @@
       "power_loading_lb_per_hp": 10.452133794694348
     },
     "water_takeoff": {
-      "hump_speed_fraction": 0.40,
+      "hump_speed_fraction": 0.4,
       "hump_resistance_weight_fraction": 0.25,
-      "liftoff_stall_speed_factor": 1.10,
+      "liftoff_stall_speed_factor": 1.1,
       "disk_power_fraction": 0.75
     },
     "conditions": [
