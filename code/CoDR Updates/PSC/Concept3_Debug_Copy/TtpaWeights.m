@@ -120,7 +120,13 @@ classdef TtpaWeights < WeightsBase
 
             % gear, installed engines, hybrid electrical systems, and all else
             bd.landing_gear     = obj.f_landing_gear * W_TO;
-            bd.installed_engine = bd.turboshafts + bd.generators;
+            
+            % Provisional engine/generator installation allowance
+            assert(obj.f_installed_engine >= 1, 'PSC:InstallationFactor', 'Installation factor must be >= 1 dummy');
+
+            bd.engine_installation_allowance = (obj.f_installed_engine - 1) * (bd.turboshafts + bd.generators);
+
+            bd.installed_engine = bd.turboshafts + bd.generators + bd.engine_installation_allowance;
             bd.all_else_empty   = obj.f_all_else_empty * W_TO;
 
             % total

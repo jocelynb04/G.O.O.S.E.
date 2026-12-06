@@ -3,7 +3,7 @@ function verify_openvsp_geometry()
     obj = ttpa_disciplines();
     g = obj.geom;
     r = g.openvsp_reference;
-    assert(strcmp(r.source_file, 'PSC.vsp3'));
+    assert(strcmp(r.source_file, 'PSCUpdate.vsp3'));
     assert(abs(g.S_ref - 420) < 1e-8);
     assert(abs(g.b - 63.7564606778717) < 1e-8);
     assert(abs(g.MAC - 6.963188847357309) < 1e-8);

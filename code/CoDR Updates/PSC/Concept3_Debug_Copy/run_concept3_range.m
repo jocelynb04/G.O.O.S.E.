@@ -11,12 +11,40 @@ arguments
  options.MotorRatingHp (1,1) double {mustBeNonnegative} = 0
  options.GeneratorEachHp (1,1) double {mustBeNonnegative} = 0
  options.BatteryDischargeKW (1,1) double {mustBeNonnegative} = 0
+
+ options.BSFC (1,1) double {mustBePositive} = 0.4
+ options.PackSpecificEnergy (1,1) double {mustBePositive} = 0.25
+ options.CD0 (1,1) double {mustBePositive} = 0.0314145
+ options.ChargeTargetSOC (1,1) double = NaN
+ options.HeadwindKTAS (1,1) double {mustBeFinite} = 0
+
+ % NaN preserves the existing reserve profile for direct comparison.
+ % Supply a positive assessed distance to use psc_reserve_profile.
+ options.AlternateNM (1,1) double = NaN
 end
 here=fileparts(mfilename('fullpath'));addpath(here,fullfile(here,'framework'),'-begin');
 obj=ttpa_disciplines();J=jsondecode(fileread(fullfile(here,'anser.json')));
 if options.MotorRatingHp>0,obj.prop.P_SL=options.MotorRatingHp;end
 if options.GeneratorEachHp>0,obj.prop.generator_engine_shaft_power_sl_hp_each=options.GeneratorEachHp;end
 if options.BatteryDischargeKW>0,obj.prop.battery_max_discharge_bus_kw=options.BatteryDischargeKW;end
+obj.prop.BSFC = options.BSFC;
+obj.prop.battery_specific_energy_kwh_per_kg = options.PackSpecificEnergy;
+if ~isnan(options.AlternateNM)
+    obj.miss = psc_reserve_profile(obj.miss, options.AlternateNM, 150);
+end
+configurationUsed = struct( ...
+    'input_JSON',J, ...
+    'BSFC',obj.prop.BSFC, ...
+    'pack_specific_energy_kWh_per_kg', ...
+        obj.prop.battery_specific_energy_kwh_per_kg, ...
+    'CD0',obj.aero.CD0, ...
+    'motor_hp',obj.prop.P_SL, ...
+    'generator_each_hp',obj.prop.generator_engine_shaft_power_sl_hp_each, ...
+    'battery_bus_kW',obj.prop.battery_max_discharge_bus_kw, ...
+    'charge_target_SOC',options.ChargeTargetSOC, ...
+    'headwind_kt',options.HeadwindKTAS, ...
+    'alternate_nm',options.AlternateNM, ...
+    'reserve_profile',obj.miss);
 Wmax=J.range_analysis.evaluation_weight_lb;payload=obj.wts.payload();
 assert(payload==2430,'C3:Payload','RFP payload must remain 2430 lb.');
 rows=struct([]);best=struct([]);target=struct([]);
@@ -26,7 +54,7 @@ for W=weights
  distances=unique([0:options.DistanceStepMi:options.MaximumRangeMi,min(1000,options.MaximumRangeMi)]);
  for mi=distances
   idx=find(string({obj.miss.segments.type})=="cruise");obj.miss.segments(idx).distance_nm=mi/1.150779448;
-  r=concept3_mission_energy(W,obj,CheckLimits=false);
+  r=concept3_mission_energy(W,obj,CheckLimits=false, ChargeTargetSOC = options.ChargeTargetSOC, HeadwindKTAS = options.HeadwindKTAS);
   loaded=r.fuel_lb/(1-J.range_analysis.unusable_fuel_fraction);
   valid=r.feasible && loaded<=fuelBudget && obj.geom.b<=65;
   row=struct('range_statute_mi',mi,'range_nmi',mi/1.150779448,'evaluation_weight_lb',W,'payload_lb',payload, ...
@@ -59,7 +87,8 @@ for leg=1:J.range_analysis.repeated_legs
   /(obj.prop.battery_capacity_kwh*J.mission_assumptions.capacity_retention);
  if leg==1,soc=obj.prop.battery_initial_soc;end
  if soc<obj.prop.battery_min_soc,break;end
- rr=concept3_mission_energy(Wmax,obj,InitialSOC=soc,CheckLimits=false);soc=rr.final_SOC;
+ rr=concept3_mission_energy(Wmax,obj,InitialSOC=soc,CheckLimits=false, ChargeTargetSOC = options.ChargeTargetSOC, HeadwindKTAS = options.HeadwindKTAS);
+ soc=rr.final_SOC;
  c=struct('leg',leg,'final_SOC',soc,'feasible',rr.feasible,'reason',strjoin(rr.reasons,'; '));
  if isempty(cycle),cycle=c;else,cycle(end+1)=c;end %#ok<AGROW>
 end
@@ -67,6 +96,13 @@ result.repeat_route=cycle;result.repeated_route_feasible=false;
 if numel(cycle)==J.range_analysis.repeated_legs && all([cycle.feasible])
  result.repeated_route_feasible=abs(cycle(end).final_SOC-cycle(end-1).final_SOC)<=J.range_analysis.periodic_soc_tolerance;
 end
+result.configuration_used = configurationUsed;
+
+%Only a preliminary range screen - no water/thermal/failure approval
+result.alternate_and_cruise_reserve_screened = ~isnan(options.AlternateNM);
+
+%The fixed full payload harware is the basis of the normal leg screen
+result.repeated_route_weight_lb = Wmax;
 if options.WriteResults
  out=options.OutputDirectory;if out=="",out=fullfile(here,'Results','Range');end
  if ~isfolder(out),mkdir(out);end
