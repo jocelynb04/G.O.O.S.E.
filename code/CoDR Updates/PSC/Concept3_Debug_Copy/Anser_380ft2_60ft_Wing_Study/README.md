@@ -33,6 +33,21 @@ The mission is 1,000 statute miles at 150 KTAS, with 2,430 lb of payload and cre
 The prior span–chord sweep estimated 1,049 statute miles at 12,490 lb with this geometry. At 12,378.17 lb the result above describes the 1,000-mile loading. The propulsion model uses preliminary power and efficiency assumptions.
 
 
+## Market route checks on one fuel load
+
+Run `[summary, legs] = run_market_route_study();` from this folder. The three itineraries and statute-mile distances come from the team's Market Analysis slide. The model uses the existing 150-KTAS mission at 10,000 ft, zero wind, a 90% initial battery SOC, and a 30-minute turnaround at each intermediate stop. Fuel and SOC carry forward without refueling or ground charging. Every stop uses its own taxi, takeoff, climb, descent, and landing segments. The full-payload case carries 2,430 lb of payload and crew on every leg, including passenger turnover at that loading.
+
+The routine arrival determines how much fuel and battery charge carry into the next leg. From each leg's departure state, a separate test checks the modeled missed approach and 45-minute reserve. This handles reserve as fuel that must remain available on each leg, with routine fuel burn carried forward. The gross-weight ceiling for the screen is 12,490 lb. At full payload this leaves 2,383.2 lb for fuel.
+
+| Itinerary | Distance | Full-payload result | Single-load option |
+| --- | ---: | --- | --- |
+| New York City to Washington, DC | 230.0 statute mi | Pass | About 837 lb initial fuel at about 10,702 lb takeoff weight |
+| Seattle to Ketchikan to Sitka to Juneau to Skagway | 1,031.1 statute mi | Fails fuel. Requires 2,779.9 lb at the study ceiling. The first reserve shortfall is on Sitka to Juneau. | At most 2,033 lb of payload and crew in this screening case |
+| Manila to Cebu City to Siargao to Boracay to Manila | 1,013.9 statute mi | Fails fuel. Requires 2,754.3 lb at the study ceiling. The reserve shortfall occurs on Boracay to Manila. | At most 2,058 lb of payload and crew in this screening case |
+
+The reduced-payload cases use the same gross weight and trade payload for fuel. Each passes the modeled power and energy limits and retains less than 1 lb above the modeled fuel requirement after rounding. These are screening limits. The route distances are rounded slide values entered as cruise distances. Taxi, ascent, descent and turnaround times are accounted for separately. This study leaves routing and wind, route-specific alternates, CG after passenger turnover, and water takeoff distance to separate checks.
+
+
 ## Water and runway takeoff
 
 The matching diagram retains the Roskam runway ground-roll relation and adds a separate water takeoff curve. Both use the current study's 2,000-ft distance input and sea-level conditions. The runway uses the takeoff-flap, gear-down configuration. The water model uses takeoff flaps, gear up, calm water, and zero wind. Its endpoint is lift-off from the surface. The chart shows this preliminary curve dashed and shades the region defined by the other constraints. The study still evaluates the preliminary water-takeoff result. Next semester's Rhino and Orca hull design and hydrodynamic analysis will inform the final water-takeoff curve.
