@@ -58,6 +58,12 @@ classdef TtpaProp < PropulsionBase2
         n_L_engine
         bhp_range
 
+        % Add turbine stuff
+        turbine_reference
+        turbine_performance
+        generator_reference
+        accessory_kw
+
         % Component-specific ratings/maps could be included here for
         % specific hardware.
         motor_continuous_hp_total = NaN;
@@ -146,6 +152,7 @@ classdef TtpaProp < PropulsionBase2
             obj.turboshaft_specific_power_kw_per_kg = P.turboshaft_specific_power_kw_per_kg;
             obj.propeller_mass_kg_each              = P.propeller_mass_kg_each;
             if isfield(P,'motor_drive')
+                drive = P.motor_drive;
                 unitMass = drive.dry_mass_kg_each;
                 validateattributes(unitMass,{'numeric'},{'scalar','real','finite','positive'});
                 obj.motor_drive_dry_mass_kg_each = unitMass;
@@ -155,7 +162,7 @@ classdef TtpaProp < PropulsionBase2
                 validateattributes(unitKW, {'numeric'}, {'scalar', 'real', 'finite', 'positive'});
                 validateattributes(factor, {'numeric'}, {'scalar', 'real', 'finite', '>', 0, '<=', 1});
 
-                obj.motor_continuous_hp_total = obj.n_motors * unitKW * factor / 0.745659987;
+                obj.motor_continuous_hp_total = obj.n_motors * unitKW * factor / 0.74569987;
                 % Use credited continuous rating as the aircraft motor
                 % ceiling. No additional transient motor output is assumed.
                 obj.P_SL = obj.motor_continuous_hp_total;
@@ -177,6 +184,28 @@ classdef TtpaProp < PropulsionBase2
             obj.k_L_engine                 = P.engine_length_coefficient;
             obj.n_L_engine                 = P.engine_length_exponent;
             obj.bhp_range                  = P.bhp_range_of_validity;
+            % Selected turbine hardware and assumed performance
+            obj.turbine_reference = P.turbine_reference;
+            obj.turbine_performance = P.turbine_performance;
+            obj.generator_reference = P.generator_reference;
+            obj.accessory_kw = J.mission_assumptions.accessory_kw;
+
+            % Derived compatibility value for existing reports. This is
+            % turbine shaft horsepower
+            obj.generator_engine_shaft_power_sl_hp_each = obj.turbine_reference.continuous_shaft_kw_each / 0.74569987;
+
+            validateattributes(obj.turbine_reference.continuous_shaft_kw_each, {'numeric'}, {'scalar','real','finite','positive'});
+
+            validateattributes(obj.turbine_reference.dry_mass_kg_each, {'numeric'}, {'scalar','real','finite','positive'});
+
+            validateattributes(obj.generator_reference.shaft_input_limit_kw_each, {'numeric'}, {'scalar','real','finite','positive'});
+
+            validateattributes(obj.generator_reference.continuous_bus_limit_kw_each, {'numeric'}, {'scalar','real','finite','positive'});
+
+            validateattributes(obj.generator_reference.dry_mass_kg_each, {'numeric'}, {'scalar','real','finite','positive'});
+
+            validateattributes(obj.turbine_performance_installation_power_factor, {'numeric'}, {'scalar','real','finite', '>', 0, '<=', 1});
+
         end
         
         %% Power Per Motor
@@ -193,41 +222,55 @@ classdef TtpaProp < PropulsionBase2
                 warning('DhbProp:BhpOutOfRange', 'outside bhp_range');
             end
         end
-        
-        %% Generator Available Power at Altitude
-        function bus_kw = generator_available_bus_kw(obj, altitude_ft, failed_generators)
-            arguments
-                obj
-                altitude_ft (1,1) double {mustBeFinite}
-                failed_generators (1,1) double {mustBeInteger, mustBeNonnegative}= 0
+        function kw = turbine_available_shaft_kw_each(obj, altitude_ft)
+            validateattributes(altitude_ft, {'numeric'}, {'scalar','real','finite', '>=', 0, '<=', 10000});
+            
+            ref = obj.turbine_reference;
+            perf = obj.turbine_performance;
+            switch string(perf.power_model)
+                case "assumed_ISA_lapse"
+                    base = 1 - 6.8756e-6 * altitude_ft;
+                    sigma = base^4.25588;
+                    
+                    kw = ref.continuous_shaft_kw_each*sigma^perf.lapse_exponent;
+
+                otherwise
+                    error('PSC:TurbineModel', 'Unsupported turbine power model: %s', string(perf.power_model));
             end
 
-            assert(failed_generators <= obj.n_generators, 'PSC:GeneratorCount', 'Too many failed generators');
+            kw = kw * perf.installation_power_factor;
+            kw = min(kw, ref.continuous_shaft_kw_each);
+        end
+        %% Generator Available Power at Altitude
+        function bus_kw = generator_available_bus_kw(obj, altitude_ft, failed_generators)
+
+            arguments 
+                obj
+                altitude_ft (1,1) double {mustBeFinite}
+                failed_generators (1,1) double {mustBeInteger, mustBeNonnegative} = 0
+            end
+
+            assert(failed_generators <= obj.n_generators, 'PSC:GeneratorCount', 'Too many failed generators.');
 
             operating = obj.n_generators - failed_generators;
 
             if operating == 0
-                bus_kw = 0; 
+                bus_kw = 0;
                 return
             end
 
-            if isempty(obj.generator_power_map)
-                % Preliminary ISA fallback. This turbine deck has not yet
-                % been fully validated
-                base = 1 - 6.8756e-6 * altitude_ft;
-                assert(base > 0, 'PSC:Atmosphere', 'Altitude outside the fallback atmosphere model');
-                
-                sigma = base^4.25588;
-                hp_each = obj.generator_engine_shaft_power_sl_hp_each * obj.generator_continuous_fraction * sigma^obj.generator_lapse_exponent;
+            turbineKWEach = obj.turbine_available_shaft_kw_each(altitude_ft);
 
-            else
-                hp_each = obj.generator_power_map(altitude_ft);
-            end
+            % Mechanical capacity of the generator and coupling
+            generatorShaftKWEach = min(turbineKWEach, obj.generator_reference.shaft_input_limit_kw_each);
 
-            validateattributes(hp_each, {'numeric'}, {'scalar', 'real', 'finite', 'nonnegative'});
+            % Generator and rectifier losses are applied at once
+            busKWEach = generatorShaftKWEach * obj.eta_generator * obj.eta_rectifier;
 
-            bus_kw = operating * hp_each * 0.74569987 * obj.eta_generator * obj.eta_rectifier;
+            % Independent continuous DC-ouput ceiling
+            busKWEach = min(busKWEach, obj.generator_reference.continuous_bus_limit_kw_each);
 
+            bus_kw = operating * busKWEach;
         end
         
         %% Motor Bus Power Required
@@ -236,12 +279,26 @@ classdef TtpaProp < PropulsionBase2
             bus_kw = shaft_power_hp * hp_to_kw / (obj.eta_motor * obj.eta_inverter);
         end
 
-        function buskW = battery_discharge_bus_limit_kw(obj)
+        function busKW = battery_discharge_bus_limit_kw(obj)
             batteryMassKG = obj.battery_mass_lb() / 2.20462262;
 
             powerBasedLimitKW = batteryMassKG * obj.battery_specific_power_kw_per_kg * obj.eta_battery_discharge;
 
-            busKW = min(obj.battery_max)discharge_bus_kw
+            busKW = min(obj.battery_max_discharge_bus_kw, powerBasedLimitKW);
+        end
+
+        function hp = available_shaft_hp(obj, sourceBusKW, accessoryKW)
+            propulsionBusKW = max(0, sourceBusKW - accessoryKW);
+
+            supplyLimitedHP = propulsionBusKW / obj.motor_bus_kw(1);
+
+            hp = min(obj.motor_rating_hp(false), supplyLimitedHP);
+        end
+        % The two functions above separate motor mechanical capacity,
+        % electrical supply at the DC bus, and the propulsion output after
+        % accessories and motor losses. The current model treats the 800 kw
+        % rating as bus output and accounts for battery discharge losses
+        % when it updates the stored energy.
         
         %% Installed Mass Breakdown (Series Hybrid Components)
         function masses = installed_mass_breakdown(obj)
@@ -251,12 +308,10 @@ classdef TtpaProp < PropulsionBase2
             shaft_kw = obj.P_SL * hp_to_kw;
             bus_kw = obj.motor_bus_kw(obj.P_SL);
             
-            % Total peak generator/turboshaft power sized accounting for continuous fraction
-            engine_kw = obj.n_generators * obj.generator_engine_shaft_power_sl_hp_each * hp_to_kw;
-            
-            % Derating an installed engine must not make its physical mass
-            % disappear
-            turboshaft_sized_kw = engine_kw;
+            % Fixed installed hardware mass, independent of operating power
+            turbineTotalKG = obj.n_generators * obj.turbine_reference.dry_mass_kg_each;
+
+            generatorTotalKG = obj.n_generators * obj.generator_reference.dry_mass_kg_each;
             
             battery_lb = obj.battery_mass_lb();
 
@@ -272,8 +327,8 @@ classdef TtpaProp < PropulsionBase2
                 'battery_lb', battery_lb, ...
                 'motors_lb', motors_lb, ...
                 'motor_inverters_lb', motor_inverters_lb, ...
-                'generators_lb', (engine_kw / obj.generator_specific_power_kw_per_kg) * kg_to_lb, ...
-                'turboshafts_lb', (turboshaft_sized_kw / obj.turboshaft_specific_power_kw_per_kg) * kg_to_lb, ...
+                'generators_lb', generatorTotalKG * kg_to_lb, ...
+                'turboshafts_lb', turbineTotalKG * kg_to_lb, ...
                 'propellers_lb', (obj.n_motors * obj.propeller_mass_kg_each) * kg_to_lb ...
             );
         end
@@ -291,14 +346,13 @@ classdef TtpaProp < PropulsionBase2
         
         %% Engine Weight & Length (Raymer Regressions)
         function [W_total, W_each] = engine_weight(obj)
-            bhp = obj.rated_bhp_per_engine();
-            W_each  = obj.k_W_engine * bhp .^ obj.n_W_engine;
-            W_total = W_each * obj.n_engines;
+            W_each  = obj.turbine_reference.dry_mass_kg_each * 2.20462262;
+            W_total = obj.n_generators * W_each;
         end
         
         function L = engine_length(obj)
-            bhp = obj.rated_bhp_per_engine();
-            L   = obj.k_L_engine * bhp .^ obj.n_L_engine;
+            % Convert to feet since RR is fake and unamerican
+            L   = obj.turbine_reference.length_m_each / 0.3048;
         end
         
         function fraction = power_lapse(obj, state, rating, failed_generators)
@@ -306,32 +360,29 @@ classdef TtpaProp < PropulsionBase2
                 obj
                 state
                 rating
-                failed_generators (1,1) double = 0
+                failed_generators (1,1) double {mustBeInteger, mustBeNonnegative} = 0
             end
-            % Sustained power uses the generators. Apply both bus and motor limits.
-            bus_kw = obj.generator_available_bus_kw(state.alt, failed_generators);
-            generator_fraction = bus_kw / obj.motor_bus_kw(obj.P_SL);
-            motor_fraction = obj.rating_factor(rating);
+            
+            assert(any(string(rating) == ["takeoff", "max_continuous"]), 'PSC:Rating', 'Unsupported power rating.');
 
-            if string(rating) == "max_continuous"
-                motor_fraction = min(motor_fraction, obj.motor_rating_hp(false) / obj.P_SL);
-                % Limit available power by both generator supply and motor
-                % rating. Continuous operatino uses the lower of the
-                % assumed continuous fraction and any specified
-                % component-specific continuous horsepower limit. This will
-                % prevent a higher peak motor rating from overstating
-                % sustained power
-            end
+            busKW = onj.generator_available_bus_kw(state.alt, failed_generators);
 
-            fraction = min(generator_fraction, motor_fraction);
+            availableHP = obj.available_shaft_hp(busKW, obj.accessory_kw);
+
+            fraction = availableHP / obj.P_SL;
         end
 
         function fraction = power_ratio(obj, state, con)
-            rating = "takeoff";
-            if con.max_continuous || con.type == "cruise_speed"
-                rating = "max_continuous";
-            end
-            fraction = con.power_setting * obj.power_lapse(state, rating, double(con.oei));
+            validateattributes(con.power_setting, {'numeric'}, {'scalar', 'real', 'finite', '>=', 0, '<=', 1});
+
+            generatorKW = obj.generator_available_bus_kw(state.alt, double(con.oei));
+
+            % Same definition as cruise, fraction of source DC output
+            sourceBusKW = con.power_setting * generatorKW;
+
+            availableHP = obj.available_shaft_hp(sourceBusKW, obj.accessory_kw);
+
+            fraction = availableHP / obj.P_SL;
         end
 
         %% BSFC & Propeller Efficiency
@@ -397,6 +448,10 @@ classdef TtpaProp < PropulsionBase2
             % power calculation.
             assert(operating > 0, 'PSC:FuelWithoutEngine', 'Positive generator output with no operating engines dummy');
 
+            availableBusKW = obj.generator_available_bus_kw(altitude_ft, obj.n_generators - operating);
+
+            assert(bus_kw <= availableBusKW + 1e-6, 'PSC:GeneratorOverload', 'Requested generator output exceeds available output');
+
             % Electrical bus output is lower than engine shaft input
             % because the generator and rectifier will lose energy. Divide
             % those efficiencies to recover required mechanical input.
@@ -405,23 +460,11 @@ classdef TtpaProp < PropulsionBase2
             % the electrical load equally. 
             shaft_hp_each = bus_kw / (operating * 0.74569987 * obj.eta_generator * obj.eta_rectifier);
 
-            if isempty(obj.generator_fuel_map)
-                % Preliminary simplified model -> hp * lb/(hp*hr) = lb/hr
-                % per engine.
-                % Constant BSFC won't capture idle fuel, part-load
-                % penalties, temperature effects, or changes in efficiency
-                % with altitude. Right now, my only concern would be the
-                % changes in efficiency with altitude, but I'm too tired to
-                % worry about that at this point broski.
-                lb_per_hr_each = shaft_hp_each * obj.BSFC;
-            else
-                % Hopefully we can use selected engine in the future. The
-                % supplied function must return fuel flow in lb/hr per
-                % engine for the requested shaft power and altitude. It
-                % should reject operating points outside of the validated
-                % engine map instead of just extrapolating.
-                lb_per_hr_each = obj.generator_fuel_map(shaft_hp_each, altitude_ft);
-            end
+            switch string(obj.turbine_pwerformance.fuel_model)
+                case "constant_BSFC_assumption"
+                    lb_per_hr_each = shaft_hp_each * obj.BSFC;
+                otherwise
+                    error('PSC:FuelModel')
 
             %Catch missing or out-of-range map results
             validateattributes(lb_per_hr_each, {'numeric'}, {'scalar', 'real', 'finite', 'nonnegative'});

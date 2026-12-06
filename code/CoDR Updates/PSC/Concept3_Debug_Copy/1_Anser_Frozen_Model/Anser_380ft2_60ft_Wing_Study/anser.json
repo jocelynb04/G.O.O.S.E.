@@ -181,7 +181,32 @@
     "n_generators": 2,
     "P_SL_hp": 1062.09,
     "_note_P_SL_hp": "The published motor continuous capacity is 1,180 hp total with eight 110 kW motors. Assuming a 10% installation derating, the credited installed motor continuous capacity becomes 1062.09 hp. This is based off of the E800 manufacturer's specifications.",
-    "BSFC_lb_per_hp_hr": 0.5,
+    "BSFC_lb_per_hp_hr": 0.45,
+    "note_BSFC": "This is an assumed sensitivity value for now, probably more restrictive in reality, but depending on the sizing this may be able to be increased to something more realistic like 0.6",
+    "turbine_reference": {
+      "model": "Rolls-Royce 250-C28B",
+      "takeoff_shaft_kw_each": 373.0,
+      "continuous_shaft_kw_each": 373.0,
+      "dry_mass_kg_each": 108.0,
+      "length_m_each": 1.24,
+      "nominal_output_rpm": 6016,
+      "source_url": "https://www.easa.europa.eu/sites/default/files/dfu/C28%20series%20TCDS%20issue%204.pdf",
+      "source_details": "Technical characteristics, ratings, and dimensions"
+    },
+    "turbine_performance": {
+      "power_model": "assumed_ISA_lapse",
+      "lapse_exponent": 0.7,
+      "installation_power_factor": 1.0,
+      "fuel_model": "constant_BSFC_assumption",
+      "notse": "Altitude power, installation factor, and constant BSFC are simplifiesd assumptions for now, not using the C28B engine deck just yet for altitude."
+    },
+    "generator_reference": {
+      "model": "Provisional generator matched to C28B",
+      "shaft_input_limit_kw_each": 373.0,
+      "continuous_bus_limit_kw_each": 350.0,
+      "dry_mass_kg_each": 93.25,
+      "notes": "Study assumptions, not selected supplier hardware. Mass uses 373 kW mechanical input divided by 4 kW/kg. DC limit is after the modeled generator and rectifier."
+    },
     "generator_continuous_fraction": 1.0,
     "motor_continuous_fraction": 1,
     "_note_motor_continuous_fraction": "The credited E800 rating from the manufacturer is already continuous, so this doesn't need to be incorporated.",
@@ -219,8 +244,6 @@
       500,
       1100
     ],
-    "generator_engine_shaft_power_sl_hp_each": 460,
-    "generator_rating_note": "Two turboshafts are sized at 460 shp each at sea level. See README.md for hardware references and model assumptions.",
     "motor_drive": {
       "reference_model": "Evolito E800",
       "dry_mass_kg_each": 28.3,

@@ -50,6 +50,14 @@ study = struct('takeoff_weight_lb',W,'empty_weight_lb',o.wts.OEW(W), ...
     'minimum_soc',mission.minimum_SOC,'mission_reasons',mission.reasons, ...
     'matching_diagram',checks,'cruise_power_screen',cruise,'speed_boost_screen',boost, ...
     'water_takeoff_screen',water);
+study.turbine_reference = o.prop.turbine_reference;
+study.turbine_performance = o.prop.turbine_performance;
+study.generator_reference = o.prop.generator_reference;
+study.BSFC_lb_per_hp_hr = o.prop.BSFC;
+
+fprintf('\nReference turbine: %s\n', o.prop.turbine_reference.model);
+fprintf('Turbine power model: %s\n', o.prop.turbine_performance.power_model);
+fprintf('Fuel model: %s; assumed BSFC %.3f lb/(shp hr)\n', o.prop.turbine_performance.fuel_model, o.prop.BSFC);
 disp(rmfield(study,{'matching_diagram','cruise_power_screen','speed_boost_screen','water_takeoff_screen'}));
 disp(checks);
 disp(cruise);

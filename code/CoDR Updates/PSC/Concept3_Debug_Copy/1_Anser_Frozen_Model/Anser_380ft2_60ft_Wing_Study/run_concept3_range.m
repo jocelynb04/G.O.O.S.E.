@@ -12,7 +12,7 @@ arguments
  options.GeneratorEachHp (1,1) double {mustBeNonnegative} = 0
  options.BatteryDischargeKW (1,1) double {mustBeNonnegative} = 0
 
- options.BSFC (1,1) double {mustBePositive} = NaN
+ options.BSFC (1,1) double = NaN
  options.PackSpecificEnergy (1,1) double {mustBePositive} = 0.25
  options.CD0 (1,1) double {mustBePositive} = 0.0314145
  options.ChargeTargetSOC (1,1) double = NaN
@@ -25,7 +25,10 @@ end
 here=fileparts(mfilename('fullpath'));addpath(here,fullfile(here,'framework'),'-begin');
 obj=ttpa_disciplines();J=jsondecode(fileread(fullfile(here,'anser.json')));
 if options.MotorRatingHp>0,obj.prop.P_SL=options.MotorRatingHp;end
-if options.GeneratorEachHp>0,obj.prop.generator_engine_shaft_power_sl_hp_each=options.GeneratorEachHp;end
+assert(options.GeneratorEachHp == 0, ...
+    'PSC:SelectedEngineOverride', ...
+    ['GeneratorEachHp cannot resize the selected C28B. ' ...
+     'Change the selected hardware or define a separate operating cap.']);
 if options.BatteryDischargeKW>0,obj.prop.battery_max_discharge_bus_kw=options.BatteryDischargeKW;end
 if ~isnan(options.BSFC)
     validateattributes(options.BSFC, {'numeric'}, {'scalar', 'real', 'finite', 'positive'});
@@ -48,6 +51,9 @@ configurationUsed = struct( ...
     'headwind_kt',options.HeadwindKTAS, ...
     'alternate_nm',options.AlternateNM, ...
     'reserve_profile',obj.miss);
+configurationUsed.turbine_reference = obj.prop.turbine_reference;
+configurationUsed.turbine_performance = obj.prop.turbine_performance;
+configurationUsed.generator_reference = obj.prop.generator_reference;
 Wmax=J.range_analysis.evaluation_weight_lb;payload=obj.wts.payload();
 assert(payload==2430,'C3:Payload','RFP payload must remain 2430 lb.');
 rows=struct([]);best=struct([]);target=struct([]);
