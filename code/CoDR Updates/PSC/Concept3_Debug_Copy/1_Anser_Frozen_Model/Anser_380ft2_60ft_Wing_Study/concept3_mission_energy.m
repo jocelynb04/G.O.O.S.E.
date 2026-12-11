@@ -6,6 +6,10 @@ arguments
  W_TO (1,1) double {mustBePositive,mustBeFinite}
  obj (1,1) struct
  options.CheckLimits (1,1) logical = true
+
+ % Use gear up for the nominal mission and gear down for sensitivity checks.
+ options.BalkedLandingConfiguration (1,1) string {mustBeMember(options.BalkedLandingConfiguration, ...
+     ["landing_flaps_gear_up", "landing_flaps_gear_down"])} = "landing_flaps_gear_up"
  options.InitialSOC (1,1) double = NaN
 
  % Failure screens apply for entire simulated mission
@@ -59,7 +63,7 @@ for k=1:numel(profile.segments)
    roc=A.climb_fpm;duration=(h-h0)/roc;hp=NaN;
   case 'balked_landing'
    h0=0;if k>1,h0=profile.segments(k-1).alt_ft;end
-   roc=A.balked_climb_fpm;v=A.approach_ktas;duration=(h-h0)/roc;hp=NaN;cfg='landing_flaps_gear_up';
+   roc=A.balked_climb_fpm;v=A.approach_ktas;duration=(h-h0)/roc;hp=NaN;cfg=options.BalkedLandingConfiguration;
   case {'cruise', 'alternate_cruise'}
       v=s.ktas;
       groundSpeed = v - options.HeadwindKTAS;
