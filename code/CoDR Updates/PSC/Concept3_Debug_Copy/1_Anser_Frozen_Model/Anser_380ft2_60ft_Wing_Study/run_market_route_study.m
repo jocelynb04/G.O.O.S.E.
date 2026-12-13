@@ -1,4 +1,8 @@
-function [summary, legs] = run_market_route_study()
+function [summary, legs] = run_market_route_study(options)
+%RUN_MARKET_ROUTE_STUDY Check market-analysis trips on one fuel load.
+    arguments
+        options.TakeoffWeightLb (1,1) double = NaN
+    end
 %RUN_MARKET_ROUTE_STUDY Check the market-analysis trips on one fuel load.
     here = fileparts(mfilename('fullpath'));
     configPath = fullfile(here,'anser.json');
@@ -17,6 +21,10 @@ function [summary, legs] = run_market_route_study()
             'distance',[355.6,150.8,315.3,192.2])];
 
     W = obj.range_analysis.evaluation_weight_lb;
+    if ~isnan(options.TakeoffWeightLb)
+        W = options.TakeoffWeightLb;
+    end
+    validateattributes(W, {'numeric'}, {'finite', 'positive'});
     payload = obj.wts.payload();
     empty = obj.wts.OEW(W);
     tank = obj.geom.wing_fuel_volume()*obj.wts.rho_fuel;

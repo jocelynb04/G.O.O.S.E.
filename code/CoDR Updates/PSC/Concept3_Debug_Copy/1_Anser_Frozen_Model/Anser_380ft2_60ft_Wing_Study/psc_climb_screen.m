@@ -1,4 +1,4 @@
-function out = psc_climb_screen(obj,W_lb,alt_ft,ktas,roc_fpm,failedGenerators,failedMotors)
+function out = psc_climb_screen(obj,W_lb,alt_ft,ktas,roc_fpm,failedGenerators,failedMotors,options)
 arguments
     obj (1,1) struct
     W_lb (1,1) double {mustBePositive,mustBeFinite}
@@ -7,6 +7,7 @@ arguments
     roc_fpm (1,1) double {mustBeNonnegative,mustBeFinite}
     failedGenerators (1,1) double {mustBeInteger,mustBeNonnegative} = 0
     failedMotors (1,1) double {mustBeInteger,mustBeNonnegative} = 0
+    options.FailedPropellerDragCD0 (1,1) double {mustBeFinite,mustBeNonnegative} = 0
 end
 
 p = obj.prop;
@@ -20,7 +21,7 @@ polar = obj.aero.get_config_polar(state,con);
 V = ktas*6076.11549/3600;
 q = 0.5*state.rho*V^2;
 CL = W_lb/(q*obj.geom.S_ref);
-D = q*obj.geom.S_ref*(polar.CD0+polar.K1*CL^2);
+D = q*obj.geom.S_ref*(polar.CD0+options.FailedPropellerDragCD0+polar.K1*CL^2+polar.K2*CL);
 
 requiredHP = (D*V+W_lb*roc_fpm/60)/(550*p.eta_p_climb);
 motorHP = p.motor_rating_hp(false) * ...

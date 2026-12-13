@@ -33,3 +33,5 @@ Organization for RFLP mappings:
 
 /exports - readable deliverables (requirements export, component heiarchy overview, traceability diagram)
   
+
+See [Verification evidence and sources](VERIFICATION_EVIDENCE.md) for the CoDR test results, assumptions, and open verification items.

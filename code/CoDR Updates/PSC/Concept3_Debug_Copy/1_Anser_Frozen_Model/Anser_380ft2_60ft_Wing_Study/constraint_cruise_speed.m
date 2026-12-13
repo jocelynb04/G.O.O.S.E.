@@ -118,7 +118,8 @@ function [WP_max, extra] = constraint_cruise_speed(WS, obj, con_no)
             WP_max = 550.*eta_p.*kP./(con.beta.*V.*(CD./CL));
 
             extra = struct('method', method, 'kP', kP, 'q', q, ...
-                'CL', CL, 'CD', CD, 'LD', CL ./ CD, 'V_fps', V, 'eta_p', eta_p);
+                'CL', CL, 'CD', CD, 'LD', CL ./ CD, 'V_fps', V, 'eta_p', eta_p, ...
+                'required_shaft_hp_per_lbf_to', con.beta.*V.*(CD./CL)./(550*eta_p));
 
         otherwise
             error('constraint_cruise_speed:UndefinedMethod', ...
