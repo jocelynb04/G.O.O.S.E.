@@ -15,3 +15,8 @@ slreq.load("test_WGHT_03.m");
 slreq.load("test_PERF_03.m");
 slreq.load("test_PERF_04.m");
 slreq.load("test_PERF_05.m");
+
+% Load the Anser wing architecture and its RFLP traceability links.
+load_system("top_level_arch");
+slreq.load("top_level_arch.slx");
+slreq.load("wing_planform_trade.m");
