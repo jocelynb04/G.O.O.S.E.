@@ -32,6 +32,12 @@ classdef test_SAFE_05 < matlab.unittest.TestCase
             reserveIndex = find(types == "reserve_cruise");
             testCase.assertEqual(numel(reserveIndex), 1);
 
+            cruise = find(types == "cruise");
+            testCase.assertEqual(numel(cruise), 1);
+            testCase.verifyGreaterThanOrEqual(model.miss.segments(cruise).distance_nm * 1852 / 1609.344, ...
+                1000 - 1e-8);
+            testCase.verifyEqual(model.miss.segments(reserveIndex).ktas, model.miss.segments(cruise).ktas);
+
             % Fly the whole mission up to the end of reserve so it inherits fuel and SOC.
             model.miss.segments = model.miss.segments(1:reserveIndex);
             mission = anserSizing.concept3_mission_energy(study.takeoff_weight_lb, model, ...
