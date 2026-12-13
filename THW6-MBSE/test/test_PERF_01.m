@@ -2,7 +2,7 @@ classdef test_PERF_01 < matlab.unittest.TestCase
     methods (Test)
         function testModeledFullPayloadRange(testCase)
             [study, model] = loadAnserSafetyModel(testCase);
-            mission = concept3_mission_energy(study.takeoff_weight_lb, model, CheckLimits=false);
+            mission = anserSizing.concept3_mission_energy(study.takeoff_weight_lb, model, CheckLimits=false);
             types = string({model.miss.segments.type});
             cruise = model.miss.segments(types == "cruise");
             testCase.assertEqual(numel(cruise), 1);

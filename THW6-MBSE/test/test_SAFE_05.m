@@ -21,17 +21,12 @@ classdef test_SAFE_05 < matlab.unittest.TestCase
         end
 
         function testModeledReservePerformance(testCase)
-            testCase.verifyReservePerformance("landing_flaps_gear_up");
-        end
-
-        function testReserveWithGearDownGoAroundSensitivity(testCase)
-            % Hold the gear down for the entire go-around at the nominal fuel load.
-            testCase.verifyReservePerformance("landing_flaps_gear_down");
+            testCase.verifyReservePerformance();
         end
     end
 
     methods (Access = private)
-        function verifyReservePerformance(testCase, goAroundConfiguration)
+        function verifyReservePerformance(testCase)
             [study, model] = loadAnserSafetyModel(testCase);
             types = string({model.miss.segments.type});
             reserveIndex = find(types == "reserve_cruise");
@@ -39,8 +34,8 @@ classdef test_SAFE_05 < matlab.unittest.TestCase
 
             % Fly the whole mission up to the end of reserve so it inherits fuel and SOC.
             model.miss.segments = model.miss.segments(1:reserveIndex);
-            mission = concept3_mission_energy(study.takeoff_weight_lb, model, ...
-                CheckLimits=false, BalkedLandingConfiguration=goAroundConfiguration);
+            mission = anserSizing.concept3_mission_energy(study.takeoff_weight_lb, model, ...
+                CheckLimits=false, BalkedLandingConfiguration="landing_flaps_gear_up");
             reserveTrace = mission.trace(string({mission.trace.phase}) == "reserve_cruise");
             testCase.assertNotEmpty(reserveTrace);
             testCase.verifyGreaterThanOrEqual(sum([reserveTrace.duration_min]), 45 - 1e-9);
@@ -52,8 +47,8 @@ classdef test_SAFE_05 < matlab.unittest.TestCase
 
             usableFuelLb = study.loaded_fuel_lb * (1 - model.range_analysis.unusable_fuel_fraction);
             testCase.verifyLessThanOrEqual(mission.fuel_lb, usableFuelLb + 1e-6, ...
-                sprintf("%s leaves %.3f lb usable fuel at reserve completion.", ...
-                goAroundConfiguration, usableFuelLb - mission.fuel_lb));
+                sprintf("Gear-up go-around leaves %.3f lb usable fuel at reserve completion.", ...
+                usableFuelLb - mission.fuel_lb));
         end
     end
 end

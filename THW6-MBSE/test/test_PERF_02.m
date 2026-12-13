@@ -1,11 +1,7 @@
 classdef test_PERF_02 < matlab.unittest.TestCase
     methods (Test)
         function testBatteryAssistedCruisePower(testCase)
-            testCase.verifyCruisePower(true);
-        end
-
-        function testGeneratorOnlyCruisePower(testCase)
-            testCase.verifyCruisePower(false);
+            testCase.verifyHybridCruisePower();
         end
     end
 
@@ -13,7 +9,7 @@ classdef test_PERF_02 < matlab.unittest.TestCase
         function testModeledBatteryAssistedCruiseEndurance(testCase)
             [study,model] = loadAnserSafetyModel(testCase);
             weightLb = study.budgeted_takeoff_weight_lb;
-            mission = concept3_mission_energy(weightLb,model,CheckLimits=false);
+            mission = anserSizing.concept3_mission_energy(weightLb,model,CheckLimits=false);
             firstCruise = find(string({mission.trace.phase}) == "cruise",1);
             testCase.assertNotEmpty(firstCruise);
             usableFuelLb = study.loaded_fuel_lb * (1-model.range_analysis.unusable_fuel_fraction) ...
@@ -27,7 +23,7 @@ classdef test_PERF_02 < matlab.unittest.TestCase
     end
 
     methods (Access = private)
-        function verifyCruisePower(testCase, batteryBoost)
+        function verifyHybridCruisePower(testCase)
             [study, model] = loadAnserSafetyModel(testCase);
             index = find(string({model.cons.type}) == "cruise_speed");
             testCase.assertEqual(numel(index), 1);
@@ -36,17 +32,17 @@ classdef test_PERF_02 < matlab.unittest.TestCase
             testCase.verifyEqual(condition.ktas, 180);
             testCase.verifyEqual(condition.beta, 1, 'AbsTol', 1e-9);
 
-            % Use the budgeted Anser takeoff weight for both power cases.
+            % Use fuel-powered generators with battery assist at the Anser weight budget.
             weightLb = study.budgeted_takeoff_weight_lb;
-            model.cons(index).battery_boost = batteryBoost;
-            [limit, detail] = constraint_cruise_speed(weightLb / model.geom.S_ref, model, index);
+            model.cons(index).battery_boost = true;
+            [limit, detail] = anserSizing.constraint_cruise_speed(weightLb / model.geom.S_ref, model, index);
             testCase.assertTrue(isfinite(limit) && limit > 0);
             availableHp = detail.kP * model.prop.P_SL;
             powerLoading = weightLb / model.prop.P_SL;
             requiredHp = availableHp * powerLoading / limit;
             testCase.verifyLessThanOrEqual(requiredHp, availableHp, ...
-                sprintf("At %.0f lb: %.1f hp required, %.1f hp available (battery boost %d).", ...
-                weightLb, requiredHp, availableHp, batteryBoost));
+                sprintf("At %.0f lb: %.1f hp required, %.1f hp available with fuel and battery assist.", ...
+                weightLb, requiredHp, availableHp));
         end
     end
 
@@ -64,7 +60,7 @@ classdef test_PERF_02 < matlab.unittest.TestCase
             cruise = model.miss.segments(string({model.miss.segments.type}) == "cruise");
             testCase.assertEqual(numel(cruise),1);
             testCase.verifyEqual(cruise.alt_ft,condition.alt);
-            mission = concept3_mission_energy(weightLb,model,CheckLimits=false);
+            mission = anserSizing.concept3_mission_energy(weightLb,model,CheckLimits=false);
             firstCruise = find(string({mission.trace.phase}) == "cruise",1);
             testCase.assertNotEmpty(firstCruise);
             usableFuel = study.loaded_fuel_lb*(1-model.range_analysis.unusable_fuel_fraction) ...

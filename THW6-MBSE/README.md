@@ -35,3 +35,18 @@ Organization for RFLP mappings:
   
 
 See [Verification evidence and sources](VERIFICATION_EVIDENCE.md) for the CoDR test results, assumptions, and open verification items.
+
+## CoDR sizing analysis
+
+Open the top-level `team4_main.prj` project, then run:
+
+```matlab
+model = ttpa_disciplines(anserSizing.frozenConfig());
+mission = anserSizing.concept3_mission_energy(12126, model, CheckLimits=false);
+[powerLimits, wingLoadingLimits, conditions] = anserSizing.run_constraints(12126 / model.geom.S_ref, model);
+analysis = anserSizing.matchingdiagram();
+```
+
+The example mission and scalar constraint checks use the 12,126 lb aircraft budget. The matching diagram uses the design point in the frozen configuration. Use `anserSizing.run_psc_propulsion_study()` to reproduce the CoDR fixed-hardware mass closure and screening results.
+
+The active MBSE sizing functions are under `src/sizing/+anserSizing`. They use the frozen `anser.json` and the existing discipline models and framework under `code/`. The original CoDR analysis remains available at its original entry points.

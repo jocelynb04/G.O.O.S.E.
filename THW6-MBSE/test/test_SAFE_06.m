@@ -33,7 +33,7 @@ classdef test_SAFE_06 < matlab.unittest.TestCase
             scheduledClimbFt = scheduledAltitudeFt - entryAltitudeFt;
 
             for configuration = ["landing_flaps_gear_up", "landing_flaps_gear_down"]
-                mission = concept3_mission_energy(study.takeoff_weight_lb, model, ...
+                mission = anserSizing.concept3_mission_energy(study.takeoff_weight_lb, model, ...
                     CheckLimits=false, BalkedLandingConfiguration=configuration);
                 balkedTrace = mission.trace(string({mission.trace.phase}) == "balked_landing");
                 testCase.assertNotEmpty(balkedTrace);
@@ -59,7 +59,7 @@ classdef test_SAFE_06 < matlab.unittest.TestCase
             testCase.verifyGreaterThanOrEqual(condition.G, 0.03);
 
             wingLoading = study.takeoff_weight_lb / model.geom.S_ref;
-            limit = constraint_climb(wingLoading, model, index);
+            limit = anserSizing.constraint_climb(wingLoading, model, index);
             testCase.verifyTrue(isfinite(limit));
             testCase.verifyLessThanOrEqual(study.takeoff_weight_lb / model.prop.P_SL, limit);
         end
