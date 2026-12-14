@@ -55,5 +55,5 @@ Open **Anser Components** to see the `CoDRTradeOptions` branch. It records the a
 | Propulsor layout | Distributed | `PERF_04`, `PROP_02` |
 | Hybrid architecture | Series | `PROP_01`, `PERF_02` |
 
-The trade links show how the criteria informed the design. The separate MATLAB tests and discipline analyses provide verification evidence. The current suite has **20 passing tests, four known failures, and zero incomplete tests**. The additional passing `test_PROP_04` is linked as supporting evidence for the modeled dispatch check.
+The trade links show how the criteria informed the design. The separate MATLAB tests and discipline analyses provide verification evidence. The current suite has **20 passing tests, four known failures, and zero incomplete tests**. The additional passing `test_PROP_04_surface_operation_fuel_burn` is linked as supporting evidence for the modeled dispatch check.
 
