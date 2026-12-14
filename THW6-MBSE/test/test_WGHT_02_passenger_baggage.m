@@ -1,10 +1,7 @@
 classdef test_WGHT_02_passenger_baggage < matlab.unittest.TestCase
     methods (Test)
         function testModeledPassengerBaggageAllowance(testCase)
-            repoRoot = fileparts(fileparts(fileparts(mfilename('fullpath'))));
-            configFile = fullfile(repoRoot, 'code', 'CoDR Updates', 'PSC', ...
-                'Concept3_Debug_Copy', '1_Anser_Frozen_Model', ...
-                'Anser_380ft2_60ft_Wing_Study', 'anser.json');
+            configFile = frozenAnserTestConfig(testCase);
             config = jsondecode(fileread(configFile));
             payload = config.payload_definition;
 

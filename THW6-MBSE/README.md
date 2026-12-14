@@ -14,7 +14,7 @@ Opening the project sets the MATLAB paths and runs `startupMBSE.m`. Startup load
 | Selected physical architecture | [System Composer model](platform/top_level_arch.slx). Open Architecture Views and choose **Anser CoDR Configuration** to see the selected aircraft and its empennage. |
 | Design alternatives and rationale | Choose **Anser Components** to see the wing alternatives and the `CoDRTradeOptions` branch. See the [trade-study guide](studies/README.md) for the MATLAB commands, decision sources, and selected options. |
 | Verification scope and open items | [Verification evidence](VERIFICATION_EVIDENCE.md) and [rubric evidence](RUBRIC_EVIDENCE.md). |
-| Supporting analyses | `src/sizing` contains the mission and constraint analysis. The repository's `code` folder contains the frozen model inputs and supporting discipline code. |
+| Supporting analyses | `src/sizing` contains the mission and constraint analysis. The [frozen CoDR model](../models/Anser/CoDR/) contains the baseline inputs and supporting discipline code. |
 
 For an end-to-end example, select **STRUCT_01 Wingspan** in Requirements Editor and open its traceability diagram. The saved links connect the requirement to the wing function, selected planform, trade study, and wingspan test.
 
@@ -49,7 +49,7 @@ analysis = anserSizing.matchingdiagram();
 
 The example mission and scalar constraint checks use the 12,126 lb aircraft budget. The matching diagram uses the design point in the frozen configuration. Use `anserSizing.run_psc_propulsion_study()` to reproduce the CoDR fixed-hardware mass closure and screening results.
 
-The active MBSE sizing functions are under `src/sizing/+anserSizing`. They use the frozen `anser.json` and the existing discipline models and framework under `code/`. The original CoDR analysis remains available at its original entry points.
+The active MBSE sizing functions are under `src/sizing/+anserSizing`. They use the frozen `anser.json` and the discipline models and framework under `models/Anser/CoDR/`. The original CoDR analysis remains available at its original entry points.
 
 ## Requirement ownership
 

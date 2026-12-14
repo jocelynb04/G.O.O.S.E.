@@ -1,10 +1,7 @@
 classdef test_SAFE_06_balked_landing < matlab.unittest.TestCase
     methods (Test)
         function testBalkedLandingAtReserveEntry(testCase)
-            repoRoot = fileparts(fileparts(fileparts(mfilename('fullpath'))));
-            configFile = fullfile(repoRoot, 'code', 'CoDR Updates', 'PSC', ...
-                'Concept3_Debug_Copy', '1_Anser_Frozen_Model', ...
-                'Anser_380ft2_60ft_Wing_Study', 'anser.json');
+            configFile = frozenAnserTestConfig(testCase);
             config = jsondecode(fileread(configFile));
             segments = config.missions.std_mission.segments;
             segmentTypes = string(cellfun(@(segment) segment.type, segments, ...

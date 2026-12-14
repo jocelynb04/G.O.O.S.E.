@@ -12,7 +12,7 @@ The selected Conceptual Design Review (CoDR) configuration combines a flying-boa
 
 Double-click [team4_main.prj](team4_main.prj) from the repository root. The project sets the MATLAB paths and loads the requirements, System Composer model, and saved test and trade links. See the [THW6 guide](THW6-MBSE/README.md) for the test command, model views, and submission PDFs.
 
-**Frozen CoDR baseline** · [Model folder](code/CoDR%20Updates/PSC/Concept3_Debug_Copy/1_Anser_Frozen_Model/Anser_380ft2_60ft_Wing_Study) · [Aircraft configuration](code/CoDR%20Updates/PSC/Concept3_Debug_Copy/1_Anser_Frozen_Model/Anser_380ft2_60ft_Wing_Study/anser.json) · [Sizing notes](code/CoDR%20Updates/PSC/Concept3_Debug_Copy/1_Anser_Frozen_Model/Anser_380ft2_60ft_Wing_Study/RANGE_README.md)
+**Frozen CoDR baseline** · [Model folder](models/Anser/CoDR) · [Aircraft configuration](models/Anser/CoDR/anser.json) · [Sizing notes](models/Anser/CoDR/RANGE_README.md)
 
 ## Team
 
@@ -49,7 +49,8 @@ The [THW6 requirement ownership table](THW6-MBSE/README.md#requirement-ownership
 | Folder or file | Contents |
 |---|---|
 | [`THW6-MBSE/`](THW6-MBSE/) | Requirements, System Composer architecture, MATLAB tests, sizing interfaces, trade studies, and submission exports. |
-| [`code/CoDR Updates/`](code/CoDR%20Updates/) | CoDR concept development, sizing and mission analyses, and the frozen baseline used by THW6. |
+| [`code/CoDR Updates/`](code/CoDR%20Updates/) | CoDR concept development, earlier sizing work, and mission analyses. |
+| [`models/Anser/CoDR/`](models/Anser/CoDR/) | Frozen CoDR configuration, analysis scripts, and supporting MATLAB framework. |
 | [`code/THW5/`](code/THW5/) | Working analyses and alternatives developed for THW5. |
 | [`GOOSE_THW5/`](GOOSE_THW5/) | Preserved THW5 submission with its own README, MATLAB analysis in `Code/`, and geometry in `OpenVSP/`. |
 | [`code/THW3/`](code/THW3/) | Earlier concept development and preliminary analysis. |
